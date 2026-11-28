@@ -1,0 +1,13 @@
+{
+  "owner": {
+      "username": "mirosnikov660-blip"
+        },
+          "description": "Prop programmes and paying for foreign services",
+            "records": {
+                "MX": [
+                      { "target": "mx1.brevo.com", "priority": 10 },
+                            { "target": "mx2.brevo.com", "priority": 20 }
+                                ],
+                                    "TXT": "v=spf1 include:spf.brevo.com include:spf.sendinblue.com -all"
+                                      }
+                                      }
