@@ -1,8 +1,9 @@
 {
   "owner": {
-    "username": "Lucas0Rodrigo"
+    "username": "Lucas0Rodrigo",
+    "email": "lucas.rodrigo080708@gmail.com"
   },
   "records": {
-    "CNAME": "Lucas0Rodrigo.github.io"
+    "cname": "lucas0rodrigo.github.io"
   }
 }
