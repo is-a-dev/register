@@ -1,0 +1,25 @@
+{
+  "owner": {
+    "username": "demen-cao-cao",
+    "email": ""
+  },
+  "records": {
+    "MX": [
+      {
+        "target": "mx1.larksuite.com",
+        "priority": 1
+      },
+      {
+        "target": "mx2.larksuite.com",
+        "priority": 5
+      },
+      {
+        "target": "mx3.larksuite.com",
+        "priority": 10
+      }
+    ],
+    "TXT": [
+      "v=spf1 +include:spf.onlarksuite.com -all"
+    ]
+  }
+}
