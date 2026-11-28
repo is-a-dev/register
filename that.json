@@ -1,8 +1,9 @@
 {
     "owner": {
-        "username": "MagillaYT"
+        "username": "MagillaYT",
+        "email": "wilsonolone24@gmail.com"
     },
-    "records": {
+    "record": {
         "CNAME": "im-aperson-hackinghaven.hacking-haven.workers.dev"
     }
 }
