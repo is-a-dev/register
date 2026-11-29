@@ -3,6 +3,6 @@
     "username": "aydevix"
   },
   "records": {
-    "CNAME": "ayonelnx.github.io"
+    "NS": ["jillian.ns.cloudflare.com", "kip.ns.cloudflare.com"]
   }
 }
