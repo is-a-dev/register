@@ -1,9 +1,11 @@
 {
   "owner": {
-    "username": "ShadowRaider12",
+    "username": "zeriabit",
     "email": "kdakowuah@gmail.com"
   },
   "records": {
     "CNAME": "shadowraider12.github.io"
+    "MX" : "kwabi.improvmx.com", "kwabi2.improvmx.com"
+    "TXT": ["v=spf1 include:spf.improvmx.com ~all"]
   }
 }
