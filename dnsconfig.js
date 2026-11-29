@@ -158,6 +158,6 @@ internal.forEach(function(subdomain) {
 });
 
 // Wildcard record
-records.push(A("\\*", IP("192.0.2.1"), CF_PROXY_ON));
+records.push(A("*", IP("192.0.2.1"), CF_PROXY_ON));
 
 D(domainName, registrar, dnsProvider, records, ignored);
