@@ -1,6 +1,4 @@
 var domainName = "is-a.dev";
-var registrar = NewRegistrar("none");
-var dnsProvider = DnsProvider(NewDnsProvider("cloudflare"), 0);
 
 function getDomainsList(filesPath) {
     var result = [];
@@ -122,16 +120,16 @@ for (var subdomain in domains) {
     if (data.records.TXT) {
         if (Array.isArray(data.records.TXT)) {
             for (var txt in data.records.TXT) {
-                records.push(TXT(subdomainName, data.records.TXT[txt].length <= 255 ? "\"" + data.records.TXT[txt] + "\"" : data.records.TXT[txt]));
+                records.push(TXT(subdomainName, data.records.TXT[txt]));
             }
         } else {
-            records.push(TXT(subdomainName, data.records.TXT.length <= 255 ? "\"" + data.records.TXT + "\"" : data.records.TXT));
+            records.push(TXT(subdomainName, data.records.TXT));
         }
     }
 }
 
 // Zone last updated TXT record
-records.push(TXT("_zone-updated", "\"" + Date.now().toString() + "\""));
+records.push(TXT("_zone-updated", Date.now().toString()));
 
 var ignored = [
     IGNORE("*._domainkey", "TXT"),
@@ -160,4 +158,4 @@ internal.forEach(function(subdomain) {
 // Wildcard record
 records.push(A("*", IP("192.0.2.1"), CF_PROXY_ON));
 
-D(domainName, registrar, dnsProvider, records, ignored);
+D(domainName, NewRegistrar("none"), DnsProvider(NewDnsProvider("cloudflare"), 0), records, ignored, DefaultTTL(1));
