@@ -1,12 +1,12 @@
 {
-  "description": "Taakeed - E-commerce order confirmation and WhatsApp automation SaaS platform",
-  "repo": "https://github.com",
+  "description": "Taakeed - Webhook integration and order status dashboard for developers",
+  "repo": "https://github.com/4fakhry-cell/taakeed-web",
   "owner": {
     "username": "4fakhry-cell",
     "email": "4fakhry@gmail.com"
   },
   "record": {
-    "CNAME": "://onrender.com"
+    "CNAME": "https://my-crm-saas.onrender.com/login"
   }
 }
 
