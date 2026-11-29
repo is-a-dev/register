@@ -4,8 +4,8 @@
     "email": "kdakowuah@gmail.com"
   },
   "records": {
-    "CNAME": "zeriabit.github.io"
-    "MX" : "kwabi.improvmx.com", "kwabi2.improvmx.com"
+    "CNAME": "zeriabit.github.io",
+    "MX" : "kwabi.improvmx.com", "kwabi2.improvmx.com",
     "TXT": ["v=spf1 include:spf.improvmx.com ~all"]
   }
 }
