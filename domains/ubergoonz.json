@@ -1,8 +1,10 @@
 {
     "owner": {
-        "username": "ubergoonz"
+        "username": "ubergoonz",
+        "discord": "ubergoonz"
+
     },
     "records": {
-        "URL": "https://ubergoonz.github.io/docs-blogs"
+        "CNAME": "ubergoonz.github.io"
     }
 }
