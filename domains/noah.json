@@ -1,11 +1,9 @@
 {
   "owner": {
-    "username": "noah-dev-codes"
+    "username": "closestfriend",
+    "email": "Hnshokrian@gmail.com"
   },
   "records": {
-    "NS": [
-      "lola.ns.cloudflare.com",
-      "nico.ns.cloudflare.com"
-    ]
+    "CNAME": "polite-torte-87e0cb.netlify.app"
   }
 }

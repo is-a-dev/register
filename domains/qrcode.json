@@ -1,10 +1,11 @@
 {
-  "description": "My Project",
   "owner": {
-    "username": "iamthanhlong",
-    "email": "uxymqfzglvtqno@proton.me"
+    "username": "zurai02"
   },
   "records": {
-    "A": ["103.97.126.29"]
+    "URL": "https://zurai02.is-a.dev"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }

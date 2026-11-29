@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "jallox",
-        "email": "jayox@supracraft.net"
-    },
-    "records": {
-        "CNAME": "jallox.github.io"
-    }
+  "owner": {
+    "username": "jallox",
+    "email": "jayox@supracraft.net"
+  },
+  "records": {
+    "CNAME": "portfolio-9c5.pages.dev"
+  }
 }
