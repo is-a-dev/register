@@ -4,9 +4,6 @@
     "email": "donkashif8755@gmail.com"
   },
   "records": {
-    "NS": [
-      "aldo.ns.cloudflare.com",
-      "aron.ns.cloudflare.com"
-    ]
+    "CNAME": "c0539b982784f420.vercel-dns-017.com"
   }
 }
