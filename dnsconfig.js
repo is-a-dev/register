@@ -1,6 +1,4 @@
 var domainName = "is-a.dev";
-var registrar = NewRegistrar("none");
-var dnsProvider = DnsProvider(NewDnsProvider("cloudflare"), 0);
 
 function getDomainsList(filesPath) {
     var result = [];
@@ -122,24 +120,18 @@ for (var subdomain in domains) {
     if (data.records.TXT) {
         if (Array.isArray(data.records.TXT)) {
             for (var txt in data.records.TXT) {
-                records.push(TXT(subdomainName, data.records.TXT[txt].length <= 255 ? "\"" + data.records.TXT[txt] + "\"" : data.records.TXT[txt]));
+                records.push(TXT(subdomainName, data.records.TXT[txt]));
             }
         } else {
-            records.push(TXT(subdomainName, data.records.TXT.length <= 255 ? "\"" + data.records.TXT + "\"" : data.records.TXT));
+            records.push(TXT(subdomainName, data.records.TXT));
         }
-    }
-
-    // Handle URL records
-    if (data.records.URL) {
-        records.push(A(subdomainName, IP("192.0.2.1"), CF_PROXY_ON));
     }
 }
 
 // Zone last updated TXT record
-records.push(TXT("_zone-updated", "\"" + Date.now().toString() + "\""));
+records.push(TXT("_zone-updated", Date.now().toString()));
 
 var ignored = [
-    IGNORE("\\*", "A"),
     IGNORE("*._domainkey", "TXT"),
     IGNORE("@", "*"),
     IGNORE("_acme-challenge", "TXT"),
@@ -156,10 +148,14 @@ var ignored = [
     IGNORE("cf-bounce", "MX,TXT")
 ];
 
+// Ignore internal domains
 var internal = require("./util/internal.json");
 
 internal.forEach(function(subdomain) {
     ignored.push(IGNORE(subdomain, "*"));
 });
 
-D(domainName, registrar, dnsProvider, records, ignored);
+// Wildcard record
+records.push(A("*", IP("192.0.2.1"), CF_PROXY_ON));
+
+D(domainName, NewRegistrar("none"), DnsProvider(NewDnsProvider("cloudflare"), 0), records, ignored);
