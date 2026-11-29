@@ -1,0 +1,23 @@
+{
+  "owner": {
+    "username": "tom-davis-48",
+    "email": "dxbeljrepap@euploading.com"
+  },
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "target": "mx1.forwardemail.net"
+      },
+      {
+        "priority": 20,
+        "target": "mx2.forwardemail.net"
+      }
+    ],
+    "TXT": [
+      {
+        "value": "forward-email=/.*/:dxbeljrepap@euploading.com"
+      }
+    ]
+  }
+}
