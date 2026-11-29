@@ -4,9 +4,6 @@
     "email": "dominhan0612@gmail.com"
   },
   "records": {
-    "NS": [
-      "dilbert.ns.cloudflare.com",
-      "tani.ns.cloudflare.com"
-    ]
+    "CNAME": "andominh2202.github.io"
   }
 }
