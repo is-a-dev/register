@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "kauetakeuchi"
+  },
+  "records": {
+    "MX": [
+      {
+        "target": "smtp.grabmail.io",
+        "priority": 10
+      }
+    ]
+  }
+}
