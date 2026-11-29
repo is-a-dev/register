@@ -158,4 +158,4 @@ internal.forEach(function(subdomain) {
 // Wildcard record
 records.push(A("*", IP("192.0.2.1"), CF_PROXY_ON));
 
-D(domainName, NewRegistrar("none"), DnsProvider(NewDnsProvider("cloudflare"), 0), records, ignored, DefaultTTL(1));
+D(domainName, NewRegistrar("none"), DnsProvider(NewDnsProvider("cloudflare"), 0), records, ignored, DefaultTTL(3600));
