@@ -1,8 +1,4 @@
 var domainName = "is-a.dev";
-var registrar = NewRegistrar("none");
-var dnsProvider = DnsProvider(NewDnsProvider("cloudflare"), 0);
-
-DEFAULT_TTL("auto");
 
 function getDomainsList(filesPath) {
     var result = [];
@@ -162,4 +158,4 @@ internal.forEach(function(subdomain) {
 // Wildcard record
 records.push(A("*", IP("192.0.2.1"), CF_PROXY_ON));
 
-D(domainName, registrar, dnsProvider, records, ignored);
+D(domainName, NewRegistrar("none"), DnsProvider(NewDnsProvider("cloudflare"), 0), records, ignored, DefaultTTL(1));
