@@ -2,6 +2,8 @@ var domainName = "is-a.dev";
 var registrar = NewRegistrar("none");
 var dnsProvider = DnsProvider(NewDnsProvider("cloudflare"), 0);
 
+DEFAULT_TTL("auto");
+
 function getDomainsList(filesPath) {
     var result = [];
     var files = glob.apply(null, [filesPath, true, ".json"]);
@@ -122,16 +124,16 @@ for (var subdomain in domains) {
     if (data.records.TXT) {
         if (Array.isArray(data.records.TXT)) {
             for (var txt in data.records.TXT) {
-                records.push(TXT(subdomainName, data.records.TXT[txt].length <= 255 ? "\"" + data.records.TXT[txt] + "\"" : data.records.TXT[txt]));
+                records.push(TXT(subdomainName, data.records.TXT[txt]));
             }
         } else {
-            records.push(TXT(subdomainName, data.records.TXT.length <= 255 ? "\"" + data.records.TXT + "\"" : data.records.TXT));
+            records.push(TXT(subdomainName, data.records.TXT));
         }
     }
 }
 
 // Zone last updated TXT record
-records.push(TXT("_zone-updated", "\"" + Date.now().toString() + "\""));
+records.push(TXT("_zone-updated", Date.now().toString()));
 
 var ignored = [
     IGNORE("*._domainkey", "TXT"),
