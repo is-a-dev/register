@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "ctrlaltspace"
-    },
-    "records": {
-        "CNAME": "csl-website-dyt.pages.dev"
-    }
+  "owner": {
+    "username": "ctrlaltspace"
+  },
+  "records": {
+    "CNAME": "csl-website-dyt.pages.dev"
+  }
 }
