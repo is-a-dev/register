@@ -1,9 +1,8 @@
 {
-  "owner":{
-    "username":"Pramod12e"
+  "owner": {
+    "username": "Pramod12e"
   },
-  "records":{
-      "TXT":
-    "vc-domain-verify=pramod.is-a.dev,4816fd818701a9beb400"
+  "records": {
+    "TXT": "vc-domain-verify=pramod.is-a.dev,4816fd818701a9beb400"
   }
 }
