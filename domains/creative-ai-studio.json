@@ -1,0 +1,14 @@
+{
+  "description": "Creative AI Studio - AI tools and software development project",
+  "owner": {
+    "username": "hmdannasralhmdn-cpu",
+    "email": "hmdannasralhmdn@gmail.com"
+  },
+  "records": {
+    "MX": [
+      "://improvmx.com",
+      "://improvmx.com"
+    ],
+    "TXT": "v=spf1 include:://improvmx.com ~all"
+  }
+}
