@@ -1,0 +1,14 @@
+{
+  "name": "gffy",
+  "description": "GFFY Global Traders",
+  "owner": {
+    "username": "fahadsattar221-cpu",
+    "email": "fahadsattar221@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "beau.ns.cloudflare.com",
+      "marjory.ns.cloudflare.com"
+    ]
+  }
+}
