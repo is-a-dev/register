@@ -28,4 +28,7 @@ DO NOT MODIFY OR REMOVE THIS TEMPLATE (INCLUDING REMOVING COMMENTS) OR YOUR PR W
 <!-- Please tell us the purpose or motive behind your website in between the start/end markers. For example, it is a portfolio website, etc. -->
 
 <!-- WEBSITE_PURPOSE_START -->
+Website Purpose:
+
+This domain will be used for my professional IT and Cybersecurity portfolio website hosted on GitHub Pages. The site will showcase my resume, certifications, projects, homelab documentation, coursework, and contact information for recruiters and employers.
 <!-- WEBSITE_PURPOSE_END -->
