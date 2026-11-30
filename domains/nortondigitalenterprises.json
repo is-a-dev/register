@@ -1,0 +1,12 @@
+{
+  "description": "Norton Digital Enterprises",
+  "owner": {
+    "username": "ufokregina1-alt",
+    "email": "ufokregina1@gmail.com"
+  },
+  "record": {
+    "MX": ["mx1.improvmx.com", "mx2.improvmx.com"],
+    "TXT": ["v=spf1 include:spf.improvmx.com ~all"]
+  },
+  "proxied": false
+}
