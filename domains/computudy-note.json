@@ -1,0 +1,11 @@
+{
+  "description": "개인 개발 블로그 및 포트폴리오",
+  "repo": "https://github.com/be-hum/My-blog",
+  "owner": {
+    "username": "be-hum",
+    "email": "yhnam03@gmail.com"
+  },
+  "records": {
+    "CNAME": "computudy-note.vercel.app"
+  }
+}
