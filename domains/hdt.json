@@ -1,9 +1,9 @@
-
 {
   "owner": {
-    "username": "hoangdinhtiendz"
+    "username": "hoangdinhtiendz",
+    "email": "hoangdinhtienchamcom@gmail.com"
   },
   "records": {
-    "A": ["75.2.60.5"]
+    "CNAME": "hoangdinhtien.netlify.app"
   }
 }
