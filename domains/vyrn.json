@@ -4,6 +4,8 @@
         "email": "vyrndev@gmail.com"
     },
     "records": {
-        "CNAME": "vyrndev.netlify.app"
+        "A": [
+            "75.2.60.5"
+        ]
     }
 }
