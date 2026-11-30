@@ -6,6 +6,7 @@
   "records": {
     "A": [
       "216.198.79.1"
-    ]
+    ],
+    "TXT": "vc-domain-verify=m3tz.is-a.dev,12b5ff5c5a814e34cf04"
   }
 }
