@@ -1,0 +1,10 @@
+{
+  "domain": "shield-verify.is-a.dev",
+  "owner": {
+    "username": "Devvvlp999"
+  },
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
+  "proxied": false
+}
