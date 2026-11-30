@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "dev-manojm"
+    "username": "dev-manojm",
+    "email": "your-public-email@example.com"
   },
   "records": {
     "A": ["80.225.243.180"]
