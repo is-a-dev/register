@@ -1,0 +1,16 @@
+{
+  "description": "Discord anti-scam database and community safety lookup tool",
+  "domain": "is-a.dev",
+  "subdomain": "discord-guard",
+  "owner": {
+    "repo": "https://github.com/discord-guard/discord-scams",
+    "username": "discord-guard",
+    "email": "pune-emailul-tau-dedicat@proton.me"
+  },
+  "record": {
+    "NS": [
+      "ben.ns.cloudflare.com",
+      "novalee.ns.cloudflare.com"
+    ]
+  }
+}
