@@ -1,11 +1,14 @@
 {
-  "description": "Cloud Lab Template - Personal Portfolio",
-  "repo": "https://github.com",
+  "description": "Cloud Computing Lab 07 - Cloudflare Edge Routing",
+  "repo": "https://github.com/thanhtrancong/cloud-lab-template",
   "owner": {
     "username": "thanhtrancong",
     "email": "thanh.tc@vlu.edu.vn"
   },
   "records": {
-    "CNAME": "thanhtrancong.github.io"
+    "NS": [
+      "christina.ns.cloudflare.com",
+      "thaddeus.ns.cloudflare.com"
+    ]
   }
 }
