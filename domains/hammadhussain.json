@@ -4,7 +4,6 @@
     "email": "dothammadhussainsial@gmail.com"
   },
   "records": {
-    "CNAME": "cname.vercel-dns.com",
-    "TXT": "vc-domain-verify=hammadhussain.is-a.dev,4574f08c60345899a716"
+    "CNAME": "cname.vercel-dns.com"
   }
 }
