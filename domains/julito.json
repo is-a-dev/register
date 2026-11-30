@@ -1,0 +1,15 @@
+{
+  "description": "Research workstation and remote development environment",
+  "domain": "is-a.dev",
+  "subdomain": "julito",
+  "owner": {
+    "repo": "https://github.com/tu-usuario-github/register",
+    "email": "tu-correo@ejemplo.com"
+  },
+  "records": {
+    "NS": [
+      "leonidas.ns.cloudflare.com",
+      "melissa.ns.cloudflare.com"
+    ]
+  }
+}
