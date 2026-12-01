@@ -3,10 +3,7 @@
     "username": "armi10121-eng",
     "email": "armi10121@gmail.com"
   },
-  "records": {
-    "A": ["47.237.192.188"],
-    "AAAA": [],
-    "CNAME": []
-  },
-  "proxied": false
+  "record": {
+    "A": ["47.237.192.188"]
+  }
 }
