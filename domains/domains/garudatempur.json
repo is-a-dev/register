@@ -1,8 +1,9 @@
 {
   "owner": {
-    "username": "armi10121-eng"
+    "username": "armi10121-eng",
+    "email": "armi10121@gmail.com"
   },
-  "records": {
-    "CNAME": "armi10121-eng.github.io"
+  "record": {
+    "A": ["47.237.192.188"]
   }
 }
