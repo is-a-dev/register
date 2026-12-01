@@ -1,9 +1,12 @@
 {
-    "owner": {
-        "username": "froelen",
-        "email":"froelen@tuta.io"
-    },
-    "records": {
-        "CNAME": "froelen.github.io"
-    }
+  "owner": {
+    "username": "froelen",
+    "email": "hello@froelen.net"
+  },
+  "records": {
+    "URL": "https://froelen.net"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
 }
