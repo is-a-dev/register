@@ -1,0 +1,16 @@
+{
+  "owner": {
+    "username": "LiteBands-Pro",
+    "email": "litebandspro@gmail.com"
+  },
+  "records": {
+    "A": [
+      "104.21.15.9",
+      "172.67.160.251"
+    ],
+    "AAAA": [
+      "2606:4700:3033::6815:f09",
+      "2606:4700:3037::ac43:a0fb"
+    ]
+  }
+}
