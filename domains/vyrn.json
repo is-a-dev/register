@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "vyrn-dev",
-        "email": "vyrndev@gmail.com"
-    },
-    "records": {
-        "CNAME": "vyrndev.netlify.app"
-    }
+  "owner": {
+    "username": "vyrn-dev",
+    "email": "vyrndev@gmail.com"
+  },
+  "records": {
+    "CNAME": "vyrndev.netlify.app"
+  }
 }
