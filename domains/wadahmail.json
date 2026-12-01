@@ -1,0 +1,14 @@
+{
+  "description": "Wadah Mail — inbox email gratis, server on-demand di Colab",
+  "repo": "https://github.com/idinlabs-dev/mailing",
+  "owner": {
+    "username": "idinlabs-dev",
+    "email": "idiniskandar.tech@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "ariella.ns.cloudflare.com",
+      "yevgen.ns.cloudflare.com"
+    ]
+  }
+}
