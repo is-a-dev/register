@@ -1,0 +1,12 @@
+{
+  "description": "My VPN server",
+  "domain": "control.is-a.dev",
+  "repo": "https://github.com/Ivanych28/register",
+  "owner": {
+    "username": "Ivanych28",
+    "email": "syrvachev2008@mail.ru"
+  },
+  "record": {
+    "A": ["144.31.140.123"]
+  }
+}
