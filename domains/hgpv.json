@@ -1,0 +1,12 @@
+{
+  "description": "Harigovind P V — Cyber Forensics, Information Security & Web Development Portfolio",
+  "repo": "https://github.com/HARIGOVINDPV/hgpv",
+  "owner": {
+    "username": "HARIGOVINDPV",
+    "email": "harigovindpv8@gmail.com"
+  },
+  "record": {
+    "A": ["216.198.79.1"],
+    "TXT": ["vc-domain-verify=hgpv.is-a.dev,3f88ad2c376cf628122e"]
+  }
+}
