@@ -1,1 +1,8 @@
-vc-domain-verify=linhadegol.is-a.dev,192660770599e6916867
+{
+  "owner": {
+    "username": "marcelogleitee-hue"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=linhadegol.is-a.dev,192660770599e6916867"
+  }
+}
