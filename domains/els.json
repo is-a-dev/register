@@ -1,6 +1,8 @@
 {
+  "description": "Personal developer infrastructure: self-hosted services, Cloudflare Workers and R2 storage, development tools, and personal email",
   "owner": {
-    "username": "ShiDai567"
+    "username": "ShiDai567",
+    "email": "shidai567@outlook.com"
   },
   "records": {
     "NS": [
