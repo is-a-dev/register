@@ -1,0 +1,13 @@
+{
+  "description": "Personal learning project - DeepTutor self-hosted access",
+  "owner": {
+    "username": "zhang1564253869",
+    "email": "zhang1564253869@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "colin.ns.cloudflare.com",
+      "pat.ns.cloudflare.com"
+    ]
+  }
+}
