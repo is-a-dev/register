@@ -1,16 +1,18 @@
 {
-  "owner": {
-    "username": "101AGILabs"
-  },
-  "records": {
-    "MX": [
-      {
-        "target": "smtp.foundermail.mx",
-        "priority": 10
-      }
-    ],
-    "TXT": [
-      "v=spf1 include:foundermail.mx ~all"
-    ]
-  }
+"owner": {
+"username": "101AGILabs",
+"email": "101agilabs@gmail.com"
+},
+"records": {
+"MX": [
+{
+"target": "smtp.foundermail.mx",
+"priority": 10
+}
+],
+"TXT": [
+"v=spf1 include:foundermail.mx ~all"
+],
+"URL": "https://bwfp-live.vercel.app/api/identity"
+}
 }
