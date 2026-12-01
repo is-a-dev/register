@@ -1,9 +1,9 @@
 {
-  \"owner\": {
-    \"username\": \"xwah\",
-    \"email\": \"xwah@users.noreply.github.com\"
+  "owner": {
+    "username": "xwah",
+    "email": "xwah@users.noreply.github.com"
   },
-  \"records\": {
-    \"A\": [\"163.192.40.216\"]
+  "records": {
+    "A": ["163.192.40.216"]
   }
 }
