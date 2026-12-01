@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "Tsalami163",
+    "email": "kieren.edwards@outlook.com"
+  },
+  "records": {
+    "NS": ["cartman.ns.cloudflare.com", "crystal.ns.cloudflare.com"]
+  }
+}
