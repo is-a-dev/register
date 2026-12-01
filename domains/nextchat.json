@@ -1,5 +1,1 @@
-{
-  "owner": { "username": "shadowrehman" },
-  "records": { "CNAME": "shadowrehman.github.io" },
-  "proxied": true
-}
+{"owner":{"username":"shadowrehman"},"proxied":true,"records":{"CNAME":"shadowrehman.github.io"}}
