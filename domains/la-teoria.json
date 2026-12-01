@@ -3,9 +3,7 @@
     "username": "smartdecasa121-pixel",
     "email": "smartdecasa121@gmail.com"
   },
-  "domain": "la-teoria",
-  "subdomain": "la-teoria",
-  "record": {
+  "records": {
     "A": ["190.230.18.104"]
   },
   "proxied": false
