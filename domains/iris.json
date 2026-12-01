@@ -3,6 +3,6 @@
     "username": "iriss-dev"
   },
   "records": {
-    "A": ["181.163.166.166"]
+    "CNAME": "irissdev.duckdns.org" 
   }
 }
