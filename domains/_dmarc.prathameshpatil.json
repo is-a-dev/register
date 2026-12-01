@@ -6,7 +6,7 @@
   },
   "records": {
     "TXT": [
-      "v=DMARC1; p=none; rua=mailto:prathamesh@prathameshpatil.is-a.dev",
+      "v=DMARC1; p=none; rua=mailto:prathamesh@prathameshpatil.is-a.dev"
     ]
   }
 }
