@@ -3,6 +3,8 @@
         "username": "ctrlaltspace"
     },
     "records": {
-        "CNAME": "csl-website-dyt.pages.dev"
-    }
+        "CNAME": "csl-website-dyt.pages.dev",
+        "TXT": "google-site-verification=v4j9TgSaWPzczMCxzBSyKVGbK7OmqcmDrXQW7EJiUSY"
+    },
+    "proxied": true
 }
