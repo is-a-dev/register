@@ -1,0 +1,1 @@
+{"description":"DMARC policy for bigfigs.is-a.dev","owner":{"username":"bigfigs84-hash","email":"bigfigs84@gmail.com"},"records":{"TXT":"v=DMARC1; p=none; rua=mailto:postmaster@bigfigs.is-a.dev"}}
