@@ -1,8 +1,9 @@
 {
-    "owner": {
-        "username": "ooHUDoo"
-    },
-    "records": {
-        "CNAME": "ooHUDoo.dev"
-    }
+  "owner": {
+    "username": "ooHUDoo",
+    "email": "officialhard@gmail.com"
+  },
+  "records": {
+    "CNAME": "oohudoo.github.io"
+  }
 }
