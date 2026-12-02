@@ -3,8 +3,8 @@
     "username": "bahati11-web"
   },
   "records": {
-    "A": [
-      "75.2.60.5"
+    "CNAME": [
+      "https://bahati11.bahatibot.workers.dev/"
     ],
     "TXT": [
       "v=spf1 include:zohomail.com ~all"
