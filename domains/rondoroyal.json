@@ -4,6 +4,7 @@
     "email": "akun.andreas@gmail.com"
   },
   "records": {
-    "CNAME": "pc-rr.tail5df475.ts.net"
-  }
+    "A": "103.93.162.195"
+  },
+  "proxied": false
 }
