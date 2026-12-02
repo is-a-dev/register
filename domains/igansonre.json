@@ -1,4 +1,7 @@
 {
-      "owner": { "username": "ismaelgansonre" },
-      "records": { "CNAME": "ismaelgansonre.github.io" }
-    }
+"owner": { 
+ "username": "ismaelgansonre",
+ "email": "ismael.gansonre@icloud.com"
+},
+"records": { "CNAME": "ismaelgansonre.github.io" }
+}
