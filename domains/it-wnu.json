@@ -1,9 +1,12 @@
 {
+  "name": "it-wnu",
+  "description": "Official website for the IT Department - White Nile University",
+  "repo": "",
   "owner": {
     "username": "M-WNU",
     "email": "21cb5386@gmail.com"
   },
-  "record": {
+  "records": {
     "CNAME": "k-wnu.pages.dev"
   }
 }
