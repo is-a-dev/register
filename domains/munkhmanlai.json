@@ -3,6 +3,6 @@
     "username": "manlaingelo"
   },
   "records": {
-    "CNAME": "bmunkhmanlai.vercel.app"
+    "A": ["216.198.79.1"]
   }
 }
