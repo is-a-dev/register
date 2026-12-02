@@ -1,13 +1,8 @@
 {
   "owner": {
-    "username": "pandora25",
-    "email": "pandaisthebest.21cent@outlook.com"
+    "username": "pandora25"
   },
-  "description": "Lara's SkinBom skincare shop",
   "records": {
-    "NS": [
-      "liv.ns.cloudflare.com",
-      "vasilii.ns.cloudflare.com"
-    ]
+    "CNAME": "lara-skinbom.pages.dev"
   }
 }
