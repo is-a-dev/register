@@ -2,7 +2,9 @@
   "owner": {
     "username": "abolfazlyousefi5"
   },
-  "A": [
-  "216.198.79.1"
-]
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ]
+  }
 }
