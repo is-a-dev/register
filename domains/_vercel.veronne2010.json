@@ -1,0 +1,9 @@
+{
+  "description": "vercel",
+  "owner": {
+    "username": "veronne2010"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=fit-mcp.veronne2010.is-a.dev,8acdc17305fe58faae46"
+  }
+}
