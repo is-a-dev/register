@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "ARYAN007H",
+    "email": "humon.dev@gmail.com"
+  },
+  "proxied": true,
+  "records": {
+    "CNAME": "humon.pages.dev",
+    "TXT": "google-site-verification=rvuDFMkSHK7jUVYPXjWL7zVg3IIiUY2IMsQj9eBQGFQ"
+  }
+}
