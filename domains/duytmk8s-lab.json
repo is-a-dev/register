@@ -4,6 +4,6 @@
     "email": "tranminhduy1912@gmail.com"
   },
   "records": {
-    "CNAME": "duytm19.github.io"
+    "CNAME": ["amos.ns.cloudflare.com", "hera.ns.cloudflare.com"]
   }
 }
