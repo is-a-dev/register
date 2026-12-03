@@ -6,11 +6,5 @@
   "records": {
     "A": ["216.198.79.1"],
     "TXT": ["vc-domain-verify=hayderghribi.is-a.dev,652a9f631464ad46d82e"]
-  },
-  "subdomains": {
-    "www": {
-      "CNAME": "4a2a4609aabe4b00.vercel-dns-017.com.",
-      "TXT": ["vc-domain-verify=www.hayderghribi.is-a.dev,44727ab248da5b3e3bc5"]
-    }
   }
 }
