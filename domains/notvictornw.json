@@ -3,9 +3,6 @@
     "username": "notvictornw"
   },
   "records": {
-    "A": ["216.198.79.1"],
-    "TXT": {
-      "_vercel": "vc-domain-verify=notvictornw.is-a.dev,09a84f68d48ca997515c"
-    }
+    "A": ["216.198.79.1"]
   }
 }
