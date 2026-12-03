@@ -1,0 +1,1 @@
+{"owner":{"username":"yuhe6969"},"records":{"MX":[{"priority":10,"target":"mx.zoho.com"},{"priority":20,"target":"mx2.zoho.com"},{"priority":50,"target":"mx3.zoho.com"}],"TXT":["v=spf1 include:zohomail.com ~all","zoho-verification=zb81762036.zmverify.zoho.com"]}}
