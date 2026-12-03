@@ -1,6 +1,10 @@
 {
-  "owner": { "username": "danielserhal08-max" },
+  "owner": {
+    "username": "danielserhal08-max"
+  },
   "records": {
-    "MX": [ { "target": "smtp.grabmail.io", "priority": 10 } ]
+    "MX": [
+      { "target": "smtp.grabmail.io", "priority": 10 }
+    ]
   }
 }
