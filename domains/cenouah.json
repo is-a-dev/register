@@ -1,8 +1,8 @@
 {
   "owner": {
-    "username": "cenouah"
+    "username": "cenouah",
   },
   "records": {
-    "CNAME": "https://portfilo-beryl.vercel.app/"
+    "CNAME": "cname.vercel-dns.com"
   }
 }
