@@ -1,0 +1,22 @@
+{
+  "owner": {
+    "username": "veronne2010"
+  },
+  "records": {
+    "MX": [
+      {
+        "target": "mx1.larksuite.com",
+        "priority": 1
+      },
+      {
+        "target": "mx2.larksuite.com",
+        "priority": 5
+      },
+      {
+        "target": "mx3.larksuite.com",
+        "priority": 10
+      }
+    ],
+    "TXT": "verification-code-site-App_lark=FKPQcecGvPgRrnbTkPW1, v=spf1 +include:spf.onlarksuite.com -all"
+  }
+}
