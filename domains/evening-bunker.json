@@ -1,11 +1,11 @@
 {
-  "description": "Free open-source browser multiplayer party game Bunker Online",
+  "description": "Open-source Vanilla JS web application and JSON deck builder",
   "repo": "https://github.com",
   "owner": {
     "username": "t3go22",
     "email": "t3go22@://github.com"
   },
-  "record": {
+  "records": {
     "CNAME": "t3go22.github.io"
   }
 }
