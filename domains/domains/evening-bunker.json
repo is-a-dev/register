@@ -1,0 +1,11 @@
+{
+  "description": "Open-source Vanilla JS web application and JSON deck builder",
+  "repo": "https://github.com/t3go22/bunker",
+  "owner": {
+    "username": "t3go22",
+    "email": "bakhmetev.2005@gmail.com"
+  },
+  "records": {
+    "CNAME": "t3go22.github.io"
+  }
+}
