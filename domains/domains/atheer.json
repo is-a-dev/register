@@ -1,0 +1,29 @@
+{
+  "description": "Atheer Agency - developer portfolio and project hub",
+  "repo": "https://github.com/atheer-socialflow/atheer-portfolio",
+  "owner": {
+    "username": "atheer-socialflow",
+    "email": "atheer.agency.so@gmail.com"
+  },
+  "records": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "MX": [
+      {
+        "target": "mx1.improvmx.com",
+        "priority": 10
+      },
+      {
+        "target": "mx2.improvmx.com",
+        "priority": 20
+      }
+    ],
+    "TXT": [
+      "v=spf1 include:spf.improvmx.com ~all"
+    ]
+  }
+}
