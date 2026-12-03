@@ -1,8 +1,9 @@
 {
-    "owner": {
-        "username": "officialhazim42"
-    },
-    "records": {
-        "CNAME": "officialhazim42.github.io"
-    }
+  "owner": {
+    "username": "officialhazim42",
+    "email": "hazimbashir.dev@gmail.com"
+  },
+  "records": {
+    "CNAME": "officialhazim42.github.io"
+  }
 }
