@@ -1,0 +1,11 @@
+{
+  "description": "KernelForge Win11 HVCI-safe WinUSB & UMDF 2.0 Driver Studio and Public SDK",
+  "repo": "https://github.com/kernelforgestudio/kernelforge-win11-sdk",
+  "owner": {
+    "username": "kernelforgestudio",
+    "email": "kernelforgestudio@gmail.com"
+  },
+  "records": {
+    "CNAME": "kernelforge-studio.pages.dev"
+  }
+}
