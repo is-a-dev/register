@@ -5,8 +5,9 @@
     "email": "furina.dev13@gmail.com"
   },
   "records": {
-    "A": [
-      "52.36.190.237"
-    ]
+    "URL": "http://89.106.73.11:26404"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }
