@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "dheza-maker",
+    "email": "chaazhr@gmai.com"
+  },
+  "record": {
+    "NS": [
+      "eva.ns.cloudflare.com",
+      "hassan.ns.cloudflare.com"
+    ]
+  }
+}
