@@ -1,0 +1,12 @@
+{
+  "name": "wayn-tabib",
+  "description": "Application pour trouver un medecin a Khemis Miliana",
+  "repo": "https://github.com/memesfunnyyahhh-beep/register",
+  "owner": {
+    "username": "memesfunnyyahhh-beep",
+    "email": "faitf1791@gmail.com"
+  },
+  "record": {
+    "CNAME": "wayn-tabib.netlify.app"
+  }
+}
