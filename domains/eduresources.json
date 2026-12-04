@@ -1,0 +1,10 @@
+{
+    "$schema": "../schema.json",
+    "owner": {
+        "username": "TheDeveloper-ai",
+        "email": "j0multinational@gmail.com"
+    },
+    "record": {
+        "CNAME": "https://edu-resources.j0multinational.workers.dev/"
+    }
+}
