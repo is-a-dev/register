@@ -1,0 +1,13 @@
+{
+  "description": "SPEX — a free AI assistant (Supreme, Power, Expert, X-factor) created by SHAHARIAR HAQUE SHAFI. Chat, photo making, smart voice and study help in Bangla, English and more languages.",
+  "owner": {
+    "username": "ytshafi90-svg",
+    "email": "YOUR_EMAIL"
+  },
+  "record": {
+    "CNAME": "cname.vercel-dns.com",
+    "TXT": [
+      "vc-domain-verify=spex.is-a.dev,2cd65090e67cd9fa423b"
+    ]
+  }
+}
