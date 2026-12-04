@@ -1,8 +1,10 @@
+
 {
   "owner": {
-    "username": "SVyeole08"
+    "username": "SVyeole08",
+    "email": "sarvadnyayeole.contact@gmail.com"
   },
   "records": {
-    "CNAME": "https://portfolio-ukso.onrender.com/"
+    "A": ["216.24.57.1"]
   }
 }
