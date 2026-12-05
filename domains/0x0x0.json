@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "aapka-github-username",
+    "email": "aapki-email@example.com"
+  },
+  "records": {
+    "CNAME": "internflow.netlify.app"
+  }
+}
