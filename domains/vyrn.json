@@ -13,7 +13,8 @@
         "TXT": [
             "zoho-verification=zb92046692.zmverify.zoho.com",
             "google-site-verification=Dos2hp_PmLS6gS3LT0q-PTkCrHQXO-6ok2sHUaq3Wp8",
-            "v=spf1 include:zohomail.com ~all"
+            "v=spf1 include:zohomail.com ~all",
+            "hosting-site=vyrndev-web"
         ]
     }
 }
