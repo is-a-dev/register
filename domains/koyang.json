@@ -1,0 +1,11 @@
+{
+  "description": "Official hub and project showcase for YouTuber Koyang (고얭이)",
+  "repo": "https://github.com/happyheeon/koyang",
+  "owner": {
+    "username": "happyheeon",
+    "email": "heeonhappy@gmail.com"
+  },
+  "records": {
+    "CNAME": "koyang.pages.dev"
+  }
+}
