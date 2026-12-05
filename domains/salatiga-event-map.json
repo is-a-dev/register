@@ -1,9 +1,10 @@
 {
+  "description": "Salatiga Event Map — events and live CCTV map for Salatiga, Indonesia",
   "owner": {
     "username": "PatrickNoFilter",
     "email": "patrisius.wr@gmail.com"
   },
-  "record": {
+  "records": {
     "AAAA": [
       "2607:e0c0:3:4::226"
     ]
