@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "nottra-dev",
+    "email": "admin@nottra.is-a.dev"
+  },
+  "records": {
+    "CNAME": "nottra.netlify.app"
+  }
+}
