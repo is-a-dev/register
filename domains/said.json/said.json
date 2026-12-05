@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "mailsaadia24-bot",
+    "email": "mailsaadia24@gmail.com"
+  },
+  "domain": "said",
+  "subdomain": "said",
+  "record": {
+    "CNAME": "cosmic-klepon-6ef46e.netlify.app"
+  },
+  "proxied": false
+}
