@@ -3,6 +3,7 @@
     "username": "widgettree",
     "email": "widgettree.dev@gmail.com"
   },
+  "proxied": true,
   "records": {
     "CNAME": "widgettree.github.io",
     "TXT": [
