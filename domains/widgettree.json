@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "widgettree",
+    "email": "widgettree.dev@gmail.com"
+  },
+  "proxied": true,
+  "records": {
+    "CNAME": "widgettree.github.io",
+    "TXT": [
+      "google-site-verification=w2mos7pbCeCnwB5MSggvn3Ss5rVoML0Ld3WJmOu_shg"
+    ]
+  }
+}
