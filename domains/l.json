@@ -1,9 +1,12 @@
 {
   "owner": {
-    "username": "xkcdnerd",
-    "email": "evanwang330@gmail.com"
+    "username": "LyrexoNet",
+    "email": "me@lyrexo.net"
   },
   "records": {
-    "URL": "https://nerd.is-a.dev"
+    "NS": [
+      "hera.ns.cloudflare.com",
+      "kip.ns.cloudflare.com"
+    ]
   }
 }
