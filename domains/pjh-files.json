@@ -1,0 +1,10 @@
+{
+  "description": "Personal file transfer site",
+  "owner": {
+    "username": "Panjh-keep",
+    "email": "panjh1997971617@163.com"
+  },
+  "record": {
+    "NS": ["danica.ns.cloudflare.com", "syeef.ns.cloudflare.com"]
+  }
+}
