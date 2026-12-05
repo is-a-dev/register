@@ -1,0 +1,17 @@
+{
+  "description": "QA lab mail endpoint",
+  "owner": {
+    "username": "enflure"
+  },
+  "records": {
+    "MX": [
+      {
+        "target": "tgqa-3788-mail.is-a.dev",
+        "priority": 10
+      }
+    ],
+    "A": [
+      "51.255.71.184"
+    ]
+  }
+}
