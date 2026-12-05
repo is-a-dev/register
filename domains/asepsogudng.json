@@ -5,10 +5,7 @@
     "username": "Kontoladon4",
     "email": "dikipurnamaumbara@gmail.com"
   },
-  "records": [
-    {
-      "type": "CNAME",
-      "value": "asepsogudng.netlify.app"
-    }
-  ]
+  "records": {
+    "CNAME": "asepsogudng.netlify.app"
+  }
 }
