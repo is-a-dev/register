@@ -20,7 +20,8 @@
       }
     ],
     "TXT": [
-      "zoho-verification=zb09851665.zmverify.zoho.in"
+      "zoho-verification=zb09851665.zmverify.zoho.in",
+      "v=spf1 include:zoho.in -all"
     ]
   },
   "proxied": true
