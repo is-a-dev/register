@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "davidcargosegura-oss",
+    "email": "david.cargosegura@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "cosmin.ns.cloudflare.com",
+      "sue.ns.cloudflare.com"
+    ]
+  }
+}
