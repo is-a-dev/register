@@ -1,9 +1,14 @@
 {
+  "name": "asepsogudng",
+  "description": "Website portfolio / personal project saya",
   "owner": {
     "username": "Kontoladon4",
     "email": "dikipurnamaumbara@gmail.com"
   },
-  "record": {
-    "CNAME": "asepsogudng.netlify.app"
-  }
+  "records": [
+    {
+      "type": "CNAME",
+      "value": "asepsogudng.netlify.app"
+    }
+  ]
 }
