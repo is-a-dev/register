@@ -3,8 +3,8 @@
     "username": "nottra-dev",
     "email": "contact@nottra.is-a.dev"
   },
+  "proxied": false,
   "records": {
-    "CNAME": "gina-nottra.vercel.app",
-    "proxied": false
+    "CNAME": "gina-nottra.vercel.app"
   }
 }
