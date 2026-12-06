@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "nottra-dev",
+    "email": "contact@nottra.is-a.dev"
+  },
+  "proxied": false,
+  "records": {
+    "CNAME": "leadmachine-nottra.vercel.app"
+  }
+}
