@@ -1,0 +1,10 @@
+{
+  "description": "Personal web server, APIs, and experimental projects by uniokmit",
+  "owner": {
+    "username": "uniokmit",
+    "email": "uniokmit@gmail.com"
+  },
+  "records": {
+    "CNAME": "uniokmit-web.onrender.com"
+  }
+}
