@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "thevoltcoder"
+    "username": "thevoltcoder",
+    "email": "thevoltcoder@gmail.com"
   },
   "records": {
     "CNAME": "audre.tvcd.workers.dev"
