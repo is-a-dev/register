@@ -1,1 +1,8 @@
-{"owner":{"username":"CyberBoy50"},"records":{"CNAME":"cyberboy50.github.io"}}
+{
+  "owner": {
+    "username": "CyberBoy50"
+  },
+  "records": {
+    "CNAME": "cyberboy50.github.io"
+  }
+}

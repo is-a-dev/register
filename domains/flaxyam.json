@@ -6,6 +6,6 @@
     "URL": "https://flaxyam.minordev.workers.dev"
   },
   "redirect_config": {
-  "redirect_paths": true
+    "redirect_paths": true
   }
 }
