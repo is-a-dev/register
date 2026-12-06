@@ -1,0 +1,10 @@
+{
+    "description": "Personal network monitoring dashboard for learning server administration and network security",
+    "owner": {
+        "username": "Ivanych28",
+        "email": "syrvachev2008@mail.ru"
+    },
+    "records": {
+        "A": ["144.31.140.123"]
+    }
+}
