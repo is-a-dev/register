@@ -5,7 +5,9 @@
   },
   "records": {
     "CNAME": "pwr-c0n-7d9.pages.dev",
-    "MX": [ "email.voidstar-games.com" ]
+    "MX": [
+      "email.voidstar-games.com"
+    ]
   },
   "proxied": true
 }

@@ -1,1 +1,8 @@
-{"owner":{"username":"gpcseller"},"records":{"CNAME":"gpcseller.github.io"}}
+{
+  "owner": {
+    "username": "gpcseller"
+  },
+  "records": {
+    "CNAME": "gpcseller.github.io"
+  }
+}
