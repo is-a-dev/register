@@ -1,0 +1,11 @@
+{
+  "description": "SpeedLog - GPS speed tracking for windsurfers",
+  "repo": "https://github.com/pavelzajicek75-ops/surfspeed",
+  "owner": {
+    "username": "pavelzajicek75-ops",
+    "email": "pavel.zajicek75@gmail.com"
+  },
+  "records": {
+    "CNAME": "pavelzajicek75-ops.github.io"
+  }
+}
