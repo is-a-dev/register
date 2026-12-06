@@ -5,7 +5,6 @@
   },
   "proxied": false,
   "records": {
-    "A": ["104.18.4.103"],
-    "TXT": "hosting-site=gen-lang-client-0520782004"
+    "CNAME": "gen-lang-client-0520782004.web.app"
   }
 }
