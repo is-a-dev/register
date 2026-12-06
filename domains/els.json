@@ -1,0 +1,10 @@
+{
+  "description": "Personal developer blog",
+  "owner": {
+    "username": "ShiDai567",
+    "email": "shidai567@outlook.com"
+  },
+  "records": {
+    "CNAME": "blog.elsworld.cn"
+  }
+}
