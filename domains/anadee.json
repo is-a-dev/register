@@ -1,10 +1,12 @@
 {
   "owner": {
-    "username": "Anadee11"
+    "username": "Anadee11",
+    "email": "work.anadee@gmail.com"
   },
   "records": {
     "A": [
-      "75.2.60.5"
+      "216.198.79.1",
+      "64.29.17.1"
     ]
   }
 }
