@@ -1,0 +1,13 @@
+{
+  "description": "Personal developer portfolio and network lab",
+  "owner": {
+    "username": "sighanseln",
+    "email": "sighanseln@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "chad.ns.cloudflare.com",
+      "mira.ns.cloudflare.com"
+    ]
+  }
+}
