@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "win-init",
+    "email": "maslokirila@gmail.com"
+  },
+  "records": {
+    "A": ["91.247.76.23"],
+    "MX": ["win-init.is-a.dev"],
+    "TXT": ["v=spf1 a mx ~all"]
+  }
+}
