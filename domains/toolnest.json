@@ -1,0 +1,12 @@
+{
+  "name": "toolnest",
+  "description": "Free online tools - ToolNest",
+  "owner": {
+    "username": "NOURDDINEBAGHDADI",
+    "email": "ano695093@gmail.com"
+  },
+  "record": {
+    "CNAME": "toolnest.ano695093.workers.dev"
+  },
+  "proxied": true
+}
