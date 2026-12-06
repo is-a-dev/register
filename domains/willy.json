@@ -1,10 +1,10 @@
 {
   "owner": {
     "username": "W4W1",
-    "discord": "brody_1406"
+    "discord": "brody_1405"
   },
   "records": {
-    "CNAME": "http://78.154.103.12:17110"
+    "A": ["78.154.103.12"]
   },
   "proxied": true
 }
