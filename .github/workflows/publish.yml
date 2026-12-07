@@ -16,14 +16,15 @@ concurrency:
 
 jobs:
     dns:
+        if: github.event.repository.fork == false
         name: DNS
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
-            - uses: gacts/install-dnscontrol@890ba3249712c51203ccb7aba63307c0091e921b # v1.3.4
+            - uses: gacts/install-dnscontrol@f57e617cf52ee0c25df830201d9ada2ce69679f3 # v1.3.5
               with:
-                  version: 4.14.0
+                  version: 4.46.0
 
             - name: Generate creds.json
               run: echo '{"cloudflare":{"TYPE":"CLOUDFLAREAPI","apitoken":"$CLOUDFLARE_API_TOKEN"}}' > ./creds.json

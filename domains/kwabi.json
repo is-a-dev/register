@@ -1,9 +1,15 @@
 {
-  "owner": {
-    "username": "ShadowRaider12",
-    "email": "kdakowuah@gmail.com"
-  },
-  "records": {
-    "CNAME": "shadowraider12.github.io"
-  }
+    "owner": {
+        "username": "zeriabit",
+        "email": "kdakowuah@gmail.com"
+    },
+    "records": {
+        "CNAME": "zeriabit.github.io",
+        "MX": [
+            "mx1.improvmx.com",
+            "mx2.improvmx.com"
+        ],
+        "TXT": ["v=spf1 include:spf.improvmx.com ~all"]
+    },
+    "proxied": true
 }
