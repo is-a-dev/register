@@ -1,0 +1,22 @@
+{
+  "owner": {
+    "username": "iVortexx",
+    "email": "nbitro083@gmail.com"
+  },
+  "records": {
+    "A": ["216.198.79.1"],
+    "CNAME": {
+      "www": "07b6fb3d0aa5d5a2.vercel-dns-017.com"
+    },
+    "TXT": [
+      {
+        "name": "_vercel",
+        "value": "vc-domain-verify=mohamed-hany.is-a.dev,aea20c144af9f5236eaf"
+      },
+      {
+        "name": "_vercel",
+        "value": "vc-domain-verify=www.mohamed-hany.is-a.dev,b1f5855014a6de26203a"
+      }
+    ]
+  }
+}
