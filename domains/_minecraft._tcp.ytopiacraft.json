@@ -1,0 +1,16 @@
+{
+  "owner": {
+    "username": "Jjlop55",
+    "email": "elisejsitnikov29@gmail.com"
+  },
+  "records": {
+    "SRV": [
+      {
+        "priority": 0,
+        "weight": 0,
+        "port": 30046,
+        "target": "tcp.cloudpub.ru"
+      }
+    ]
+  }
+}
