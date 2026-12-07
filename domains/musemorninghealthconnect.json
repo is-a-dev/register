@@ -1,8 +1,9 @@
 {
-    "owner": {
-        "username": "HitomiYoshinoJP"
-    },
-    "records": {
-        "CNAME":  "hitomiyoshinojp.github.io"
-    }
+  "owner": {
+    "username": "HitomiYoshinoJP",
+    "email": "hitomiyoshinojp@gmail.com"
+  },
+  "records": {
+    "CNAME": "hitomiyoshinojp.github.io"
+  }
 }
