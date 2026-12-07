@@ -1,4 +1,9 @@
 {
-    "owner": { "username": "wj-wyt" },
-    "record": { "A": ["47.122.106.5"] }
+  "owner": {
+    "username": "zhishituboshu",
+    "email": "1874396671@qq.com"
+  },
+  "records": {
+    "A": ["47.122.106.5"]
+  }
 }
