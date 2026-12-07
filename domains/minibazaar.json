@@ -1,0 +1,11 @@
+{
+  "description": "MiniBazaar — Persian-first marketplace and discovery directory for Telegram Mini Apps and bots",
+  "repo": "https://github.com/mohammad-modares/persian-miniapp-marketplace",
+  "owner": {
+    "username": "mohammad-modares",
+    "email": "luckyflopbtt@gmail.com"
+  },
+  "record": {
+    "CNAME": "minibazaar.netlify.app"
+  }
+}
