@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "your-github-username"
+  },
+  "records": {
+    "CNAME": "your-vercel-domain.vercel.app"
+  },
+  "proxied": true
+}
