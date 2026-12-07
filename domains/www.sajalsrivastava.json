@@ -1,0 +1,11 @@
+{
+  "description": "WWW record for Sajal Srivastava portfolio",
+  "repo": "https://github.com/onlyysajal/SAJAL",
+  "owner": {
+    "username": "onlyysajal",
+    "email": "onlyy.sajal@gmail.com"
+  },
+  "records": {
+    "CNAME": "sajalsrivastava.netlify.app"
+  }
+}
