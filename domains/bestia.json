@@ -1,9 +1,12 @@
 {
-  "description": "Bestia's personal developer portfolio",
+  "description": "Angel's personal developer portfolio (self-hosted on Oracle Free Tier)",
   "owner": {
     "username": "BestiaStudioDeveloper"
   },
   "records": {
-    "CNAME": "bestiastudiodeveloper.github.io"
+    "URL": "http://80.225.186.63:8080"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }
