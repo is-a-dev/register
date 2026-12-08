@@ -1,9 +1,11 @@
 {
   "owner": {
-    "username": "henneth-annun",
+    "username": "vault-goy",
     "email": "haikalfibraayirprasta7@gmail.com"
   },
   "records": {
-    "CNAME": "vault-goy.netlify.app"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }
