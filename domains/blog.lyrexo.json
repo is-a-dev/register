@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "LyrexoNet",
+    "email": "me@lyrexo.net"
+  },
+  "records": {
+    "URL": "https://blog.lyrexo.net"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
