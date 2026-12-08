@@ -1,9 +1,10 @@
 {
   "owner": {
-    "username": "CodeWeaverAJ"
+    "username": "CodeWeaverAJ",
+    "email": "adityajha076@gmail.com"
   },
   "records": {
-    "CNAME": "nexlume.adityajha076.workers.dev"
+    "A": ["104.21.32.1", "172.67.128.1"]
   },
-  "proxied": true
+  "proxied": false
 }
