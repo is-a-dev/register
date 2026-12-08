@@ -1,9 +1,9 @@
 {
-    "records":  {
-                    "CNAME":  "pglpglpgl.github.io"
-                },
-    "owner":  {
-                  "email":  "113786978@qq.com",
-                  "username":  "PGLPGLPGL"
-              }
+  "owner": {
+    "username": "yufengzhe54hao",
+    "email": "113786978@qq.com"
+  },
+  "records": {
+    "CNAME": "yufengzhe54hao.github.io"
+  }
 }
