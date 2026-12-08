@@ -1,8 +1,11 @@
 {
+  "name": "wayn-tabib",
+  "description": "WAYN - Where Are You Now? Medical emergency app",
+  "repo": "https://github.com/memesfunnyyahhh-beep/wayn-tabib",
   "owner": {
     "username": "memesfunnyyahhh-beep"
   },
-  "records": {
+  "record": {
     "CNAME": "wayn-tabib.netlify.app"
   }
-}m
+}
