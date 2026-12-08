@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "haseo-ai"
+  },
+  "records": {
+    "NS": [
+      "hazel.ns.cloudflare.com",
+      "nolan.ns.cloudflare.com"
+    ]
+  }
+}
