@@ -1,8 +1,9 @@
+
 {
-  "owner": {
-    "username": "BIGchrxs"
-  },
-  "records": {
-    "A": ["216.150.1.1"]
-  }
+    "owner": {
+        "username": "BIGchrxs"
+    },
+    "records": {
+        "CNAME": "9723a8823840f077.vercel-dns-016.com"
+    }
 }
