@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "thunderbird-max"
+    "username": "thunderbird-max",
+    "email": "amoghkiranbhise@gmail.com"
   },
   "records": {
     "CNAME": "thunderbird-dev.pages.dev"
