@@ -5,8 +5,9 @@
   },
   "records": {
     "NS": [
-      "first-nameserver.ns.cloudflare.com",
-      "second-nameserver.ns.cloudflare.com"
+      "violet.ns.cloudflare.com",
+      "bill.ns.cloudflare.com"
     ]
   }
 }
+
