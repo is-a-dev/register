@@ -14,11 +14,15 @@ concurrency:
 
 jobs:
     tests:
+        if: github.event.repository.fork == false
         name: Tests
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@v6
+            - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
-            - uses: is-a-dev/dnscontrol-action@main
+            - uses: gacts/install-dnscontrol@f57e617cf52ee0c25df830201d9ada2ce69679f3 # v1.3.5
               with:
-                  args: check
+                  version: 4.46.0
+
+            - name: Run DNSControl checks
+              run: dnscontrol check

@@ -1,9 +1,8 @@
 {
   "owner": {
-    "username": "techy",
-    "twitter": "tech_dude1"
+    "username": "techy"
   },
   "records": {
-    "CNAME": "techy.github.io"
+    "URL": "https://github.com/techy"
   }
 }

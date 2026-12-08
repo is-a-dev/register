@@ -1,10 +1,11 @@
+
 {
   "owner": {
-    "username": "devanshyadav2010",
-    "email": "dev8adam576@gmail.com",
-    "twitter": "devanshyadav"
+    "username": "Devansh-567"
   },
   "records": {
-    "CNAME": "devanshyadav2010.github.io"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }
