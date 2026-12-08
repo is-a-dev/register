@@ -4,6 +4,6 @@
     "email": "ton-email@exemple.com"
   },
   "records": {
-    "CNAME": "cname.vercel-dns.com"
+    "TXT": "vc-domain-verify=lydia.is-a.dev,33273c6bf6d483e45592"
   }
 }
