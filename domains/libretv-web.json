@@ -4,7 +4,7 @@
         "email": "lucktumo@gmail.com"
     },
     "records": {
-        "CNAME": "libretv-web.lucktumo.workers.dev"
+        "URL": "https://libretv-web.lucktumo.workers.dev"
     },
     "proxied": true
 }
