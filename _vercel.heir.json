@@ -1,0 +1,8 @@
+{
+    "owner": {
+        "username": "your-github-username"
+    },
+    "records": {
+        "TXT": "vc-domain-verify=heir.is-a.dev,87c7307fc3c52b5f6d76"
+    }
+}
