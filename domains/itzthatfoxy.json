@@ -1,0 +1,16 @@
+{
+  "owner": {
+    "username": "cadenultima-glitch"
+  },
+  "records": {
+    "URL": "https://raid-rest-span-nose.trycloudflare.com"
+  },
+  "redirect_config": {
+    "custom_paths": {
+      "/youtube": "https://youtube.com/@foxdoingthemacerena3am?si=zQNZBTVQxEvIVIDo",
+      "/foxden": "https://cadenultima-glitch.github.io/Fox-Den-Project/",
+      "/neocities": "https://caden-fox-den.neocities.org/"
+    },
+    "redirect_paths": true
+  }
+}
