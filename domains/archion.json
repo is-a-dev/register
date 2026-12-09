@@ -1,6 +1,8 @@
 {
-	"owner": {
-		"username": "archion11",
-		"CNAME": "archion11.codeberg.page",
+    "owner": {
+	    "username": "archion11",
+    }
+    "records": {
+        "CNAME": "codeberg.page",
 	}
 }
