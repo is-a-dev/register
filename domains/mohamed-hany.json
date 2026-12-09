@@ -4,6 +4,6 @@
     "email": "nbitro083@gmail.com"
   },
   "records": {
-    "CNAME": "mohamedhanyportfolio.vercel.app"
+    "A": ["216.198.79.1"]
   }
 }
