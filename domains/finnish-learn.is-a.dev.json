@@ -1,0 +1,13 @@
+{
+  "description": "A website for learning Finnish",
+  "owner": {
+    "username": "eelisteng",
+    "email": "eelis.teng@gmail.com"
+  },
+  "record": {
+    "CNAME": "eelisteng.github.io",
+    "TXT": [
+      "731f556c65008f216473e32fdb9fda"
+    ]
+  }
+}
