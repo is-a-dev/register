@@ -1,9 +1,10 @@
 
 {
-"owner": {
-"username": "HikkunJP"
-},
-"record": {
-"URL": "https://github.com/HikkunJP"
-}
+  "owner": {
+    "username": "HikkunJP"
+    "email": "mkytify99@live.jp"
+  },
+  "record": {
+    "A": ["57.158.78.28"]
+  }
 }
