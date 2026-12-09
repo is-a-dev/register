@@ -1,10 +1,13 @@
 {
+  "name": "wayn-tabib",
+  "description": "a page that has all my projects and social media links in one place",
+  "repo": "https://github.com/wayn-tabib/wayn-tabib",
   "owner": {
-    "username": "memesfunnyyahhh-beep",
-    "email": "faitf1791@gmail.com"
+    "username": "wayn-tabib",
+    "email": "wayntabib@gmail.com"
   },
-  "records": {
-    "CNAME": "wayn-tabib.netlify.app"
+  "record": {
+    "CNAME": "wayn-tabib.github.io"
   },
-  "proxied": false
+  "subdomain": "wayn-tabib"
 }
