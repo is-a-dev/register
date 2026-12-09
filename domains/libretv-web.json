@@ -1,6 +1,7 @@
 {
     "owner": {
-        "username": "lucktumo-wq"
+        "username": "lucktumo-wq",
+        "email": "lucktumo@gmail.com"
     },
     "records": {
         "CNAME": "libretv-web.lucktumo.workers.dev"
