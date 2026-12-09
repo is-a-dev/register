@@ -1,0 +1,11 @@
+{
+  "name": "tabel-bil",
+  "description": "Personal website of the «Табель Б.И.Л.» app — shift, pay and cash tracking for small construction crews, built on Google Apps Script with a Telegram bot.",
+  "owner": {
+    "username": "ludo1997ka-spec",
+    "email": "ludo1997ka@gmail.com"
+  },
+  "records": {
+    "CNAME": "ghs.googlehosted.com"
+  }
+}
