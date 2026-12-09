@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "shahriartanvir321-tech",
+    "email": "shahriar.tanvir@gmail.com"
+  },
+  "domain": "myai",
+  "subdomain": "myai",
+  "records": {
+    "CNAME": "myai.pages.dev"
+  },
+  "proxied": true
+}
