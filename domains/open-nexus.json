@@ -1,8 +1,10 @@
 {
   "owner": {
-    "username": "dastumpa1917-crypto"
+    "username": "dastumpa1917-crypto",
+    "email": "your-email@gmail.com"
   },
   "records": {
     "CNAME": "dastumpa1917-crypto.github.io"
   }
 }
+
