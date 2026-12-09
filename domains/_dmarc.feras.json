@@ -1,0 +1,10 @@
+{
+  "description": "DMARC for Zoho Mail on feras.is-a.dev",
+  "owner": {
+    "username": "ferasbusiness666",
+    "discord": "1072939998359343134"
+  },
+  "records": {
+    "TXT": "v=DMARC1; p=none; adkim=r; aspf=r"
+  }
+}
