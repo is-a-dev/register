@@ -4,6 +4,8 @@
     "email": "hl0933702@gmail.com"
   },
   "records": {
-    "CNAME": "cinema-world-eg.netlify.app"
+    "A": [
+      "75.2.60.5"
+    ]
   }
 }
