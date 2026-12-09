@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "sageerbaloch",
+    "email": "socialmediaflatform@gmail.com"
+  },
+  "domain": "sageerbaloch",
+  "subdomain": "sageerbaloch",
+  "records": {
+    "CNAME": "sageerbaloch.github.io"
+  }
+}
