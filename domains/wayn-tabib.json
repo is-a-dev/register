@@ -1,12 +1,9 @@
 {
-  "name": "wayn-tabib",
-  "description": "Open source project to help people in Chlef find doctors and pharmacies with maps and navigation",
-  "repo": "https://github.com/memesfunnyyahhh-beep/wayn-tabib",
   "owner": {
     "username": "memesfunnyyahhh-beep",
     "email": "faitf1791@gmail.com"
   },
-  "record": {
+  "records": {
     "CNAME": "wayn-tabib.netlify.app"
   },
   "proxied": false
