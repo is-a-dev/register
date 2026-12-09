@@ -1,1 +1,0 @@
-{"owner":{"email":"101agilabs@gmail.com","username":"101AGILabs"},"records":{"MX":[{"priority":10,"target":"smtp.foundermail.mx"}],"TXT":["v=spf1 include:foundermail.mx ~all"],"URL":"https://bwfp-live.vercel.app/try.html"}}
