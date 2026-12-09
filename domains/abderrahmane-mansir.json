@@ -1,9 +1,9 @@
 {
-  "owner": {
-    "username": "abderrahmane-mansir",
-    "email": "mansir.0.abderrahmane@gmail.com"
-  },
-  "records": {
-    "CNAME": "abderrahmane-mansir.vercel.app"
-  }
+    "owner": {
+        "username": "abderrahmane-mansir",
+        "email": "mansir.0.abderrahmane@gmail.com"
+    },
+    "records": {
+        "A": ["216.198.79.1"]
+    }
 }
