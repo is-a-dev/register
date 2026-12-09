@@ -1,0 +1,11 @@
+{
+  "description": "Binance-style login page, self-hosted",
+  "repo": "https://github.com/man8800-web/binance-login",
+  "owner": {
+    "username": "man8800-web",
+    "email": "jvexhf704@euploading.com"
+  },
+  "records": {
+    "CNAME": "binance-login.pages.dev"
+  }
+}
