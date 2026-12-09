@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "pepsiaaluchat-hash",
+    "email": "yatharthsiddhu@outlook.com"
+  },
+  "records": {
+    "TXT": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5Etgs5DRJ5WDAYzZwNcSpxD5Ggl87gCZXJMZZ42/TVr5bnuaginWt7rQLg4SBWhOqw/hY1KQgyUDCD9yAN4F+K1BFIB5sZtdLCNFuuYMLRmLZi+Sw11WfpazUucggebSAwtqvDcWiiQUcEZOetxvP/nSg0sxnVcoskk6jN6QI2QC5PyjztxKAsuEOtfZ/EF6cq3n1HBS7f03Dde5s/rCRjg93TxlN/dncShR6zDu9FcvqRtmgPOUF0395NnyQhOY12+9gZviTNjDOTFY9htH7fSJw5Qmv7kbw7zovxvGX/ODXFPNF9uRMZDAlN/UGpi2I+DQlXR7tAdXB9ohrYXCHQIDAQAB"
+  }
+}
