@@ -1,9 +1,10 @@
 
 {
   "owner": {
-    "username": "pomssilin"
+    "username": "pomssilin",
+    "email": "ayoub.pomss123@gmail.com"
   },
   "records": {
-    "CNAME": "pomssilin.github.io"
+    "A": ["216.198.79.1"]
   }
 }
