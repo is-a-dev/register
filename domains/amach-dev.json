@@ -1,4 +1,8 @@
 {
-  "owner":"",
-  "records":
+  "owner": {
+    "username": "amach-dev"
+  },
+  "records": {
+    "CNAME": "amach-dev.github.io"
+  }
 }
