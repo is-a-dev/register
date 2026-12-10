@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "nabd360ssd",
+    "email": "nabd360ssd@gmail.com"
+  },
+  "domain": "nabd360",
+  "records": {
+    "CNAME": "cname.vercel-dns.com."
+  }
+}
