@@ -3,6 +3,9 @@
           "username": "Zaroscript"
     },
     "records": {
-          "TXT": "vc-domain-verify=zaro.is-a.dev,8a12a0dadd898aa587d8"
+          "TXT": [
+                "vc-domain-verify=zaro.is-a.dev,8a12a0dadd898aa587d8",
+                "vc-domain-verify=www.zaro.is-a.dev,63122ca8d0ddc8dd78df"
+          ]
     }
 }
