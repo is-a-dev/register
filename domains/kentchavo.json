@@ -1,9 +1,9 @@
-﻿{
+{
   "owner": {
     "username": "kazutokei",
     "email": "chavo.kentjohn@gmail.com"
   },
-  "record": {
+  "records": {
     "CNAME": "cname.vercel-dns.com"
   }
 }
