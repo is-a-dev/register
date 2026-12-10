@@ -1,0 +1,13 @@
+{
+  "name": "wiksound",
+  "description": "Mongolian meme short sounds",
+  "repo": "https://github.com/aidulguun-ops/wiksound",
+  "owner": {
+    "username": "aidulguun-ops",
+    "email": "ta-uchir-email-aa-oruulna@gmail.com"
+  },
+  "record": {
+    "CNAME": "aidulguun-ops.github.io"
+  },
+  "proxied": false
+}
