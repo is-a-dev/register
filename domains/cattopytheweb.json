@@ -16,7 +16,7 @@
       }
     ],
     "TXT": [
-      "forward-email=QWdxb3FzSG1EdmlWb1I0YkFqSVBRaXFyRlZxd3JDb2VYN3RWMlExWk1STnUtbThQYURuYmp5STNTakdMN3JpNFI2a04wQQ==",
+      "forward-email=QWcxRzFZX204WFlzQ29mX0p6RTBvMVc3UFFmUkM3R1Q1am1GMjJxVzM2UV9UZWxRdzR0aFhuNDl0cS1leEMyRU93",
       "v=spf1 a include:spf.forwardemail.net include:smtp2go.com -all"
     ]
   }
