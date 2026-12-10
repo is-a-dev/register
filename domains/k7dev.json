@@ -1,6 +1,7 @@
 {
     "owner": {
-        "username": "khaled-ae-dev"
+        "username": "khaled-ae-dev",
+        "email": "YOUR-EMAIL"
     },
     "records": {
         "CNAME": "khaled-ae-dev.github.io"
