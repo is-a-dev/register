@@ -1,6 +1,9 @@
+
 {
   "owner": {
-    "username": "arifxlab"
+  "username": "arifxlab",
+  "email": "arifxlab@gmail.com"
+}
   },
   "records": {
     "TXT": "vc-domain-verify=mnemosyne-lab.is-a.dev,27f1f1b2a5fe57ade3d2"
