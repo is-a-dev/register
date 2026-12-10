@@ -1,0 +1,13 @@
+{
+  "description": "Backend API endpoint for RailWhere Indian Railways companion application",
+  "owner": {
+    "username": "vastraaitechnologiesdev",
+    "email": "vastradevofficial@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "armando.ns.cloudflare.com",
+      "samara.ns.cloudflare.com"
+    ]
+  }
+}
