@@ -6,5 +6,6 @@
   "records": {
     "TXT": "61464c6120eea523a959e18f5b27f6",
     "CNAME": "jlm-world.github.io"
-  }
+  },
+  "proxied": true
 }
