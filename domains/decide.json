@@ -1,1 +1,9 @@
-{  "owner": {    "username": "Danik25326"  },  "records": {    "A": ["216.198.79.1"],    "TXT": ["vc-domain-verify=decide.is-a.dev,b4498b8842cebfb2f793"]  }}
+{
+  "owner": {
+    "username": "Danik25326",
+    "email": "danikrut79@gmail.com"
+  },
+  "records": {
+    "A": ["216.198.79.1"]
+  }
+}
