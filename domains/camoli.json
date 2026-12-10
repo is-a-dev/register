@@ -3,11 +3,6 @@
     "username": "KajoBajo-tech"
   },
   "records": {
-    "TXT": [
-      {
-        "subdomain": "_github-pages-challenge-KajoBajo-tech",
-        "value": "9fc91d6d71ad8f456c0567c2efd1b5"
-      }
-    ]
+    "CNAME": "kajobajo-tech.github.io"
   }
 }
