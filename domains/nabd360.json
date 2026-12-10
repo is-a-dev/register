@@ -5,6 +5,7 @@
   },
   "domain": "nabd360",
   "records": {
-    "CNAME": "cname.vercel-dns.com."
+    "CNAME": "cname.vercel-dns.com.",
+    "TXT": "vc-domain-verify=nabd360.is-a.dev,2123301e9f491feaf0f3"
   }
 }
