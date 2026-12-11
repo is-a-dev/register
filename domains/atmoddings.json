@@ -1,1 +1,9 @@
-"username": "atmoddings", "email": "tagir8844@gmail.com", "CNAME": "atmoddings.github.io"
+{
+  "owner": {
+    "username": "atmoddings",
+    "email": "tagir8844@gmail.com"
+  },
+  "records": {
+    "CNAME": "atmoddings.github.io"
+  }
+}
