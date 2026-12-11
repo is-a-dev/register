@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "carlsss231-create",
+    "email": "carlsss231@outlook.com"
+  },
+  "records": {
+    "NS": [
+      "kenneth.ns.cloudflare.com",
+      "mckenzie.ns.cloudflare.com"
+    ]
+  },
+  "proxied": true
+}
