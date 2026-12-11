@@ -1,9 +1,8 @@
 {
   "owner": {
-    "email": "stephenhelk@gmail.com",
     "username": "penhele"
   },
   "records": {
-    "CNAME": "stephenhelenus.vercel.app"
+    "A": ["216.198.79.1"] 
   }
 }

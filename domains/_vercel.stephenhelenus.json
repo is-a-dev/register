@@ -1,9 +1,8 @@
 {
   "owner": {
-    "username": "penhele",
-    "email": "stephenhelk@gmail.com"
+    "username": "penhele"
   },
   "records": {
-    "TXT": "vc-domain-verify=www.stephenhelenus.is-a.dev,0aedb6e0d6ba7da35cdf"
+    "TXT": "vc-domain-verify=stephenhelenus.is-a.dev,6d706a0038554defa2da"
   }
 }
