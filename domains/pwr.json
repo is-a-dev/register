@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "pwrisbss",
+    "email": "pwr.is.bss@tuta.io"
+  },
+  "records": {
+    "CNAME": "pwr-c0n-7d9.pages.dev",
+    "MX": [ "email.voidstar-games.com" ]
+  },
+  "proxied": true
+}
