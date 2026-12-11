@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "georgesmaks",
+    "email": "smaksjo42@gmail.com"
+  },
+  "description": "Vercel TXT ownership verification",
+  "records": {
+    "TXT": "vc-domain-verify=syn.is-a.dev,4ee2120e9a4ccf909e31"
+  }
+}
