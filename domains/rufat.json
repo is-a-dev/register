@@ -1,9 +1,9 @@
 {
   "owner": {
-    "username": "rufatalv",
-    "email": "rufat845@gmail.com"
+    "username": "rufatalv"
   },
   "records": {
     "CNAME": "rufataliyev.com"
-  }
+  },
+  "proxied": true
 }
