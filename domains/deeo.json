@@ -1,6 +1,8 @@
 {
     "owner": {
-        "username": "br-deeo"
+        "username": "br-deeo",
+        "email": "daviemanuelespindolaoliveira@yahoo.com
+"
     },
     "records": {
         "CNAME": "cname.vercel-dns.com"
