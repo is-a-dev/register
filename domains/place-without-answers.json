@@ -1,1 +1,9 @@
 
+{
+  "owner": {
+    "username": "你的GitHub用户名"
+  },
+  "records": {
+    "CNAME": "你的域名解析目标"
+  }
+}
