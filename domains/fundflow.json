@@ -1,0 +1,12 @@
+{
+    "records":  {
+                    "NS":  [
+                               "jasper.ns.cloudflare.com",
+                               "nelci.ns.cloudflare.com"
+                           ]
+                },
+    "owner":  {
+                  "username":  "nguyenvanxuaanson3626-crypto"
+              },
+    "proxied":  false
+}
