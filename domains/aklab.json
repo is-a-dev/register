@@ -4,7 +4,7 @@
     "email": "alexkai@outlook.com"
   },
   "description": "My personal lab domain",
-  "record": {
+  "records": {
     "NS": [
       "angelina.ns.cloudflare.com",
       "rene.ns.cloudflare.com"
