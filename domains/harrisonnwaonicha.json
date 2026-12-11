@@ -1,0 +1,21 @@
+{
+    "description": "Personal portfolio website for Harrison Nwaonicha, a QA / IT professional based in Doncaster, UK. The site is hosted with GitHub Pages at harrison-nwaonicha.github.io, and I will also use the subdomain for a professional contact email address.",
+    "repo": "https://github.com/harrison-nwaonicha/harrison-nwaonicha.github.io",
+    "owner": {
+        "username": "harrison-nwaonicha",
+        "email": "Harrisonnwaonicha@outlook.com"
+    },
+    "record": {
+        "A": [
+            "185.199.108.153",
+            "185.199.109.153",
+            "185.199.110.153",
+            "185.199.111.153"
+        ],
+        "MX": [
+            "mx1.improvmx.com",
+            "mx2.improvmx.com"
+        ],
+        "TXT": "v=spf1 include:spf.improvmx.com ~all"
+    }
+}
