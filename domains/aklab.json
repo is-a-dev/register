@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "alexkai119",
+    "email": "alexkai@outlook.com"
+
+  "description": "My personal lab domain",
+  "record": {
+    "NS": [
+      "angelina.ns.cloudflare.com",
+      "rene.ns.cloudflare.com"
+    ]
+  }
+}
