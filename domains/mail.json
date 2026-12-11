@@ -1,0 +1,14 @@
+{
+  "description": "Email forwarding",
+  "owner": {
+    "username": "yangchaoyue618",
+    "email": "2496278943@qq.com"
+  },
+  "records": {
+    "MX": [
+      "mx1.improvmx.com",
+      "mx2.improvmx.com"
+    ],
+    "TXT": "v=spf1 include:spf.improvmx.com ~all"
+  }
+}
