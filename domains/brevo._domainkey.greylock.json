@@ -1,9 +1,10 @@
-{
+﻿{
   "owner": {
     "username": "Duvtele",
     "email": "rajeevkumarraj8295@gmail.com"
   },
   "records": {
-    "TXT": "PASTE_DKIM_HERE"
+    "TXT": "THE_DKIM"
   }
 }
+
