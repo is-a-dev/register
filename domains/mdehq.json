@@ -4,9 +4,6 @@
     "email": "asadkhsnskb786@gmail.com"
   },
   "records": {
-    "NS": [
-      "braden.ns.cloudflare.com",
-      "danica.ns.cloudflare.com"
-    ]
+    "CNAME": "mak-skb-786.github.io"
   }
 }
