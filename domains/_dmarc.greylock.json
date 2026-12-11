@@ -1,0 +1,9 @@
+﻿{
+  "owner": {
+    "username": "Duvtele",
+    "email": "rajeevkumarraj8295@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DMARC1; p=none; rua=mailto:GreyLock@onion.ee.eu.org"
+  }
+}

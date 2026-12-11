@@ -3,6 +3,8 @@
     "username": "Duvtele",
     "email": "rajeevkumarraj8295@gmail.com"
   },
-  "records": { "CNAME": "duvtele.github.io" }
+  "records": { "CNAME": "duvtele.github.io",
+  "TXT": "brevo-code=PASTE_CODE_HERE" }
 }
+
 
