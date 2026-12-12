@@ -4,6 +4,6 @@
         "email": "alimehdinaqvi05@gmail.com"
     },
     "records": {
-        "TXT": "vc-domain-verify=alimehdinaqvi.is-a.dev,96916c19470727a254a0"
+        "TXT": ["vc-domain-verify=alimehdinaqvi.is-a.dev,46e725b686b47fde5bb0"]
     }
 }
