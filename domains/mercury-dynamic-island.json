@@ -1,7 +1,8 @@
 {
-  "description": "Official website for MErcury Dynamic Island, a native C++ Windows desktop utility.",
+  "description": "Official showcase and download page for MErcury Dynamic Island, a native C++ Windows utility.",
   "owner": {
-    "username": "veeshna-geeth"
+    "username": "veeshna-geeth",
+    "email": "veeshnageeth234@gmail.com"
   },
   "records": {
     "CNAME": "veeshna-geeth.github.io"
