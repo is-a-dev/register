@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "krzysztof-grobelny",
+    "email": "dev@groob.it"
+  },
+  "records": {
+    "URL": "https://dev.groob.it"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
