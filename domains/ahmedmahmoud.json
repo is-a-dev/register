@@ -1,8 +1,10 @@
+ 
+
 {
   "owner": {
     "username": "ahmed1221069"
   },
   "records": {
-    "CNAME": "ahmed1221069.github.io"
+    "A": ["45.128.119.149"]
   }
 }
