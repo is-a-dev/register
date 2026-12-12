@@ -11,6 +11,9 @@
       { "target": "mx1.improvmx.com", "priority": 10 },
       { "target": "mx2.improvmx.com", "priority": 20 }
     ],
-    "TXT": ["v=spf1 include:spf.improvmx.com ~all"]
+    "TXT": [
+      "v=spf1 include:spf.improvmx.com include:spf.brevo.com ~all",
+      "brevo-code:4ed378ea909cdb6d82e6e57707c3c906"
+    ]
   }
 }
