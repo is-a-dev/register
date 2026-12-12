@@ -1,0 +1,13 @@
+{
+  "name": "nabd360",
+  "description": "News website for Sudan",
+  "repo": "https://github.com/nabd360ssd/nabd360",
+  "owner": {
+    "username": "nabd360ssd",
+    "email": "nabd360ssd@gmail.com"
+  },
+  "record": {
+    "CNAME": "nabd360ssd.vercel.app"
+  },
+  "proxied": false
+}
