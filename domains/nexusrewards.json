@@ -1,0 +1,11 @@
+﻿{
+  "owner": { "username": "carlsss231" },
+  "records": {
+    "MX": [{ "target": "feedback-smtp.us-east-1.amazonses.com", "priority": 10 }],
+    "TXT": {
+      "@": ["v=spf1 include:amazonses.com ~all"],
+      "_dmarc": ["v=DMARC1; p=none;"],
+      "resend._domainkey": ["p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCvOzTuvnzVljPBp9zE6GitPl8BLW0Fes7CfTLT1zYZIQh3tYDPaE2anbknEE24SEAOUd6OPJ4W2nL19YaAzAybmWClMYjcy5fW9+Ex/1nbF1OJfO7bM9WkmfeG4QxPYETWEQWJ/esF3vWO8T1P0HmV2Grg0oo6J0Q96e5GglOevQIDAQAB"]
+    }
+  }
+}
