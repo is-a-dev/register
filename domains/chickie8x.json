@@ -4,7 +4,6 @@
     "email": "chickie8x.qn@gmail.com"
   },
   "records": {
-    "CNAME": https://homestay-fe.onrender.com"
-  },
-  "proxied": true
+    "CNAME": "homestay-fe.onrender.com"
+  }
 }
