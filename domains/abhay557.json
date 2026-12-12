@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "abhay557",
-        "email":"abhay557.com@gmail.com"
-    },
-    "records": {
-        "CNAME": "abhay557.vercel.app"
-    }
+  "owner": {
+    "username": "abhay557",
+    "email": "abhay557.com@gmail.com"
+  },
+  "records": {
+    "A": ["216.198.79.1"]
+  }
 }

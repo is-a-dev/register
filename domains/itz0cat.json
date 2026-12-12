@@ -4,6 +4,6 @@
     "email": "itz0cat@outlook.com"
   },
   "records": {
-    "CNAME": "itz0cat.onrender.com"
+    "A": ["216.198.79.1"]
   }
 }
