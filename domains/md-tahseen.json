@@ -4,6 +4,6 @@
     "email": "mdtahseen7378@gmail.com"
   },
   "records": {
-    "CNAME": "anivio-api.eu.cc"
+    "A": ["217.142.243.186"]
   }
 }
