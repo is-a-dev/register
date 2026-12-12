@@ -1,0 +1,21 @@
+{
+  "owner": {
+    "username": "IGFFLY",
+    "email": "repizyszgnlr6w@euploading.com"
+  },
+  "proxied": false,
+  "records": {
+    "A": [
+      "204.11.2.161"
+    ],
+    "MX": [
+      {
+        "target": "mail.repizy.is-a.dev",
+        "priority": 10
+      }
+    ],
+    "TXT": [
+      "v=spf1 a mx ~all"
+    ]
+  }
+}
