@@ -1,0 +1,9 @@
+{
+  "description": "Vercel domain verification for muh4r.is-a.dev",
+  "owner": {
+    "username": "kyiov"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=muh4r.is-a.dev,0b3ed221d0b17969c148"
+  }
+}
