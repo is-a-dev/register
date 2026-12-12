@@ -1,1 +1,11 @@
-{"owner":{"username":"mufaddal67"},"records":{"TXT":"google-site-verification=_ACDFyqWkUeZI_VKHDcJtk468edNZtKq-gQo4jyFIqA"}}
+{
+  "owner": {
+    "username": "mufaddal67",
+    "email": "mufaddal6176@gmail.com"
+  },
+  "proxied": true,
+  "records": {
+    "CNAME": "desktop-calendar-overlay-website.vercel.app",
+    "TXT": "google-site-verification=_ACDFyqWkUeZI_VKHDcJtk468edNZtKq-gQo4jyFIqA"
+  }
+}
