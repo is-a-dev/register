@@ -4,6 +4,6 @@
     "email": "sampathlox@gmail.com"
   },
   "records": {
-    "CNAME": "5abf6ab48de121bf.vercel-dns-017.com"
+    "A": ["216.198.79.1"]
   }
 }
