@@ -5,6 +5,9 @@
   },
   "records": {
     "URL": "https://github.com/vunni-brian/MyDay",
-    "TXT": "myday-mail"
+    "TXT": [
+      "myday-mail",
+      "brevo-code:efd32df0bb777b92a969fc079a376b57"
+    ]
   }
 }
