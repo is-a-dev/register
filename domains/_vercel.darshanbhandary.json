@@ -4,6 +4,6 @@
     "email": "drshnbhandary@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=darshanbhandary.is-a.dev,b5c4523f043e00a57d57"
+    "TXT": ["vc-domain-verify=darshanbhandary.is-a.dev,b5c4523f043e00a57d57", "vc-domain-verify=slides.darshanbhandary.is-a.dev,5d278e7a3b90e023e376"]
   }
 }
