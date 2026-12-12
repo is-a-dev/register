@@ -1,8 +1,10 @@
 {
   "owner": {
-    "username": "vunni-brian"
+    "username": "vunni-brian",
+    "email": "ousamahbrianvunni@gmail.com"
   },
   "records": {
+    "URL": "https://github.com/vunni-brian/MyDay",
     "TXT": "myday-mail"
   }
 }
