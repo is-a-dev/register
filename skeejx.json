@@ -1,0 +1,10 @@
+{
+  "description": "SKEEJX - Discord bot suite, licensing and downloads",
+  "owner": {
+    "username": "YOUR_GITHUB_USERNAME",
+    "email": "bandrews29@pioneerschools.org"
+  },
+  "records": {
+    "A": "YOUR_ORACLE_PUBLIC_IP"
+  }
+}
