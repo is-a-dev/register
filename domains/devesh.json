@@ -4,6 +4,6 @@
     "email": "deveshkumarsing75@gmail.com"
   },
   "records": {
-    "CNAME": "techux.github.io"
+    "A": ["216.198.79.1"]
   }
 }
