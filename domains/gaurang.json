@@ -4,7 +4,6 @@
     "email": "ranegaurang00@gmail.com"
   },
   "records": {
-    "A": ["35.219.200.195"],
-    "TXT": "fah-claim=023-02-0da6d426-b92f-4697-a93b-5a5ea192b89f"
+    "NS": ["simon.ns.cloudflare.com", "tina.ns.cloudflare.com"]
   }
 }
