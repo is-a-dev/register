@@ -6,5 +6,6 @@
     "records": {
         "CNAME": "iamsaii.github.io",
         "TXT": ["zoho-verification=zb46687433.zmverify.zoho.in"]
-    }
+    },
+    "proxied": true
 }
