@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "rafumanashik1217-gif",
+    "email": "rafuman.ashik.1217@gmail.com"
+  },
+  "records": {
+    "TXT": ["zoho-verification=zb82292002.zmverify.zoho.jp", "v=spf1 include:zohomail.jp ~all"],
+    "MX": [
+      { "target": "mx.zoho.jp", "priority": 10 },
+      { "target": "mx2.zoho.jp", "priority": 20 },
+      { "target": "mx3.zoho.jp", "priority": 50 }
+    ]
+  }
+}
