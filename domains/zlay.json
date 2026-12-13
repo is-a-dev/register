@@ -1,0 +1,10 @@
+{
+    "description": "zlay's personal website",
+    "owner": {
+        "username": "zlay0701",
+        "email": "zlay0701@gmail.com"
+    },
+    "records": {
+        "CNAME": "zlay0701.pages.dev"
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "CASPER00531453",
+    "instagram": "casper_bey8"
+  },
+  "records": {
+    "A": ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"],
+    "MX": ["smtp.google.com"],
+    "TXT": [
+      "google-site-verification=qqeYqI5W0_c239jVMWeeWlKaOBITtVB2iQejvZQsk1o",
+      "v=spf1 include:_spf.google.com ~all"
+    ]
+  }
+}

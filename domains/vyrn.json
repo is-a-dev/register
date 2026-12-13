@@ -1,0 +1,20 @@
+{
+    "owner": {
+        "username": "vyrn-dev",
+        "email": "vyrndev@gmail.com"
+    },
+    "records": {
+        "A": ["199.36.158.100"],
+        "MX": [
+            { "target": "mx.zoho.com", "priority": 10 },
+            { "target": "mx2.zoho.com", "priority": 20 },
+            { "target": "mx3.zoho.com", "priority": 50 }
+        ],
+        "TXT": [
+            "zoho-verification=zb92046692.zmverify.zoho.com",
+            "google-site-verification=Dos2hp_PmLS6gS3LT0q-PTkCrHQXO-6ok2sHUaq3Wp8",
+            "v=spf1 include:zohomail.com ~all",
+            "hosting-site=vyrndev-web"
+        ]
+    }
+}
