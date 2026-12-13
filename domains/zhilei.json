@@ -2,7 +2,8 @@
     "description": "Personal homepage of zhilei — AI games, AI videos and one-person meals",
     "repo": "https://github.com/959358945-blip/zhileispace",
     "owner": {
-        "username": "959358945-blip"
+        "username": "959358945-blip",
+        "email": "959358945@qq.com"
     },
     "record": {
         "CNAME": "959358945-blip.github.io"
