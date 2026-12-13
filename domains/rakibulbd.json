@@ -1,0 +1,11 @@
+{
+    "owner": {
+        "username": "RakibulWikiExpert",
+        "email": "md.khocon@live.com"
+    },
+    "description": "Personal portfolio of MD Rakibul Islam — Android, iOS and Godot projects, plus notes on DNS and email infrastructure.",
+    "repo": "https://github.com/RakibulWikiExpert/RakibulWikiExpert.github.io",
+    "records": {
+        "CNAME": "rakibulwikiexpert.github.io"
+    }
+}
