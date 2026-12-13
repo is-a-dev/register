@@ -4,6 +4,24 @@
     "email": "nikolasdaniel491@gmail.com"
   },
   "records": {
-    "CNAME": "nikolasdaniel491-max.github.io"
+    "CNAME": "nikolasdaniel491-max.github.io",
+    "TXT": [
+      "zoho-verification=zb46834475.zmverify.zoho.com",
+      "v=spf1 include:zohomail.com -all"
+    ],
+    "MX": [
+      {
+        "target": "mx.zoho.com",
+        "priority": 10
+      },
+      {
+        "target": "mx2.zoho.com",
+        "priority": 20
+      },
+      {
+        "target": "mx3.zoho.com",
+        "priority": 50
+      }
+    ]
   }
 }
