@@ -23,7 +23,6 @@ DO NOT MODIFY OR REMOVE THIS TEMPLATE (INCLUDING REMOVING COMMENTS) OR YOUR PR W
 
 <!-- WEBSITE_PREVIEW_START -->
 https://bryan-os-phi.vercel.app/
-<img width="1365" height="598" alt="image" src="https://github.com/user-attachments/assets/3151e884-0878-4aa2-af50-e9dff5bb65fb" />
 
 <!-- WEBSITE_PREVIEW_END -->
 
