@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<meta name="description" content="EMTU — Computer Engineering student and software developer. A home for software projects, experiments, and interactive digital worlds.">
+<title>EMTU — Digital projects & experiments</title>
+<style>
+:root{color-scheme:dark;--bg:#090b12;--panel:#111622;--panel2:#151d2b;--text:#f4f6fb;--muted:#a6b0c2;--line:rgba(255,255,255,.1);--cyan:#83e5d1;--violet:#a995ff;--orange:#ffbd83}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(93,78,190,.18),transparent 36%),radial-gradient(ellipse at 0% 40%,rgba(56,174,157,.1),transparent 34%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+button,a{-webkit-tap-highlight-color:transparent}
+.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.16em;font-size:17px}
+.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;color:#0b1118;font-weight:950;letter-spacing:-.08em}
+nav{display:flex;align-items:center;gap:30px;color:var(--muted);font-size:13px}
+nav a:hover,.text-link:hover{color:var(--cyan)}
+.pill{border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--text)}
+.hero{padding:104px 0 84px;display:grid;grid-template-columns:1.2fr .8fr;gap:52px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:750}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 18px var(--cyan)}
+h1{font-size:clamp(48px,7vw,82px);line-height:1.02;letter-spacing:-.065em;margin:22px 0 20px;max-width:760px}
+h1 span{background:linear-gradient(100deg,var(--cyan),#c0b3ff 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:620px;color:var(--muted);font-size:18px;line-height:1.8}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:12px;background:linear-gradient(110deg,var(--cyan),#b5a5ff);color:#091018;font-weight:800;font-size:13px}
+.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn:hover{transform:translateY(-2px);transition:.2s}
+ .visual{position:relative;min-height:360px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.015));overflow:hidden;display:grid;place-items:center;isolation:isolate}
+.visual:before,.visual:after{content:"";position:absolute;border-radius:50%;filter:blur(1px);z-index:-1}
+.visual:before{width:260px;height:260px;background:radial-gradient(circle,rgba(131,229,209,.25),transparent 68%);top:-65px;right:-40px}
+.visual:after{width:280px;height:280px;background:radial-gradient(circle,rgba(169,149,255,.23),transparent 68%);bottom:-100px;left:-60px}
+.orbit{width:250px;height:250px;border:1px solid rgba(255,255,255,.2);border-radius:50%;position:absolute;transform:rotate(-25deg) scaleY(.55)}
+.orbit.two{width:310px;height:310px;transform:rotate(38deg) scaleY(.55);border-color:rgba(131,229,209,.24)}
+.core{width:124px;height:124px;border-radius:34px;background:linear-gradient(145deg,#b6fff0,#9c8bff);display:grid;place-items:center;color:#0b1018;font-size:52px;font-weight:950;letter-spacing:-.1em;box-shadow:0 24px 80px rgba(131,229,209,.2);transform:rotate(-8deg)}
+.float{position:absolute;padding:10px 13px;border:1px solid var(--line);background:rgba(12,16,25,.82);backdrop-filter:blur(12px);border-radius:12px;font-size:12px;color:#dce4ef}
+.float.one{top:48px;left:28px}.float.two{right:24px;bottom:55px}.float.three{left:32px;bottom:34px;color:var(--cyan)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 0 78px}
+.metric{padding:19px 20px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.025)}
+.metric strong{display:block;font-size:24px;letter-spacing:-.04em}
+.metric span{color:var(--muted);font-size:12px}
+section{padding:68px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}
+.kicker{color:var(--violet);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
+h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.05em;line-height:1.1;margin:8px 0 0}
+.section-note{max-width:370px;color:var(--muted);font-size:13px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{min-height:285px;padding:23px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(150deg,rgba(255,255,255,.055),rgba(255,255,255,.018));display:flex;flex-direction:column;position:relative;overflow:hidden}
+.card:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-80px;top:-85px;background:var(--glow);filter:blur(2px);opacity:.2}
+.icon{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.07);display:grid;place-items:center;font-size:21px;border:1px solid var(--line)}
+.status{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--cyan);font-weight:800;margin-top:25px}
+.card h3{font-size:22px;letter-spacing:-.04em;margin:6px 0}
+.card p{color:var(--muted);font-size:13px;line-height:1.8;margin:0 0 22px}
+.card .small{margin-top:auto;color:#dce5ef;font-size:12px}
+ .about{display:grid;grid-template-columns:.75fr 1.25fr;gap:55px;align-items:start}
+.about-panel{border:1px solid var(--line);border-radius:20px;padding:25px;background:rgba(255,255,255,.025)}
+.about-panel p{color:var(--muted);margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.tag{border:1px solid var(--line);border-radius:999px;padding:7px 11px;color:#d5deeb;font-size:11px}
+.statement{font-size:clamp(22px,3vw,32px);line-height:1.45;letter-spacing:-.035em;margin:0}
+.statement span{color:var(--cyan)}
+.contact{padding:35px;border:1px solid rgba(131,229,209,.22);border-radius:24px;background:linear-gradient(115deg,rgba(131,229,209,.09),rgba(169,149,255,.08));display:flex;align-items:center;justify-content:space-between;gap:24px}
+.contact p{color:var(--muted);margin:8px 0 0;font-size:13px}
+footer{padding:32px 0 42px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px}
+footer strong{color:var(--text);letter-spacing:.13em}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:75px 0 55px}.visual{min-height:300px}.projects{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr;gap:22px}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}header{height:70px}nav{gap:14px;font-size:11px}nav a:nth-child(2){display:none}.pill{padding:7px 10px}.hero{padding:60px 0 45px}h1{font-size:51px}.lead{font-size:15px}.visual{min-height:265px}.core{width:105px;height:105px;font-size:44px}.metrics{gap:7px;padding-bottom:45px}.metric{padding:13px}.metric strong{font-size:20px}.metric span{font-size:10px}.projects{grid-template-columns:1fr}.card{min-height:240px}.section-head{display:block}.section-note{margin-top:12px}.contact{padding:24px;display:block}.contact .btn{margin-top:18px}footer{display:block}footer span{display:block;margin-top:8px}}
+@media(prefers-reduced-motion:no-preference){.core{animation:float 6s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-10px) rotate(-3deg)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="#top" aria-label="EMTU home"><span class="mark">E.</span><span>EMTU</span></a>
+<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a><a class="pill" href="#contact">Get in touch</a></nav>
+</header>
+<main id="top">
+<section class="hero">
+<div>
+<div class="eyebrow"><span class="dot"></span> Independent digital portfolio</div>
+<h1>Building ideas into <span>reality.</span></h1>
+<p class="lead">I’m a Computer Engineering student and software developer exploring useful software, AI, and interactive digital experiences.</p>
+<div class="actions"><a class="btn" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="btn secondary" href="#about">A little about me</a></div>
+</div>
+<div class="visual" aria-label="Abstract EMTU digital identity artwork">
+<div class="orbit"></div><div class="orbit two"></div><div class="core">E.</div>
+<div class="float one">✳ Creative technology</div><div class="float two">⌘ Software &amp; code</div><div class="float three">◌ Always experimenting</div>
+</div>
+</section>
+<div class="metrics" aria-label="Portfolio overview">
+<div class="metric"><strong>03</strong><span>Featured projects</span></div>
+<div class="metric"><strong>02</strong><span>Core disciplines</span></div>
+<div class="metric"><strong>∞</strong><span>Ideas to explore</span></div>
+</div>
+<section id="projects">
+<div class="section-head"><div><div class="kicker">Selected work</div><h2>Things I’m building.</h2></div><p class="section-note">A small selection of personal projects and experiments. Some are actively evolving.</p></div>
+<div class="projects">
+<article class="card" style="--glow:#72e8d0"><div class="icon" aria-hidden="true">◈</div><div class="status">In development · Interactive 3D</div><h3>EMTU World</h3><p>An evolving miniature digital world with isometric spaces, movement, ambient sound, and carefully crafted details.</p><div class="small">Web · 3D · Interactive experiences</div></article>
+<article class="card" style="--glow:#a995ff"><div class="icon" aria-hidden="true">▶</div><div class="status">Personal project · Android</div><h3>Reeva</h3><p>A video-learning application focused on a clean media library, smooth playback, subtitle tools, and a better learning flow.</p><div class="small">Android · Kotlin · Media experience</div></article>
+<article class="card" style="--glow:#ffbd83"><div class="icon" aria-hidden="true">Aa</div><div class="status">Experiment · Language learning</div><h3>Lex</h3><p>A vocabulary-learning workflow built around individual word senses, useful examples, and focused IELTS practice.</p><div class="small">Learning tools · Vocabulary · AI experiments</div></article>
+</div>
+</section>
+<section id="about">
+<div class="section-head"><div><div class="kicker">A little about me</div><h2>Curiosity, then creation.</h2></div></div>
+<div class="about">
+<div class="about-panel"><p class="statement">I enjoy turning a rough idea into something <span>real, useful, and thoughtfully designed.</span></p></div>
+<div><p class="section-note" style="max-width:650px;font-size:15px;line-height:1.9;margin:0">My interests sit at the intersection of software engineering and creative technology. I like building practical tools, exploring new interfaces, and learning by making things — from Android applications to interactive 3D environments.</p><div class="tags"><span class="tag">Software development</span><span class="tag">Artificial intelligence</span><span class="tag">Web experiences</span><span class="tag">3D &amp; interaction</span><span class="tag">Product thinking</span></div></div>
+</div>
+</section>
+<section id="contact">
+<div class="contact"><div><div class="kicker">Keep in touch</div><h2>More is on the way.</h2><p>This portfolio is a starting point. New projects, experiments, and updates will find their place here.</p></div><a class="btn secondary" href="https://github.com/sasfsdf" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
+</section>
+</main>
+<footer><strong>EMTU.</strong><span>Designed &amp; built with curiosity · © <span id="year">2026</span> EMTU</span></footer>
+</div>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
