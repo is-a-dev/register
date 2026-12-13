@@ -4,9 +4,6 @@
     "email": "sanjoyaich002@gmail.com"
   },
   "records": {
-    "CNAME": "cname.vercel-dns.com",
-    "TXT": [
-      "vc-domain-verify=sanjoyaich.is-a.dev,vc-domain-verify=sanjoyaich.is-a.dev,2c8786c60eb5f2540981"
-    ]
+    "CNAME": "cname.vercel-dns.com"
   }
 }
