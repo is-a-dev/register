@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "musivane"
+    "username": "musivane",
+    "email": "musivane@proton.me"
   },
   "records": {
     "CNAME": "musivane.github.io"
