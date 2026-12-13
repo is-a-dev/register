@@ -1,0 +1,15 @@
+{
+  "name": "kodbit",
+  "description": "Kodbit",
+  "repo": "https://github.com/kutukefe899-star/kodbit",
+  "owner": {
+    "username": "kutukefe899-star",
+    "email": "kutukefe899@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "luciana.ns.cloudflare.com",
+      "alexis.ns.cloudflare.com"
+    ]
+  }
+}
