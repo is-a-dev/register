@@ -4,8 +4,6 @@
         "email": "shan.ajmalp@gmail.com"
     },
     "records": {
-        "A": [
-          "216.198.79.1"
-        ]
+        "CNAME": "sha-330.github.io"
     }
 }
