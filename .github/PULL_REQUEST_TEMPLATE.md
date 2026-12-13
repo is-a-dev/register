@@ -30,5 +30,5 @@ https://bryan-os-phi.vercel.app/
 <!-- Please tell us the purpose or motive behind your website in between the start/end markers. For example, it is a portfolio website, etc. -->
 
 <!-- WEBSITE_PURPOSE_START -->
-A portfolio website
+This is my personal website where I showcase my software projects, share development notes, and introduce myself as an independent developer. It is a non-commercial space for my work and interests.
 <!-- WEBSITE_PURPOSE_END -->
