@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "vyrn-dev",
+    "email": "vyrndev@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DMARC1; p=none; rua=mailto:shihab@vyrn.is-a.dev"
+  }
+}
