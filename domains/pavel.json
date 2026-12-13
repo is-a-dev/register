@@ -5,5 +5,12 @@
   },
   "records": {
     "URL": "https://iampavel.dev"
+  },
+  "redirect_config": {
+    "custom_paths": {
+      "/github": "https://github.com/k1ng440",
+      "/linkedin": "https://www.linkedin.com/in/asaduzzamanpavel/"
+    },
+    "redirect_paths": true
   }
 }
