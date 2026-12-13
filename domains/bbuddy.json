@@ -5,6 +5,9 @@
     "email": "fearlesspunch4128@proton.me"
   },
   "records": {
-    "CNAME": "bbuddy-c3o.pages.dev"
+    "NS": [
+      "ganz.ns.cloudflare.com",
+      "meilani.ns.cloudflare.com"
+    ]
   }
 }
