@@ -1,4 +1,8 @@
 {
-  "owner": { "username": "ismaelgansonre" },
-  "records": { "TXT": "vc-domain-verify=igansonre.is-a.dev,d85bc7a530ebd781481b" }
+  "owner": {
+    "username": "ismaelgansonre"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=igansonre.is-a.dev,d85bc7a530ebd781481b"
+  }
 }
