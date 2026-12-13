@@ -1,6 +1,7 @@
 {
     "owner": {
-        "username": "milk-in-a-bag"
+        "username": "milk-in-a-bag",
+        "email": "bryanmayodi@gmail.com"
     },
     "records": {
         "CNAME": "bryan-os-phi.vercel.app"
