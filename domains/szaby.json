@@ -4,8 +4,9 @@
     "email": "xat.king6969@gmail.com"
   },
   "records": {
-    "A": [
-      "216.24.57.1"
+    "NS": [
+      "earl.ns.cloudflare.com",
+      "nova.ns.cloudflare.com"
     ]
   }
 }
