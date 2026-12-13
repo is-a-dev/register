@@ -1,8 +1,9 @@
 {
     "owner": {
-        "username": "Fede107"
+        "username": "Fede107",
+        "email": "federico07.venturi@gmail.com"
     },
     "records": {
-        "TXT": "vc-domain-verify=federicoventuri.is-a.dev,881f702514d00c58ca2f"
+        "A": ["216.198.79.1"]
     }
 }
