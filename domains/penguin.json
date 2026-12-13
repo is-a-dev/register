@@ -1,8 +1,9 @@
 {
   "owner": {
-    "username": "gheriza"
+    "username": "gheriza",
+    "email":"mahditamboum@gmail.com"
   },
   "records": {
-    "CNAME": "penguin.pages.dev"
+    "CNAME": "penguin.example.workers.dev"
   }
 }
