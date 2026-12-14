@@ -5,9 +5,7 @@
     "email": "m.lenenko554@yandex.ru"
   },
   "records": {
-    "NS": [
-      "kara.ns.cloudflare.com",
-      "rory.ns.cloudflare.com"
-    ]
-  }
+    "A": ["2.26.118.215"]
+  },
+  "proxied": true
 }
