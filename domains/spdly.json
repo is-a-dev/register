@@ -5,10 +5,9 @@
   },
   "proxied": true,
   "records": {
-    "CNAME": "spdly.pages.dev",
+    "CNAME": "spdly-studios.pages.dev",
     "TXT": [
-      "zoho-verification=zb98416382.zmverify.zoho.in",
-      "v=spf1 include:zoho.in ~all"
+      "verification-code-site-App_lark=sHC0Gs0T0M9TGAITg59v"
     ],
     "MX": [
       {
