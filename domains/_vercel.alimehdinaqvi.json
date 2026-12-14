@@ -1,9 +1,11 @@
 {
-    "owner": {
-        "username": "alimehdi04",
-        "email": "alimehdinaqvi05@gmail.com"
-    },
-    "records": {
-        "TXT": ["vc-domain-verify=alimehdinaqvi.is-a.dev,46e725b686b47fde5bb0"]
-    }
+  "owner": {
+    "username": "alimehdi04",
+    "email": "alimehdinaqvi05@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "vc-domain-verify=alimehdinaqvi.is-a.dev,46e725b686b47fde5bb0"
+    ]
+  }
 }
