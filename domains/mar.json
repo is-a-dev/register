@@ -1,8 +1,11 @@
 {
   "owner": {
-    "username": "henneth-annun"
+    "username": "vault-goy",
+    "email": "haikalfibraayirprasta7@gmail.com"
   },
   "records": {
-    "CNAME": "henneth-annun.github.io"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }

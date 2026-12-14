@@ -1,9 +1,10 @@
 {
   "owner": {
-    "username": "pramod-d04",
-    "email": "pramod.krish2002@gmail.com"
+    "username": "Pramod12e"
   },
   "records": {
-    "CNAME": "pramod-mu.vercel.app"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }
