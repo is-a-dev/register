@@ -4,7 +4,6 @@
     "username": "akash1446"
   },
   "records": {
-    "CNAME": "portfolio-website-x1cr.onrender.com"
-  },
-  "proxied": false
+    "A": ["216.24.57.1"]
+  }
 }
