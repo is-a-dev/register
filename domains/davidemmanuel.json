@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "jordandavid1812-creator"
+    "username": "jordandavid1812-creator",
+    "email": "jordandavid1812@gmail.com"
   },
   "records": {
     "CNAME": "cname.vercel-dns.com"
