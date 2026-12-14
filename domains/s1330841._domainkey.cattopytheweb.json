@@ -4,9 +4,6 @@
     "discord": "cattopytheweb404"
   },
   "records": {
-    "URL": "https://cattopytheweb.github.io",
-    "TXT": [
-      "mailbox=c8c6mtpk7xgykds645lxhj32"
-    ]
+    "CNAME": "dkim.smtp2go.net"
   }
 }
