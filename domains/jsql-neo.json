@@ -1,8 +1,10 @@
 {
-    "owner": {
-        "username": "jsql-neo"
-    },
-    "records": {
-        "CNAME": "jsql-neo.github.io"
-    }
+  "owner": {
+    "username": "jsql-neo",
+    "email": "support@vexify.top"
+  },
+  "record": {
+    "CNAME": "jsql-neo.github.io"
+  },
+  "proxied": false
 }
