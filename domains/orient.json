@@ -5,7 +5,7 @@
   },
   "records": {
     "A": ["199.36.158.100"],
-    "MX": ["mx01.mail.icloud.com.", "mx02.mail.icloud.com."],
+    "MX": ["mx01.mail.icloud.com", "mx02.mail.icloud.com"],
     "TXT": [
       "google-site-verification=HfBVeFzn81bZ0GZIWJmiU5NGSVOfXUeRw4Qf-Gzj2wc",
       "hosting-site=orient-is-a-dev",
