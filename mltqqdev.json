@@ -1,0 +1,12 @@
+{
+  "description": "Personal developer portfolio",
+  "owner": {
+    "username": "mltqq"
+  },
+  "records": {
+    "NS": [
+      "kara.ns.cloudflare.com",
+      "rory.ns.cloudflare.com"
+    ]
+  }
+}
