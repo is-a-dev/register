@@ -4,7 +4,13 @@
     "email": "orikruzik@gmail.com"
   },
   "records": {
-    "CNAME": "orient-is-a-dev.web.app",
-    "TXT": "google-site-verification=HfBVeFzn81bZ0GZIWJmiU5NGSVOfXUeRw4Qf-Gzj2wc"
+    "A": ["199.36.158.100"],
+    "MX": ["mx01.mail.icloud.com.", "mx02.mail.icloud.com."],
+    "TXT": [
+      "google-site-verification=HfBVeFzn81bZ0GZIWJmiU5NGSVOfXUeRw4Qf-Gzj2wc",
+      "hosting-site=orient-is-a-dev",
+      "apple-domain=mPc1SQGW6fXfEPE5",
+      "v=spf1 include:icloud.com ~all"
+    ]
   }
 }
