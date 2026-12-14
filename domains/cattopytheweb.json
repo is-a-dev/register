@@ -6,11 +6,18 @@
   "records": {
     "URL": "https://cattopytheweb.github.io",
     "MX": [
-      "mx1.improvmx.com",
-      "mx2.improvmx.com"
+      {
+        "target": "mx1.forwardemail.net",
+        "priority": 10
+      },
+      {
+        "target": "mx2.forwardemail.net",
+        "priority": 20
+      }
     ],
     "TXT": [
-      "v=spf1 include:spf.improvmx.com ~all"
+      "forward-email=QWcxRzFZX204WFlzQ29mX0p6RTBvMVc3UFFmUkM3R1Q1am1GMjJxVzM2UV9UZWxRdzR0aFhuNDl0cS1leEMyRU93",
+      "v=spf1 a include:spf.forwardemail.net include:smtp2go.com -all"
     ]
   }
 }
