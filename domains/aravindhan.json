@@ -4,6 +4,11 @@
     "email": "aravindhan4780@gmail.com"
   },
   "records": {
-    "CNAME": "aravindgit20.github.io"
+    "NS": [
+      "ns-1960.awsdns-53.co.uk",
+      "ns-534.awsdns-02.net",
+      "ns-156.awsdns-19.com",
+      "ns-1315.awsdns-36.org"
+    ]
   }
 }
