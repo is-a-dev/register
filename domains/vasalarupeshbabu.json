@@ -1,4 +1,3 @@
-
 {
   "owner": {
     "username": "GudditiNaganjaneyulu",
@@ -11,8 +10,8 @@
     "AAAA": [
       "2a07:8240::152"
     ],
-    "TXT": {
-      "_lovable.www": "lovable_verify=a4e57258d5f93d838c8d68b693d1cd8bd5045e178e29e5f7cedd7c6add7bb8eb"
-    }
+    "TXT": [
+      "_lovable.www lovable_verify=a4e57258d5f93d838c8d68b693d1cd8bd5045e178e29e5f7cedd7c6add7bb8eb"
+    ]
   }
 }
