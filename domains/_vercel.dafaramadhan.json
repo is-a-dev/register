@@ -1,9 +1,8 @@
 {
-  "owner": {
-    "username": "drmdhaan",
-    "email": "dafaramadhan430@gmail.com"
-  },
-  "records": {
-    "TXT": "vc-domain-verify=dafaramadhan.is-a.dev,4f7b97fe3616d90aedc4"
-  }
+    "owner": {
+        "username": "drmdhaan"
+    },
+    "records": {
+        "A": ["vc-domain-verify=dafaramadhan.is-a.dev,23725723f66bef8c45e6"]
+    }
 }
