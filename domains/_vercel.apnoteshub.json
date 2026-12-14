@@ -1,0 +1,10 @@
+{
+  "description": "Vercel domain verification for AP Notes Hub",
+  "owner": {
+    "username": "avadhesh0003",
+    "email": "pingoriyaavadhesh@gmail.com"
+  },
+  "record": {
+    "TXT": "vc-domain-verify=apnoteshub.is-a.dev,8946fb2daee2159590ea"
+  }
+}
