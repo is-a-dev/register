@@ -2,7 +2,8 @@
   "description": "Personal website of Xiaosheng",
   "repo": "https://github.com/kiyoubin/kiyoubin.github.io",
   "owner": {
-    "username": "kiyoubin"
+    "username": "kiyoubin",
+    "email": "xuyongbin88@gmail.com"
   },
   "record": {
     "CNAME": "kiyoubin.github.io"
