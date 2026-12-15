@@ -1,0 +1,11 @@
+{
+  "description": "HTML Scraper Tool hosted on Render",
+  "repo": "https://github.com/001-Adarsh/html-scraper-tool",
+  "owner": {
+    "username": "001-Adarsh",
+    "email": "dwivediadarsh143@gmail.com"
+  },
+  "records": {
+    "CNAME": "html-scraper-tool.onrender.com"
+  }
+}
