@@ -1,4 +1,9 @@
 {
-  "owner": { "username": "KhanhD1nh" },
-  "records": { "A": ["161.118.253.133"] }
+  "owner": {
+    "username": "KhanhD1nh",
+    "email": "dgkhanh2003@gmail.com"
+  },
+  "records": {
+    "A": ["161.118.253.133"]
+  }
 }
