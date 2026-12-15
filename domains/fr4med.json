@@ -4,6 +4,9 @@
         "email": "adamkrestol@gmail.com"
     },
     "records": {
-        "CNAME": "fr4med.pages.dev"
-    }
+        "CNAME": "fr4med.pages.dev",
+        "MX": ["mx1.forwardemail.net", "mx2.forwardemail.net"],
+        "TXT": "forward-email=QWdiQzBBQXU4cGNyc25QMG01N3NkWTlVMkxRNEVFNlRjdllRcGYyVnYzOE8xOGJtSk1CXzNfYk9vSkNhRVU1VDFSX1poZEktbm9GVEVkMnQ0c1I3VGFRdXVZSWx0MlMzS2lPMXRfa04yeUVGTWp6YzBGUUlVS1cyQkJDSHlJejRXM21NRTBNcTdsVUVhYXRVaktYYTEtcw=="
+    },
+    "proxied": true
 }
