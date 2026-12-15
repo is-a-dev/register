@@ -1,11 +1,12 @@
 {
-    "description": "Personal site",
-    "repo": "https://github.com/zeerafle/zeerafle.github.io",
     "owner": {
         "username": "zeerafle",
         "email": "vsefareez@gmail.com"
     },
-    "record": {
-        "CNAME": "zeerafle.github.io"
+    "records": {
+        "URL": "https://samfareez.work"
+    },
+    "redirect_config": {
+        "redirect_paths": true
     }
 }
