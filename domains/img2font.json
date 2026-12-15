@@ -1,0 +1,10 @@
+{
+  "description": "Client-side tool that converts images of letters and numbers into installable TTF and WOFF fonts",
+  "repo": "https://github.com/moggle-khraum/Img2Font",
+  "owner": {
+    "username": "moggle-khraum"
+  },
+  "records": {
+    "CNAME": "moggle-khraum.github.io"
+  }
+}
