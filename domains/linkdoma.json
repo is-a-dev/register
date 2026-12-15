@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "kirikoulet48-lang",
+    "email": "ton-email@gmail.com"
+  },
+  "description": "LinkDoma - Domaine gratuit pour tous",
+  "repo": "https://github.com/kirikoulet48-lang/register",
+  "record": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
