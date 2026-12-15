@@ -3,8 +3,7 @@
     "username": "0xStussz-eng",
     "email": "oxstussz@gmail.com"
   },
-  "record": {
+  "records": {
     "CNAME": "0xstussz-eng.github.io"
-  },
-  "proxied": false
+  }
 }
