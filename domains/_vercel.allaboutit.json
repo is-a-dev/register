@@ -4,6 +4,8 @@
     "email": "shokoste1@gmail.com"
   },
   "records": {
-    "TXT": ["vc-domain-verify=www.allaboutit.is-a.dev,cac074b35c9af7836545"]
+    "TXT": [
+      "vc-domain-verify=allaboutit.is-a.dev,052674db3dc66f9c50cc"
+    ]
   }
 }
