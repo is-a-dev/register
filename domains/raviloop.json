@@ -1,4 +1,10 @@
-"owner": {
-  "username": "Esakhab",
-  "email": "esa42587@gmail.com"
-},
+{
+  "owner": {
+    "username": "Esakhab",
+    "email": "esa42587@gmail.com"
+  },
+  "records": {
+    "CNAME": "esakhab.github.io"
+  }
+}
+
