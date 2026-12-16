@@ -1,0 +1,7 @@
+{
+  "description": "personal site via cloudflare tunnel",
+  "record": {
+    "type": "CNAME",
+    "value": "tagged-prize-monthly-qualities.trycloudflare.com"
+  }
+}
