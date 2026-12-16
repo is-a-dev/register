@@ -4,9 +4,6 @@
     "email": "chab@wp.pl"
   },
   "records": {
-    "NS": [
-      "kallie.ns.cloudflare.com",
-      "pedro.ns.cloudflare.com"
-    ]
+    "CNAME": "chab-hub.github.io"
   }
 }
