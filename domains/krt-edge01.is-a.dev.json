@@ -1,12 +1,12 @@
 {
   "owner": {
     "username": "krt-krt",
-    "email": "你的邮箱"
+    "email": "243497630+krt-krt@users.noreply.github.com"
   },
   "records": {
     "NS": [
-      "第一个NS地址",
-      "第二个NS地址"
+      "major.ns.cloudflare.com",
+      "raina.ns.cloudflare.com"
     ]
   }
 }
