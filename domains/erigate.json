@@ -1,0 +1,11 @@
+{
+    "description": "EriGate - approval-first provenance toolkit for AI-made media (open source)",
+    "repo": "https://github.com/Priest98/erigate",
+    "owner": {
+        "username": "Priest98",
+        "email": "adamolayinka52@gmail.com"
+    },
+    "record": {
+        "CNAME": "erigate.pages.dev"
+    }
+}
