@@ -1,1 +1,8 @@
-​{ "owner": { "username": "AYANMODALI" }, "records": { "vipayan.ayanproxy.workers.dev": "vipayan.ayanproxy.workers.dev" } }
+{
+  "owner": {
+    "username": "AYANMODALI"
+  },
+  "records": {
+    "CNAME": "vipayan.ayanproxy.workers.dev"
+  }
+}
