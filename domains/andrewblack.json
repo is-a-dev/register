@@ -3,7 +3,7 @@
         "username": "spoutin"
     },
     "records": {
-        "CNAME": "terminalportfolio-c8e.pages.dev"
+        "CNAME": "terminalportfolio-c8e.pages.dev",
         "MX": [
           "mx1.forwardemail.net",
           "mx2.forwardemail.net"
