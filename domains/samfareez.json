@@ -4,6 +4,9 @@
     "email": "vsefareez@gmail.com"
   },
   "records": {
-    "CNAME": "zeerafle.github.io"
+    "URL": "https://samfareez.work"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }
