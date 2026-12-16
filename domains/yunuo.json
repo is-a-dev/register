@@ -1,0 +1,12 @@
+{
+  "description": "高雨诺的个人主页",
+  "repo": "https://github.com/gyn20120520-pixel/gyn20120520-pixel.github.io",
+  "owner": {
+    "username": "gyn20120520-pixel"
+  },
+  "records": {
+    "A": ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"],
+    "MX": ["mx.zoho.com", "mx2.zoho.com", "mx3.zoho.com"],
+    "TXT": "v=spf1 include:zoho.com ~all"
+  }
+}
