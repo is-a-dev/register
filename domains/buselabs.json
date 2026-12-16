@@ -10,6 +10,6 @@
       { "target": "mx2.zoho.com", "priority": 20 },
       { "target": "mx3.zoho.com", "priority": 50 }
     ],
-    "TXT": ["v=spf1 include:zohomail.com ~all"]
+    "TXT": ["v=spf1 include:zoho.com ~all"]
   }
 }
