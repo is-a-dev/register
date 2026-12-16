@@ -1,1 +1,12 @@
-
+{
+  "owner": {
+    "username": "SynBinali",
+    "email": "mtbinali@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "andronicus.ns.cloudflare.com",
+      "megan.ns.cloudflare.com"
+    ]
+  }
+}
