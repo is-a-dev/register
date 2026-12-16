@@ -1,0 +1,11 @@
+{
+  "description": "iPaper independent bookstore Taichung, stationery and paper project",
+  "repo": "https://github.com/ipapermuse",
+  "owner": {
+    "username": "ipapermuse",
+    "email": "ipaper@muse.ai"
+  },
+  "record": {
+    "CNAME": "agent-dating.ipaper.workers.dev"
+  }
+}
