@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "chab-hub",
+    "email": "chab@wp.pl"
+  },
+  "records": {
+    "NS": [
+      "kallie.ns.cloudflare.com",
+      "pedro.ns.cloudflare.com"
+    ]
+  }
+}
