@@ -4,9 +4,8 @@
     "email": "mtbinali@gmail.com"
   },
   "records": {
-    "NS": [
-      "andronicus.ns.cloudflare.com",
-      "megan.ns.cloudflare.com"
+    "A": [
+      "31.77.112.5"
     ]
   }
 }
