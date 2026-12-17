@@ -3,7 +3,19 @@
     "username": "cimo95",
     "email": "arachmadi.putra@protonmail.com"
   },
-  "record": {
+  "records": {
     "NS": ["jake.ns.cloudflare.com", "sofia.ns.cloudflare.com"]
+  },
+  "proxied":true,
+  "redirect_config": {
+    "custom_paths": {
+      "/": "https://cimosoft.com",
+      "/vnoti": "https://vnoti.cimosoft.com",
+      "/vtucord": "https://vtucord.cimosoft.com",
+      "/streamps": "https://vtucord.cimosoft.com/streamps",
+      "/twitter": "https://x.com/@cimosoft",
+      "/facebook": "https://facebook.com/@cimosoft"
+    },
+    "redirect_paths": true
   }
 }
