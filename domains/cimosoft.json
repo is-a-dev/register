@@ -4,9 +4,10 @@
     "email": "arachmadi.putra@protonmail.com"
   },
   "records": {
-    "NS": ["jake.ns.cloudflare.com", "sofia.ns.cloudflare.com"]
+    "NS": ["jake.ns.cloudflare.com", "sofia.ns.cloudflare.com"],
+    "URL": "https://cimosoft.com"
   },
-  "proxied":true,
+  "proxied": true,
   "redirect_config": {
     "custom_paths": {
       "/vnoti": "https://vnoti.cimosoft.com",
