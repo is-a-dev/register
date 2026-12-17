@@ -9,7 +9,6 @@
   "proxied":true,
   "redirect_config": {
     "custom_paths": {
-      "/": "https://cimosoft.com",
       "/vnoti": "https://vnoti.cimosoft.com",
       "/vtucord": "https://vtucord.cimosoft.com",
       "/streamps": "https://vtucord.cimosoft.com/streamps",
