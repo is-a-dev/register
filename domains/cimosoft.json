@@ -4,7 +4,6 @@
     "email": "arachmadi.putra@protonmail.com"
   },
   "record": {
-    "NS": "jake.ns.cloudflare.com",
-    "NS": "sofia.ns.cloudflare.com"
+    "NS": ["jake.ns.cloudflare.com", "sofia.ns.cloudflare.com"]
   }
 }
