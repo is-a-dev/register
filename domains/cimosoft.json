@@ -4,9 +4,9 @@
     "email": "arachmadi.putra@protonmail.com"
   },
   "records": {
+    
     "URL": "https://cimosoft.com"
   },
-  "proxied": true,
   "redirect_config": {
     "custom_paths": {
       "/vnoti": "https://vnoti.cimosoft.com",
