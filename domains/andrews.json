@@ -1,0 +1,11 @@
+{
+  "owner": { "username": "als93" },
+  "records": {
+    "A": ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"],
+"MX": [
+  { "target": "mx01.mail.icloud.com", "priority": 10 },
+  { "target": "mx02.mail.icloud.com", "priority": 10 }
+],
+    "TXT": ["apple-domain=sfRuDnOgvXyTO9Uk", "v=spf1 include:icloud.com ~all"]
+  }
+}
