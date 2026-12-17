@@ -6,13 +6,14 @@
 	"records": {
 		"CNAME": "saifshahriar.github.io"
 	},
+	"proxied": true,
 	"redirect_config": {
 		"custom_paths": {
 			"/bsky": "https://bsky.app/profile/saifshahriar.bsky.social",
 			"/bluesky": "https://bsky.app/profile/saifshahriar.bsky.social",
 			"/github": "https://github.com/saifshahriar",
 			"/gitlab": "https://gitlab.com/saifshahriar",
-			"/portfolio": "saif-portfolio-seven.vercel.app",
+			"/portfolio": "https://saif-portfolio-seven.vercel.app",
 			"/sourcehut": "https://git.sr.ht/~saifshahriar",
 			"/srht": "https://git.sr.ht/~saifshahriar"
 		},
