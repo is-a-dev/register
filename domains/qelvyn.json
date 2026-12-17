@@ -1,0 +1,26 @@
+{
+  "owner": {
+    "username": "nafishmail"
+  },
+  "description": "developer tools project",
+  "records": {
+    "URL": "https://github.com/nafishmail",
+    "MX": [
+      {
+        "target": "route1.mx.cloudflare.net",
+        "priority": 13
+      },
+      {
+        "target": "route2.mx.cloudflare.net",
+        "priority": 27
+      },
+      {
+        "target": "route3.mx.cloudflare.net",
+        "priority": 48
+      }
+    ],
+    "TXT": [
+      "v=spf1 include:_spf.mx.cloudflare.net ~all"
+    ]
+  }
+}
