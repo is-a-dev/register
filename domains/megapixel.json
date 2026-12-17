@@ -8,7 +8,7 @@
     "MX": ["mx1.improvmx.com", "mx2.improvmx.com"],
     "TXT": [
       "v=spf1 include:spf.improvmx.com include:spf.brevo.com ~all",
-      "PASTE-YOUR-FULL-BREVO-CODE-HERE"
+      "brevo-code:8a559214657147156002a56c4eceaac7"
     ]
   },
   "proxied": true
