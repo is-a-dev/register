@@ -1,8 +1,9 @@
+
 {
   "owner": {
     "username": "minatotech"
   },
   "records": {
-    "CNAME": "minato-api.onrender.com"
+    "A": ["216.24.57.1"]
   }
 }
