@@ -4,7 +4,7 @@
     "username": "Poseidon271"
   },
   "records": {
-    "CNAME": "portfolio-psi-nine-gj1vss1wwi.vercel.app"
+    "A": ["216.198.79.1"]
   }
 }
 
