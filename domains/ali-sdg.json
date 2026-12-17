@@ -1,11 +1,13 @@
 {
   "owner": {
     "username": "Ali-Sdg90",
-    "email": "ali909392@gmail.com"
+    "email": "ali.sdg.dev90@gmail.com"
   },
   "records": {
-    "CNAME": "ali-sdg90.github.io",
+    "A": [
+      "64.29.17.1"
+    ],
     "TXT": "google-site-verification=aigN3kite5BmxdE0MGwcheDfrjnxaIItwhCatBNuJ_4"
   },
-  "proxied": true
+  "proxied": false
 }

@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "vyrn-dev",
+    "email": "vyrndev@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCNXq6oGdnOPFu+rfx9hDyx9nuzkKI7ACDuw/agny2taDwURimT4s392rCSnYP321jf1+9SHH6ZpUDp8U6D5j5QX3sH2KNx38OmpyxC2SkViCcfxTvn+3dIIkLzQcSBo1+PIDkD+k2ZWgjnIkv1Y+8h+uwGjWBf0ToCAr1K68gmYQIDAQAB"
+  }
+}
