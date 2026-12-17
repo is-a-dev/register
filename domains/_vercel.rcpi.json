@@ -1,0 +1,10 @@
+{
+  "description": "Vercel domain verification for rcpi.is-a.dev",
+  "owner": {
+    "username": "lokamarro",
+    "email": ""
+  },
+  "records": {
+    "TXT": "vc-domain-verify=rcpi.is-a.dev,20fd8f83c02a52e89df7"
+  }
+}
