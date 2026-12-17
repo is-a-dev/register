@@ -1,9 +1,11 @@
-
 {
   "owner": {
     "username": "Poseidon271"
   },
   "records": {
-    "TXT": "vc-domain-verify=poseidon.is-a.dev,dd8e01ce557eebf81ba4"
+    "TXT": [
+      "vc-domain-verify=poseidon.is-a.dev,dd8e01ce557eebf81ba4",
+      "vc-domain-verify=www.poseidon.is-a.dev,4d48ba0e337a5db35706"
+    ]
   }
 }
