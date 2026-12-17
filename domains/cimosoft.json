@@ -4,7 +4,6 @@
     "email": "arachmadi.putra@protonmail.com"
   },
   "records": {
-    "NS": ["jake.ns.cloudflare.com", "sofia.ns.cloudflare.com"],
     "URL": "https://cimosoft.com"
   },
   "proxied": true,
