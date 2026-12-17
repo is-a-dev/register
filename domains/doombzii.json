@@ -1,8 +1,22 @@
 {
+  "description": "doombzi personal developer portfolio",
   "owner": {
-    "username": "doombzi"
+    "username": "doombzi",
+    "twitter": "doombzii"
   },
   "records": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "AAAA": [
+      "2606:50c0:8000::153",
+      "2606:50c0:8001::153",
+      "2606:50c0:8002::153",
+      "2606:50c0:8003::153"
+    ],
     "TXT": [
       "zoho-verification=zb59789748.zmverify.zoho.com"
     ]
