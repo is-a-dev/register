@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "toolina-dev",
+    "email": "develop@toolina.com"
+  },
+  "description": "Toolina AI tools notes",
+  "records": {
+    "CNAME": "toolina-dev.github.io"
+  }
+}
