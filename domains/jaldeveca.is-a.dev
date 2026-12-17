@@ -1,0 +1,17 @@
+{
+    "owner": {
+        "username": "POORSAKEN2"
+    },
+    "records": {
+        "A": ["75.2.60.5"]
+    }
+}
+
+{
+    "owner": {
+        "username": "POORSAKEN2"
+    },
+    "records": {
+        "CNAME": "https://friendly-youtiao-2cdfba.netlify.app"
+    }
+}
