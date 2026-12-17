@@ -1,0 +1,10 @@
+{
+    "description": "Site oficial do jogo Roube um Deus Grego",
+    "repo": "https://github.com/apolo-ai-tech/roube-um-deus-grego",
+    "owner": {
+        "username": "apolo-ai-tech"
+    },
+    "records": {
+        "CNAME": "apolo-ai-tech.github.io"
+    }
+}
