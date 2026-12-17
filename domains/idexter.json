@@ -1,6 +1,8 @@
 {
   "owner": {
-    "username": "mmolakaha-debug"
+    "username": "mmolakaha-debug",
+    "email": "mmolakaha@gmail.com"
+
   },
   "records": {
     "CNAME": "mmolakaha-debug.github.io"
