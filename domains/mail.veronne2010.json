@@ -17,6 +17,9 @@
         "priority": 10
       }
     ],
-    "TXT": "verification-code-site-App_lark=FKPQcecGvPgRrnbTkPW1, v=spf1 +include:spf.onlarksuite.com -all"
+    "TXT": [
+      "verification-code-site-App_lark=FKPQcecGvPgRrnbTkPW1",
+      "v=spf1 +include:spf.onlarksuite.com -all"
+    ]
   }
 }
