@@ -1,7 +1,8 @@
 {
   "owner": {
-    "username": "RatChakraborty"
-  },
+  "username": "RatChakraborty",
+  "email": "your-contact@example.com"
+},
   "records": {
     "CNAME": "cname.vercel-dns.com"
   }
