@@ -1,9 +1,9 @@
 {
-  "owner": {
-    "username": "TACK2427"
-  },
-  "records": {
-    "CNAME": "tack2427-apps.pages.dev"
-  },
-  "proxied": true
+    "owner": {
+        "username": "TACK2427"
+    },
+    "records": {
+        "CNAME": "tack2427.pages.dev"
+    },
+    "proxied": true
 }
