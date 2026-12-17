@@ -1,9 +1,9 @@
 {
-  "owner": {
-    "username": "arturono"
-    "email": "anobreximenes@gmail.com"
-  },
-  "records": {
-    "CNAME": "arturono.github.io"
-  }
+    "owner": {
+        "username": "arturono",
+        "email": "anobreximenes@gmail.com"
+    },
+    "records": {
+        "CNAME": "arturono.github.io"
+    }
 }
