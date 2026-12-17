@@ -4,7 +4,6 @@
     "email": "samin.yeasar.rubai@g.bracu.ac.bd"
   },
   "records": {
-    "A": ["216.198.79.1"],
-    "TXT": ["vc-domain-verify=rubai.is-a.dev,ce9e8a98f58f99c2eedf"]
+    "A": ["216.198.79.1"]  
   }
 }
