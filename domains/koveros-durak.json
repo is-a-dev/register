@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "zhrom"
+  },
+  "records": {
+    "NS": [
+      "mimi.ns.cloudflare.com",
+      "ram.ns.cloudflare.com"
+    ]
+  }
+}
