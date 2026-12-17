@@ -1,1 +1,8 @@
-{\n  "owner": {\n    "username": "sunsetcomp"\n  },\n  "records": {\n    "CNAME": "sunsetcomp.github.io"\n  }\n}\n
+{
+  "owner": {
+    "username": "sunsetcomp"
+  },
+  "records": {
+    "CNAME": "sunsetcomp.github.io"
+  }
+}
