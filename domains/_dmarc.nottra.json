@@ -1,0 +1,5 @@
+{
+  "description": "DMARC for nottra.is-a.dev (Brevo sending, ImprovMX forwarding)",
+  "owner": { "username": "nottra-dev" },
+  "records": { "TXT": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com" }
+}
