@@ -1,6 +1,7 @@
 {
     "owner": {
-        "username": "Diego-Guarachi"
+        "username": "Diego-Guarachi", 
+        "email": "dguarachi@icloud.com"
     },
     "records": {
         "CNAME": "diego-guarachi.github.io"
