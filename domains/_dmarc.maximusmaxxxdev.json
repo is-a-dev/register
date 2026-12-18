@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "email": "muse_8a353df5@deadsimplemail.com",
+    "username": "MaximusMaxxx"
+  },
+  "records": {
+    "TXT": [
+      "v=DMARC1; p=quarantine;"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "owner": {
+    "email": "muse_8a353df5@deadsimplemail.com",
+    "username": "MaximusMaxxx"
+  },
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "target": "mx1.mailcast.io"
+      },
+      {
+        "priority": 20,
+        "target": "mx2.mailcast.io"
+      }
+    ],
+    "TXT": [
+      "v=spf1 include:spf.mailcast.io ~all"
+    ],
+    "URL": "https://github.com/maximusmaxxxdev"
+  }
+}
