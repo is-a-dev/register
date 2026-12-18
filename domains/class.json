@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "gnatho",
-        "email": "gnatho@gmai.com"
-    },
-    "records": {
-        "CNAME": "gnatho.github.io"
-    }
+  "owner": {
+    "username": "gnatho",
+    "email": "gnatho@gmail.com"
+  },
+  "records": {
+    "CNAME": "gnatho.github.io"
+  }
 }
