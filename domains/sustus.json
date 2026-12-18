@@ -1,0 +1,13 @@
+{
+  "name": "sustus",
+  "description": "Sustus - Sus-tus PRO services",
+  "repo": "https://github.com/sustus2014-cloud/sustus-site",
+  "owner": {
+    "username": "sustus2014-cloud",
+    "email": "sustus2014@gmail.com"
+  },
+  "record": {
+    "CNAME": "sustus2014-cloud.github.io"
+  },
+  "proxied": false
+}
