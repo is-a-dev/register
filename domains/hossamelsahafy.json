@@ -1,8 +1,10 @@
+
 {
   "owner": {
     "username": "hossamelsahafy"
   },
   "records": {
-    "CNAME": "hossam-portfolio-ruby.vercel.app"
+    "CNAME": "hossam-portfolio-ruby.vercel.app",
+    "TXT": "vc-domain-verify=hossamelsahafy.is-a.dev,64e7e4e1955353f5a82c"
   }
 }
