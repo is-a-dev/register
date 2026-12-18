@@ -1,7 +1,7 @@
 {
   "owner": {
-    "username": "ceebug",
-    "email": "caseydegan@outlook.com"
+      "username": "ceebug",
+      "email": "contact@ceebug.is-a.dev"
   },
   "records": {
     "A": [
@@ -20,8 +20,9 @@
         "priority": 20
       }
     ],
-    "TXT": [
-      "v=spf1 include:spf.improvmx.com ~all"
+      "TXT": [
+        "v=spf1 include:spf.improvmx.com ~all",
+        "google-site-verification=no083moFmNGeSIWC0ahJhN5vC20KxNjX3unYjCE7c_4"
     ]
   }
 }
