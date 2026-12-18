@@ -15,7 +15,7 @@
       }
     ],
     "TXT": [
-      "v=spf1 include:spf.mailcast.io ~all"
+      "v=spf1 include:spf.mailcast.io include:spf.ahasend.com ~all"
     ],
     "URL": "https://maximusmaxxxdev.github.io/"
   }
