@@ -1,0 +1,12 @@
+{
+  "name": "jobsuganda",
+  "description": "Jobs in Uganda - Daily NGO, Government and Company Jobs",
+  "repo": "https://github.com/rahmankoire-web/JobsUgandaToday",
+  "owner": {
+    "username": "rahmankoire-web",
+    "email": "your-email@gmail.com"
+  },
+  "record": {
+    "CNAME": "rahmankoire-web.github.io"
+  }
+}
