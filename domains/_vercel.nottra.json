@@ -3,6 +3,11 @@
     "username": "nottra-dev"
   },
   "records": {
-    "TXT": "vc-domain-verify=nottra.is-a.dev,cb4d72f238d2de790e80"
+    "TXT": [
+      "vc-domain-verify=nottra.is-a.dev,cb4d72f238d2de790e80",
+      "vc-domain-verify=gina.nottra.is-a.dev,7c75ed67d1735a090578",
+      "vc-domain-verify=leadmachine.nottra.is-a.dev,7b480b64b9e075d75ee0",
+      "vc-domain-verify=axsends.nottra.is-a.dev,5c3aef0828b69f47ff0f"
+    ]
   }
 }
