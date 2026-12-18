@@ -1,0 +1,17 @@
+{
+    "owner": {
+        "username": "spoutin"
+    },
+    "proxied": true,
+    "records": {
+        "CNAME": "terminalportfolio-c8e.pages.dev",
+        "MX": [
+          "mx1.forwardemail.net",
+          "mx2.forwardemail.net"
+        ],
+        "TXT": [
+          "v=spf1 a mx include:spf.forwardemail.net -all",
+          "forward-email=spoutin@gmail.com"
+        ]
+    }
+}
