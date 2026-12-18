@@ -1,0 +1,20 @@
+{
+  "owner": {
+    "username": "cimo95",
+    "email": "arachmadi.putra@protonmail.com"
+  },
+  "records": {
+    
+    "URL": "https://cimosoft.com"
+  },
+  "redirect_config": {
+    "custom_paths": {
+      "/vnoti": "https://vnoti.cimosoft.com",
+      "/vtucord": "https://vtucord.cimosoft.com",
+      "/streamps": "https://vtucord.cimosoft.com/streamps",
+      "/twitter": "https://x.com/@cimosoft",
+      "/facebook": "https://facebook.com/@cimosoft"
+    },
+    "redirect_paths": true
+  }
+}
