@@ -4,12 +4,7 @@
     "email": "khus.shj@gmail.com"
   },
   "records": {
-    "A": [
-      "185.199.108.153",
-      "185.199.109.153",
-      "185.199.110.153",
-      "185.199.111.153"
-    ],
+    "URL": "https://k7dev.is-a.dev/",
     "MX": [
       {
         "target": "mx1.improvmx.com",
