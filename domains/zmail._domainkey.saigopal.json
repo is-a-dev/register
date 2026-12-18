@@ -1,0 +1,8 @@
+{
+  "owner": {
+    "username": "iamsaii"
+  },
+  "records": {
+    "TXT": "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDSCc3MzTsIRSQd3G3TlbFS6LCRHqHWKvTdynGj0CHuVlLwI/d/GR4dOow56DUwrUrSLPGGJ6kzyxMjb5UGVYbTuhCUhwIwnqpnAg0JA0xxQJ1zjxl3BYxy/ox5xM7/JYud6cbgqYhPKhaSdZPNvE5wnJBawAcn6pN0viJDoT0AcQIDAQAB"
+  }
+}
