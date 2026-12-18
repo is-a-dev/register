@@ -1,8 +1,9 @@
 {
   "owner": {
-    "username": "iriss-dev"
+    "username": "iriss-dev",
+    "email": "atquqy@gmail.com"
   },
   "records": {
-    "A": ["181.163.166.166"]
+    "CNAME": "irissdev.duckdns.org"
   }
 }
