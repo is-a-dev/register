@@ -1,0 +1,8 @@
+{
+  "owner": {
+    "username": "ai-pc-nexus"
+  },
+  "records": {
+    "CNAME": "frontend-api.clerk.services"
+  }
+}
