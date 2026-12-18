@@ -3,6 +3,9 @@
     "username": "Rachit-Dudhaiya"
   },
   "records": {
-    "TXT": "vc-domain-verify=rachitdudhaiya.is-a.dev,d8fcc249ceb1341479f6"
+    "TXT":[
+       "vc-domain-verify=rachitdudhaiya.is-a.dev,d8fcc249ceb1341479f6",
+      "vc-domain-verify=www.rachitdudhaiya.is-a.dev,d5891c6003b5f8881fbb"
+    ]
   }
 }
