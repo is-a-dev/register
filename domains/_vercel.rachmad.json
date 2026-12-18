@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "rachmadsuharja"
-    },
-    "records": {
-        "TXT": "vc-domain-verify=rachmad.is-a.dev,5921da2963635098aa8b"
-    }
+  "owner": {
+    "username": "rachmadsuharja"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=rachmad.is-a.dev,5921da2963635098aa8b"
+  }
 }
