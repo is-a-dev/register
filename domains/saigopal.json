@@ -1,9 +1,13 @@
 {
-    "owner": {
-        "username": "iamsaii",
-        "email": "saigopal009@gmail.com"
-    },
-    "records": {
-        "CNAME": "iamsaii.github.io"
-    }
+  "owner": {
+    "email": "saigopal009@gmail.com",
+    "username": "iamsaii"
+  },
+  "proxied": true,
+  "records": {
+    "CNAME": "iamsaii.github.io",
+    "TXT": [
+      "zoho-verification=zb46687433.zmverify.zoho.in"
+    ]
+  }
 }
