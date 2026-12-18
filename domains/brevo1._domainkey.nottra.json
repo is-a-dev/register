@@ -1,0 +1,5 @@
+{
+  "description": "Brevo DKIM 1 for nottra.is-a.dev",
+  "owner": { "username": "nottra-dev" },
+  "records": { "CNAME": "b1.nottra-is-a-dev.dkim.brevo.com" }
+}
