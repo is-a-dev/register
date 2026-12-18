@@ -3,9 +3,7 @@
     "username": "prajwalpradhan009-spec",
     "email": "prajwalpradhan009@gmail.com"
   },
-  "records": {
-    "A": [
-      "216.24.57.1"
-    ]
+ "records": {
+    "CNAME": "prajwal-pradhan.pages.dev"
   }
 }
