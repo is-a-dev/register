@@ -4,7 +4,6 @@
     "email": "nicholas.tritsaris13@bk.ru"
   },
   "records": {
-    "CNAME": "blueboop-desktop-os.lovable.app"
-  },
-  "proxied": true
+    "TXT": "dh=59b28e9409913e39bcb51e3787fd75a8b7c07022"
+  }
 }

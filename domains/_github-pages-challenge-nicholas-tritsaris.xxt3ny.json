@@ -4,7 +4,6 @@
     "email": "nicholas.tritsaris13@bk.ru"
   },
   "records": {
-    "CNAME": "blueboopos-kndzsetg.manus.space"
-  },
-  "proxied": true
+    "TXT": "d5ea5807fb75d6621f06528108f339"
+  }
 }
