@@ -1,0 +1,12 @@
+{
+  "description": "Personal site for my small web tools, including a consolidated-shipping cost splitter and a lock-screen timetable wallpaper generator.",
+  "repo": "https://github.com/chester-wang/chester-wang.github.io%",
+  "owner": {
+    "username": "chester-wang",
+    "email": "",
+    "discord": "yu.0307"
+  },
+  "records": {
+    "CNAME": "chester-wang.github.io"
+  }
+}
