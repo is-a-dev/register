@@ -1,0 +1,11 @@
+{
+  "description": "GitHub Pages domain ownership verification TXT record for img2font.is-a.dev",
+  "repo": "https://github.com/moggle-khraum/Img2Font",
+  "owner": {
+    "username": "moggle-khraum"
+  },
+  "records": {
+    "TXT": "28e23ba194adbb2a37de58d2552600"
+  }
+}
+
