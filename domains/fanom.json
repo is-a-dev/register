@@ -4,6 +4,15 @@
     "email": "fanomdev@gmail.com"
   },
   "records": {
-    "CNAME": "36b28780ab67bdd7.vercel-dns-017.com"
+    "A": ["216.198.79.1", "64.29.17.1"],
+    "MX": [
+      { "target": "mx.zoho.com", "priority": 10 },
+      { "target": "mx2.zoho.com", "priority": 20 },
+      { "target": "mx3.zoho.com", "priority": 50 }
+    ],
+    "TXT": [
+      "zoho-verification=zb94506857.zmverify.zoho.com",
+      "v=spf1 include:zohomail.com ~all"
+    ]
   }
 }
