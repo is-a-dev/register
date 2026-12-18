@@ -1,0 +1,11 @@
+{
+  "description": "vercel",
+  "owner": {
+    "username": "veronne2010"
+  },
+  "records": {
+    "TXT": [
+      "vc-domain-verify=certs.veronne2010.is-a.dev,8a9b8ed4647fd0ed4fac"
+    ]
+  }
+}
