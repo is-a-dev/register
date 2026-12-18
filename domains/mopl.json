@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "Hanna-log",
+    "email": "hannalog.official@gmail.com"
+  },
+  "records": {
+    "CNAME": "mopl-test-alb-438305304.ap-northeast-2.elb.amazonaws.com"
+  }
+}
