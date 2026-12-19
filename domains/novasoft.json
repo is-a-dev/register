@@ -1,0 +1,12 @@
+{
+  "description": "NOVA / SOFT - software download marketplace with official developer download links",
+  "owner": {
+    "username": "arbanbloom7572-ctrl"
+  },
+  "records": {
+    "URL": "https://nova-soft.sohrab-store.workers.dev"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
