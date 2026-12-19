@@ -1,9 +1,9 @@
 {
- "owner": {
+  "owner": {
     "username": "prasadaniket",
     "email": "aniketprasad246@gmail.com"
   },
   "records": {
-    "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDX+lUm0F21ccQSUQbCXZlWebzQCz0wU0+blFtjA1qdnUXqWD31YfR+QQ1TUk/MRIXDuB3xmfxTXE+dDdXhypnXXm4C5JWeh9x4oJvwfh+SmLV73YY6KiZQCNqm6MeYA8Q/Rszbuwq5Eg/sRxt4RA51l4nzwQAUod5l10vCM6GgkQIDAQAB"
+    "TXT": "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDX+lUm0F21ccQSUQbCXZlWebzQCz0wU0+blFtjA1qdnUXqWD31YfR+QQ1TUk/MRIXDuB3xmfxTXE+dDdXhypnXXm4C5JWeh9x4oJvwfh+SmLV73YY6KiZQCNqm6MeYA8Q/Rszbuwq5Eg/sRxt4RA51l4nzwQAUod5l10vCM6GgkQIDAQAB"
   }
 }
