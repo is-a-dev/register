@@ -4,8 +4,9 @@
     "email": "shreyashmurkute@gmail.com"
   },
   "records": {
-    "CNAME": "cname.vercel-dns.com",
-    "TXT": "google-site-verification=tnXjXwGZha93jyq7va4kTNFIFGRvXIZvz49DH8ak4BQ"
-  },
-  "proxied": true
+    "NS": [
+      "nash.ns.cloudflare.com",
+      "sandy.ns.cloudflare.com"
+    ]
+  }
 }
