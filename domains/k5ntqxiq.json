@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "daniel-shakudo",
+    "email": "daniel@shakudo.io"
+  },
+  "description": "personal site",
+  "records": {
+    "NS": [
+      "buck.ns.cloudflare.com",
+      "imani.ns.cloudflare.com"
+    ]
+  }
+}
