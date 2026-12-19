@@ -1,0 +1,18 @@
+{
+  "owner": {
+    "username": "giribitos",
+    "email": "giribitos@gmail.com"
+  },
+  "records": {
+    "A": ["192.185.123.129"],
+    "MX": [
+      {
+        "target": "giribitos.is-a.dev",
+        "priority": 0
+      }
+    ],
+    "TXT": [
+      "v=spf1 +a +mx +ip4:192.185.123.129 ~all"
+    ]
+  }
+}
