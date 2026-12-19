@@ -4,6 +4,9 @@
     "email": "lazaregnahouame7@gmail.com"
   },
   "records": {
-    "CNAME": "portf-tau-ruby.vercel.app"
+    "CNAME": "portf-tau-ruby.vercel.app",
+    "TXT": {
+      "_vercel": "vc-domain-verify=lazare.is-a.dev,90d2e232466e69f06829"
+    }
   }
 }
