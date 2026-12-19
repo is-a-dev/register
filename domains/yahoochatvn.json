@@ -1,0 +1,9 @@
+json
+{
+    "owner": {
+        "username": "yahoo-chat"
+    },
+    "record": {
+        "CNAME": "yahoo-chat-empf.onrender.com"
+    }
+}
