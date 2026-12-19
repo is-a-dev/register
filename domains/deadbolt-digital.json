@@ -1,9 +1,9 @@
 {
   "owner": {
-    "username": "drewzee13"
+    "username": "drewzee13",
+    "email": "drew13mccoy@gmail.com"
+  },
+  "records": {
+    "A": ["75.2.60.5"]
   }
-},
-    "records": {
-        "A": ["75.2.60.5"]
-    }
 }
