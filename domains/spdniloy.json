@@ -1,9 +1,0 @@
-{
-  "owner": {
-    "username": "NiloyTheSpd",
-    "email": "spdniloy@gmail.com"
-  },
-  "records": {
-    "NS": ["ns1.vercel-dns.com", "ns2.vercel-dns.com"]
-  }
-}
