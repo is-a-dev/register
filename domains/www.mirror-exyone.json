@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "exyonefs",
+    "email": "exyone.dev@icloud.com"
+  },
+  "records": {
+    "CNAME": "exyone.netlify.app"
+  },
+  "proxied": false
+}
