@@ -1,0 +1,11 @@
+{
+    "description": "LLSchat - a real-time web chat application built from scratch with Node.js, Express and Socket.IO by yuse1-0256. Developer/project page for the software.",
+    "owner": {
+        "username": "yuse1-0256"
+    },
+    "proxied": false,
+    "records": {
+        "CNAME": "yuse1-0256.github.io"
+    },
+    "repo": "https://github.com/yuse1-0256/llschat"
+}
