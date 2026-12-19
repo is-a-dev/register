@@ -1,8 +1,9 @@
 {
-"owner": {
-"username": "drewzee13"
-},
-"records": {
-"A": ["75.2.60.5"]
-}
+  "owner": {
+    "username": "drewzee13",
+    "email": "drew13mccoy@gmail.com"
+  },
+  "records": {
+    "CNAME": "deadbolt-digital.netlify.app"
+  }
 }
