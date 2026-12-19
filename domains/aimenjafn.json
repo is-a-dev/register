@@ -4,6 +4,7 @@
     "email": "aimen.jafn@gmail.com"
   },
   "records": {
+    "CNAME": "aimenjafn.netlify.app",
     "MX": [
       {
         "target": "mx1.improvmx.com",
@@ -18,6 +19,6 @@
       "v=spf1 include:spf.improvmx.com ~all"
     ]
   },
-  "description": "personal professional email contact@aimenjafn.is-a.dev",
-  "proxied": false
+  "description": "personal professional website and email contact@aimenjafn.is-a.dev",
+  "proxied": true
 }
