@@ -1,0 +1,14 @@
+{
+    "owner": {
+        "username": "arnanmutajiri-tech",
+        "email": "YOUR-EMAIL-HERE"
+    },
+    "records": {
+        "TXT": [
+            "vc-domain-verify=arnan.is-a.dev,56f73ad2585ac55f3344",
+            "vc-domain-verify=f1.arnan.is-a.dev,89486eadda8629dcdf2b",
+            "vc-domain-verify=apad.arnan.is-a.dev,f3fd29b6f9b4c6bf1360",
+            "vc-domain-verify=saidi.arnan.is-a.dev,63bb868e67bb94c04e82"
+        ]
+    }
+}
