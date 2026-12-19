@@ -1,0 +1,11 @@
+{
+  "description": "Personal developer portfolio",
+  "repo": "https://github.com/mokashdapagar-pixel/moksh",
+  "owner": {
+    "username": "YOUR_GITHUB_USERNAME",
+    "email": "your-email@example.com"
+  },
+  "records": {
+    "CNAME": "mokshp.netlify.app"
+  }
+}
