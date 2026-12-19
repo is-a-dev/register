@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "adarsh0044321",
+    "email": "adarshkumarsingh004@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCIOU1JjrfPb4vke+3WQQnRDHpOFItk37kUexEkBedOEv4c+KZP50ZL6IGNvJEbILh/jlxW8Io01WSDBCeIAl97ziwORokkQ7gi9zxhPWPdQd8lTcnbrk/66eOBPIiuGMCxfYJPITMB8LjRq+yw2BdFEurjmeCg4uADVD8U8kAnpwIDAQAB"
+    ]
+  }
+}
