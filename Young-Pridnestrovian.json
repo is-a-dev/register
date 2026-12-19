@@ -1,0 +1,9 @@
+{
+  "records": [
+    {
+      "type": "CNAME",
+      "host": "@",
+      "value": "young-pridnestrovian.duckdns.org"
+    }
+  ]
+}
