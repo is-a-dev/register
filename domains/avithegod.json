@@ -4,6 +4,7 @@
   },
   "records": {
     "URL": "https://github.com/Avithegod2010",
-    "TXT": "manicule-verification=d5f032bd-45b3-41ff-a0eb-e8a901887939"
+    "MX": ["mx1.improvmx.com", "mx2.improvmx.com"],
+    "TXT": ["manicule-verification=d5f032bd-45b3-41ff-a0eb-e8a901887939", "v=spf1 include:spf.improvmx.com ~all"]
   }
 }
