@@ -4,6 +4,6 @@
     "email": "3565583431@qq.com"
   },
   "records": {
-    "CNAME": "jifeng-cn.pages.dev"
+    "A": ["43.226.36.77"]
   }
 }
