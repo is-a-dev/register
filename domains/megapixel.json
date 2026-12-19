@@ -4,6 +4,12 @@
     "email": "ny348575@gmail.com"
   },
   "records": {
-    "CNAME": "megapixel-is-a-dev.pages.dev"
-  }
+    "CNAME": "megapixel-is-a-dev.pages.dev",
+    "MX": ["mx1.improvmx.com", "mx2.improvmx.com"],
+    "TXT": [
+      "v=spf1 include:spf.improvmx.com include:spf.brevo.com ~all",
+      "brevo-code:8a559214657147156002a56c4eceaac7"
+    ]
+  },
+  "proxied": true
 }
