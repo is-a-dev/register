@@ -2,7 +2,7 @@
     "owner": {
         "username": "yahoo-chat"
     },
-    "record": {
+    "records": {
         "CNAME": "yahoo-chat-empf.onrender.com"
     }
 }
