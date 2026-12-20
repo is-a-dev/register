@@ -1,10 +1,11 @@
 {
   "owner": {
-    "username": "aetex",
-    "email": "zerobloatofficial@gmail.com"
+    "username": "tawhid-rahman-aetex",
+    "email": "aetexhq@proton.me"
   },
   "records": {
-    "CNAME": "aetex.github.io"
-  },
-  "proxied": false
+    "A": [
+      "216.198.79.1"
+    ]
+  }
 }

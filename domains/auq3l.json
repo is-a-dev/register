@@ -4,6 +4,16 @@
     "email": "lequangthanh260211@gmail.com"
   },
   "records": {
-    "CNAME": "l3qua.github.io"
-  }
+    "CNAME": "l3qua.github.io",
+    "TXT": [
+      "v=spf1 include:spf.protection.outlook.com -all"
+    ],
+    "MX": [
+      {
+        "target": "auq3l-isa-dev02b.mail.protection.outlook.com",
+        "priority": 0
+      }
+    ]
+  },
+  "proxied": true
 }
