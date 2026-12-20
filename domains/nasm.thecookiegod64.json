@@ -1,8 +1,8 @@
 {
     "owner": {
-	"username": "TheCookieGod64"
+        "username": "TheCookieGod64"
     },
-    "record":" {
-	"CNAME": "thecookiegod64.github.io"
+    "records": {
+        "CNAME": "thecookiegod64.github.io"
     }
 }
