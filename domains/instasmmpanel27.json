@@ -1,10 +1,12 @@
 {
+  "name": "instasmmpanel27",
+  "description": "Personal portfolio / project website for learning web development and showcasing my SMM panel UI project.",
+  "repo": "https://github.com/AKPROMT/instasmmpanel27",
   "owner": {
     "username": "AKPROMT",
     "email": "aak1204209@gmail.com"
   },
-  "subdomain": "instasmmpanel27",
-  "record": {
+  "records": {
     "CNAME": "instasmmpanel27.netlify.app"
   }
 }
