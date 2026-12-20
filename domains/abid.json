@@ -1,9 +1,9 @@
 {
-    "owner": {
+  "owner": {
     "username": "ar-abid-1294",
     "email": "abeed.pranto@gmail.com"
-},
-    "records": {
-        "CNAME": "ar-abid-1294.github.io"
-    }
+  },
+  "records": {
+    "CNAME": "ar-abid-1294.github.io"
+  }
 }
