@@ -1,0 +1,11 @@
+{
+  "description": "AstraBot license service",
+  "repo": "https://github.com/Jas0nOW/AstraBot",
+  "owner": {
+    "username": "Jas0nOW",
+    "email": "jannis.milan@gmail.com"
+  },
+  "record": {
+    "CNAME": "ab-dvv.pages.dev"
+  }
+}
