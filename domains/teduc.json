@@ -1,0 +1,15 @@
+{
+  "owner": {
+    "username": "teducc",
+    "email": "kaanerenbusiness@gmail.com"
+  },
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ],
+    "TXT": {
+      "_vercel": "vc-domain-verify=teduc.is-a.dev,01413a57bda20bb3041a",
+      "_vercel.www": "vc-domain-verify=www.teduc.is-a.dev,90db99f5c1ebd1575904"
+    }
+  }
+}
