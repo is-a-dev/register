@@ -1,1 +1,8 @@
-{"owner":{"username":"ravindrakumavat"},"records":{"CNAME":"ravindrakumavat.github.io"}}
+{
+  "owner": {
+    "username": "ravindrakumavat"
+  },
+  "records": {
+    "CNAME": "ravindrakumavat.github.io"
+  }
+}

@@ -4,6 +4,8 @@
     "email": "itzmeshadow90@gmail.com"
   },
   "records": {
-    "CNAME": "itzmeshadow.pages.dev"
-  }
+    "CNAME": "itzmeshadow.pages.dev",
+    "TXT": "google-site-verification=FwhSLEhzNIkM0t1EDMV36TpzijIHUMcfvPHymnBRbtM"
+  },
+  "proxied": true
 }
