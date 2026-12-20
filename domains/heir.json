@@ -1,8 +1,10 @@
 {
-    "owner": {
-        "username": "heir04"
-    },
-    "records": {
-        "A": ["76.76.21.21"]
-    }
+  "owner": {
+    "username": "heir04"
+  },
+  "records": {
+    "A": [
+      "76.76.21.21"
+    ]
+  }
 }

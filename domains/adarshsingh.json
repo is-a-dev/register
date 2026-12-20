@@ -4,7 +4,9 @@
     "email": "adarshkumarsingh004@gmail.com"
   },
   "records": {
-    "A": ["75.2.60.5"],
+    "A": [
+      "75.2.60.5"
+    ],
     "MX": [
       {
         "target": "mx.zoho.in",

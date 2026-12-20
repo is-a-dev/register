@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "Marceltov"
-    },
-    "records": {
-        "CNAME": "marcelbruckner.de"
-    },
-    "proxied": true
+  "owner": {
+    "username": "Marceltov"
+  },
+  "records": {
+    "CNAME": "marcelbruckner.de"
+  },
+  "proxied": true
 }
