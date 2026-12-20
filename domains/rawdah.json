@@ -1,0 +1,19 @@
+{
+  "description": "Inbound email for the Rawdah Mail Engine project",
+  "owner": {
+    "username": "elhilaly255-a11y"
+  },
+  "records": {
+    "MX": [
+      {
+        "target": "mx1.forwardemail.net",
+        "priority": 0
+      },
+      {
+        "target": "mx2.forwardemail.net",
+        "priority": 0
+      }
+    ],
+    "TXT": "forward-email=elhilaly.mediapro@gmail.com"
+  }
+}
