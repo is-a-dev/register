@@ -2,9 +2,12 @@
   "description": "Subdomain woohoo",
   "owner": {
     "username": "Nikityyy",
-    "email": "bergernikita1807@gmail.com"
+    "email": "hello@nikitaberger.com"
   },
   "records": {
-    "CNAME": "nikityyy.github.io"
+    "URL": "https://nikitaberger.com"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }
