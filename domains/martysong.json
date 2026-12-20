@@ -4,7 +4,7 @@
     "email": "miki.martysong@outlook.com"
   },
   "records": {
-    "URL": "https://martysong.lovable.app",
+    "URL": "https://martysong-dev.vercel.app",
     "MX": [
       { "target": "mx1.improvmx.com", "priority": 10 },
       { "target": "mx2.improvmx.com", "priority": 20 }
