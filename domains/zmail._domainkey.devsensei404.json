@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "devsensei404",
+    "email": "subhadeeppaul51@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAn1GrShMXX/2sd3+81RePM1rCOQZH9wKOaTZl+fjay6wS4Q0vVnqX4IPNze4oFlZeQU9oWwXdbB6ZfPqQB9fuIjrkzlXbr4gqLanBOaODMQmtcRkfedWnZKW1DNZPAzlOfu8SlhRbtjmu5d02RwGoVK5d72E8DH4udkYAA0IMvZtyI15j6IH8k1/kbbvLmmIb1B8IGL2aYqo+GgbMwiB5MvJZwQ7z34Wx7gay/AmkJH/m6MQtKkdOLnoQ4FCQw5nGxEYGRdUx5OVVLoeoAZVkBeTNyfZIvmfvLKvRozfc7hAtcKMVEKot2MSlrt8tQpmycsmrXTz2zv/1k2u0IV7jlwIDAQAB"
+  }
+}
