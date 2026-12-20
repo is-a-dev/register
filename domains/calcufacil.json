@@ -3,16 +3,10 @@
     "username": "loveme89121628-commits"
   },
   "records": {
-    "A": [
-      "185.199.108.153",
-      "185.199.109.153",
-      "185.199.110.153",
-      "185.199.111.153"
-    ],
-    "MX": {
-      "priority": 0,
-      "value": "loveme89121628@gmail.com"
-    }
+    "NS": [
+      "emma.ns.cloudflare.com",
+      "zahir.ns.cloudflare.com"
+    ]
   },
   "proxied": false
 }
