@@ -6,6 +6,9 @@
     "email": "yhnam03@gmail.com"
   },
   "records": {
-    "A": ["216.198.79.1"]
+    "A": ["216.198.79.1"],
+    "TXT": [
+      "google-site-verification=0mRM41-5EN2updWMJFfqXaRjV5ZDC05viD4RZ0fSbeI"
+    ]
   }
 }
