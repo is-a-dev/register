@@ -1,0 +1,11 @@
+{
+  "description": "TournixFR - Chronomètre de speedcubing",
+  "repo": "https://github.com",
+  "owner": {
+    "username": "Nono635-spec",
+    "email": "noa.draw10@gmail.com"
+  },
+  "records": {
+    "CNAME": "tournix-fr.noa.draw10.workers.dev"
+  }
+}
