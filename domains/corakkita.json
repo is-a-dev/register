@@ -1,9 +1,10 @@
 {
   "owner": {
-    "username": "CorakKita"
+    "username": "CorakKita",
+    "email": "epoyrog@gmail.com"
   },
   "records": {
-    "CNAME": "corakkita-invoice-pdf-api.netlify.app"
+    "CNAME": "corakkita.github.io"
   },
   "proxied": true
 }
