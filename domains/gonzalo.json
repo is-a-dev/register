@@ -1,11 +1,9 @@
+
 {
-  "description": "Personal portfolio of Gonzalo Barrera",
-  "repo": "https://github.com/barrerasaezgonzalo",
-  "owner": {
-    "username": "barrerasaezgonzalo",
-    "email": "barrerasaezgonzalo@gmail.com"
-  },
-  "record": {
-    "CNAME": "portfolio-5lcr.vercel.app"
-  }
+    "owner": {
+        "username": "barrerasaezgonzalo"
+    },
+    "records": {
+        "CNAME": "portfolio-5lcr.vercel.app"
+    }
 }
