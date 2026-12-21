@@ -1,3 +1,14 @@
+## ⚠️ Repository Moved to bitzzdev Organization
+
+This repository has been moved to the **bitzzdev organization**.
+
+**New location:** https://github.com/bitzzdev/register
+
+Please use the organization repository for all future work. This personal repository is kept for reference only.
+
+---
+
+
 <p align="center">
    <img height="350" alt="is-a.dev Banner" src="https://raw.githubusercontent.com/is-a-dev/register/main/media/banner.png">
 </p>
