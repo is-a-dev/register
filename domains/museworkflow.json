@@ -1,10 +1,12 @@
 {
-  "owner": {
-    "username": "MuseWorkFlow",
-    "email": "simonformuse@muse.ai"
-  },
-  "records": {
-    "CNAME": "museworkflow.pages.dev"
-  },
-  "proxied": true
+    "owner": {
+        "username": "MuseWorkFlow",
+        "email": "simonformuse@muse.ai"
+    },
+    "records": {
+        "NS": [
+            "agustin.ns.cloudflare.com",
+            "nova.ns.cloudflare.com"
+        ]
+    }
 }
