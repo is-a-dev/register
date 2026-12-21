@@ -1,8 +1,8 @@
 {
-  "owner": {
-    "username": "CaptainN290"
-  },
-  "records": {
-    "CNAME": "thelifelesshero.onrender.com"
-  }
+    "owner": {
+        "username": "CaptainN290"
+    },
+    "records": {
+        "A": ["216.24.57.1"]
+    }
 }
