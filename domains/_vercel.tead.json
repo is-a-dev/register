@@ -1,8 +1,12 @@
 {
   "owner": {
-    "username": "CodeWithTeds"
+    "username": "CodeWithTeds",
+    "email": "teadmarvin@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=www.tead.is-a.dev,9c8596f120c4c6b0e3e9"
+    "TXT": [
+      "vc-domain-verify=tead.is-a.dev,d7db4f6eaf7374494c37",
+      "vc-domain-verify=www.tead.is-a.dev,9c8596f120c4c6b0e3e9"
+    ]
   }
 }
