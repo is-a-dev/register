@@ -1,8 +1,9 @@
 {
-    "owner": {
-        "username": "ath1t"
-    },
-    "records": {
-        "RECORDTYPE": "CNAME"
-    }
+  "owner": {
+    "username": "ath1t",
+    "email": "htunthitoo@outlook.com"
+  },
+  "records": {
+    "CNAME": "mysub.ath1t.workers.dev"
+  }
 }
