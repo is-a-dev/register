@@ -1,4 +1,9 @@
 {
-  "owner": { "username": "attomai" },
-  "records": { "URL": "https://ascent.attomai.is-a.dev/" }
+  "owner": {
+    "username": "attomai",
+    "email": "attomai@proton.me"
+  },
+  "records": {
+    "CNAME": "attomai.github.io"
+  }
 }
