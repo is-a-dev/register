@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "saberhisham1233"
+  },
+  "records": {
+    "A": ["216.24.57.1"],
+    "TXT": [
+      "v=spf1 include:spf.sendinblue.com ~all",
+      "brevo-code:89117955e672f538eb3a72c1d7b5f805"
+    ]
+  }
+}
