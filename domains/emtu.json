@@ -4,6 +4,8 @@
     "email": "Emtu3988@gmail.com"
   },
   "records": {
-    "CNAME": "sasfsdf.github.io"
+    "A": [
+      "85.10.193.11"
+    ]
   }
 }
