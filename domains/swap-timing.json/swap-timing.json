@@ -1,0 +1,12 @@
+{
+  "name": "swap-timing",
+  "description": "Swap Timing - swap items app",
+  "repo": "https://github.com/wboi0860-lang/GHOST-SWAP",
+  "owner": {
+    "username": "wboi0860-lang",
+    "email": "wboi0860@gmail.com"
+  },
+  "record": {
+    "CNAME": "ghost-swap-9i33.netlify.app"
+  }
+}
