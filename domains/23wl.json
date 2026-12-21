@@ -1,7 +1,8 @@
-
 {
+  "description": "23wl's personal developer portfolio",
   "owner": {
-    "username": "23wl"
+    "username": "23wl",
+    "email": "23wl@proton.me"
   },
   "records": {
     "CNAME": "23wl.github.io"
