@@ -1,0 +1,24 @@
+{
+  "owner": {
+    "username": "inferboxdrgrte",
+    "email": "infermail1@tutamail.com"
+  },
+  "records": {
+    "MX": [
+      {
+        "target": "mx1.improvmx.com",
+        "priority": 10
+      },
+      {
+        "target": "mx2.improvmx.com",
+        "priority": 20
+      }
+    ],
+    "TXT": [
+      {
+        "record": "v=spf1 include:spf.improvmx.com ~all"
+      }
+    ]
+  },
+  "proxied": false
+}
