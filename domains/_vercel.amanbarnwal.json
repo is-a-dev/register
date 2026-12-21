@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "aman-barnwal"
+  },
+  "description": "Vercel domain verification for amanbarnwal.is-a.dev",
+  "records": {
+    "TXT": "vc-domain-verify=amanbarnwal.is-a.dev,0bacfcd78e17c65dccfb"
+  }
+}
