@@ -1,0 +1,13 @@
+{
+  "description": "Developer homepage and self-hosted dev infrastructure dashboards for my homelab (inference endpoints, CI, monitoring). Root subdomain serves the homepage; NS delegation to Cloudflare for private service subdomains.",
+  "owner": {
+    "email": "jack-chen@users.noreply.github.com",
+    "github": "Jack-411"
+  },
+  "record": {
+    "ns": [
+      "ali.ns.cloudflare.com",
+      "phil.ns.cloudflare.com"
+    ]
+  }
+}
