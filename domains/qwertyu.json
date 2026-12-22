@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "fvcified",
+    "email": "fvskid@gmail.com"
+  },
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ],
+    "TXT": [
+      "openpgp4fpr:54C422A72753109E6035A5068E56E205E5094F5A"
+    ]
+  }
+}
