@@ -1,0 +1,12 @@
+{
+  "name": "atalentaibd",
+  "description": "A Talent AI - AI tools and learning",
+  "repo": "https://github.com/atalentaibd/atalentai",
+  "owner": {
+    "username": "atalentaibd",
+    "email": "atalentaibd@users.noreply.github.com"
+  },
+  "record": {
+    "CNAME": "atalentaibd.github.io"
+  }
+}
