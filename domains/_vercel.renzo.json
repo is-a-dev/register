@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "jonrenzo"
-    },
-    "records": {
-        "TXT": "vc-domain-verify=www.renzo.is-a.dev,da4f097a29fddf340cfe"
-    }
+  "owner": {
+    "username": "jonrenzo"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=www.renzo.is-a.dev,186841bf56566d60f71a"
+  }
 }
