@@ -1,9 +1,9 @@
+json
 {
-  "record": {
-    "CNAME":"zodice.zodice.workers.dev"
+  "records": {
+    "CNAME": "zodice.zodice.workers.dev"
   },
   "owner": {
-    "email":"somnangyt169@gmail.com"
+    "email": "somnangyt169@gmail.com"
   }
 }
-
