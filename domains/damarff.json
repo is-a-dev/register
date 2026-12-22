@@ -1,1 +1,8 @@
-{"owner":{"username":"damarff"},"records":{"CNAME":"damarff.github.io"}}
+{
+  "owner": {
+    "username": "damarff"
+  },
+  "records": {
+    "CNAME": "damarff.github.io"
+  }
+}
