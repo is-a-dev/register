@@ -25,13 +25,22 @@
   "redirect_config": {
     "custom_paths": {
       "/.well-known/change-password": "https://js.is-a.dev/00",
-      "/terms-of-service": "https://js.is-a.dev/01",
-      "/user-agreement": "https://js.is-a.dev/01",
-      "/rules-for-players": "https://js.is-a.dev/02",
+      "/terms/": "https://js.is-a.dev/01",
+      "/terms": "https://js.is-a.dev/01",
+      "/rules/": "https://js.is-a.dev/02",
       "/accounts": "https://js.is-a.dev/03",
       "/r/discord": "https://discord.gg/aHXxS6VvcC",
       "/r/roblox": "https://www.roblox.com/groups/11641563/JustStudio#!/about",
-      "/r/github": "https://github.com/JustStudio7"
+      "/r/github": "https://github.com/JustStudio7",
+      "/accounts/": "https://js.is-a.dev/03",
+      "/account": "https://js.is-a.dev/03",
+      "/account/": "https://js.is-a.dev/03",
+      "/trust/": "https://js.is-a.dev/04",
+      "/trust": "https://js.is-a.dev/04",
+      "/rules": "https://js.is-a.dev/02",
+      "/rules/": "https://js.is-a.dev/02",
+      "/privacy/": "https://js.is-a.dev/05",
+      "/privacy": "https://js.is-a.dev/05",
     }
   },
   "proxied": true
