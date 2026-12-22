@@ -1,0 +1,11 @@
+{
+    "description": "Starfall",
+    "repo": "https://github.com/shifatmasud/starfall-agent",
+    "owner": {
+        "username": "shifatmasud"
+    },
+    "records": {
+        "URL": "https://starfall-entry.shifatmasud.workers.dev",
+        "TXT": "cloudflare_oauth_client_publisher=23663c877d24e1e54d2d905d5ad12ab2"
+    }
+}
