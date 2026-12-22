@@ -1,9 +1,9 @@
+
 {
   "owner": {
-    "username": "yadavbhaskar2608",
-    "email": "yadavbhaskar2608@gmail.com"
+    "username": "yadavbhaskar2608"
   },
-  "record": {
-    "CNAME": "yadavbhaskar2608.github.io"
+  "records": {
+    "A": ["216.198.79.1"]
   }
 }
