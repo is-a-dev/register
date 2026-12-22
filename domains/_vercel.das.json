@@ -1,8 +1,8 @@
 {
     "owner": {
-        "username": "your-github-username"
+        "username": "soumadip-engage"
     },
     "records": {
-        "TXT": "insert-TXT-string-you-got-from-vercel-here"
+        "TXT": "vc-domain-verify=das.is-a.dev,41287fa105aca6775ba6"
     }
 }
