@@ -4,6 +4,6 @@
     "username": "Anas-github-acc"
   },
   "records": {
-    "CNAME": "theanas.vercel.app"
+    "A": ["216.198.79.1"]
   }
 }
