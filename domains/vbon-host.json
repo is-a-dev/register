@@ -1,0 +1,10 @@
+{
+  "description": "VBon Host, hebergement gratuit de sites d'Ilyas",
+  "owner": {
+    "username": "Ilyaserdogan056-stack",
+    "email": "ilyasmusic.admin@gmail.com"
+  },
+  "records": {
+    "CNAME": "vbon-host.pages.dev"
+  }
+}
