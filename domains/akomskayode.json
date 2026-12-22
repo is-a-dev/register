@@ -1,10 +1,16 @@
 {
-  "description": "Personal developer portfolio of Akoms Kayode, available for hire.",
-  "repo": "https://github.com/kayusjosy-web/akoms-kayode-portfolio",
   "owner": {
     "username": "kayusjosy-web"
   },
-  "record": {
+  "records": {
     "CNAME": "kayusjosy-web.github.io"
   }
 }
+
+
+
+
+
+
+
+
