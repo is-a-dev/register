@@ -1,8 +1,9 @@
 {
     "owner": {
-        "username": "shi-yu1"
+        "username": "shi-yu1",
+        "email": "yushi1213@tutamail.com"
     },
     "records": {
-        "CNAME": "yushi1213.workers.dev"
+        "CNAME": "shi-house.yushi1213.workers.dev"
     }
 }
