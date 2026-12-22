@@ -6,5 +6,10 @@
   "records": {
     "CNAME": "thundershadows.github.io"
   },
+  "redirect_config": {
+    "custom_paths": {
+      "/docchat": "https://docchat-514.pages.dev"
+    }
+  },
   "description": "Personal portfolio of S G Sumanth"
 }
