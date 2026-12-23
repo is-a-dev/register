@@ -1,0 +1,11 @@
+{
+  "description": "ORBILENS - a futuristic AI search engine for web, AI, images, videos, files and code.",
+  "repo": "https://github.com/sofainerobot/orbilens",
+  "owner": {
+    "username": "sofainerobot",
+    "email": "sofainerobot@gmail.com"
+  },
+  "record": {
+    "CNAME": "orbilens.netlify.app"
+  }
+}
