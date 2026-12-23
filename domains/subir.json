@@ -1,8 +1,9 @@
 {
-    "owner": {
-        "username": "subircodz"
-    },
-    "records": {
-        "CNAME": "subircodz.github.io"
-    }
+  "owner": {
+    "username": "subircodz",
+    "email": "subirthecoder35@gmail.com"
+  },
+  "records": {
+    "CNAME": "subircodz.github.io"
+  }
 }
