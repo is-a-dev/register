@@ -3,6 +3,9 @@
     "username": "SobanAhmad-28"
   },
   "records": {
-    "TXT": "vc-domain-verify=soban-ahmad.is-a.dev,c87c91f9c84268bd5465"
+    "TXT": [
+      "vc-domain-verify=soban-ahmad.is-a.dev,c87c91f9c84268bd5465",
+      "vc-domain-verify=www.soban-ahmad.is-a.dev,f205d59e64e80e0dde11"
+    ]
   }
 }
