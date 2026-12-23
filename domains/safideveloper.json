@@ -1,8 +1,9 @@
 {
-  "owner": {
-    "username": "janhizbullah98-art"
-  },
-  "record": {
-    "CNAME": "janhizbullah98-art.github.io"
-  }
+    "owner": {
+        "username": "janhizbullah98-art",
+        "email": "janhizbullah98@gmail.com"
+    },
+    "record": {
+        "CNAME": "janhizbullah98-art.github.io"
+    }
 }
