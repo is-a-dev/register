@@ -1,0 +1,13 @@
+{
+  "name": "_vercel.bilalshamma",
+  "description": "Vercel TXT ownership verification",
+  "owner": {
+    "username": "Mohammad-Bilal-Shamma",
+    "email": "m.bilal.shamma@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "vc-domain-verify=bilalshamma.is-a.dev,03d26c06e85d67350fdc"
+    ]
+  }
+}
