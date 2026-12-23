@@ -1,0 +1,11 @@
+{
+  "description": "Tunel Cloudflare para o servidor do Botnerd12 no Termux",
+  "repo": "https://github.com/Botnerd12/botnerd12",
+  "owner": {
+    "username": "Botnerd12",
+    "email": ""
+  },
+  "records": {
+    "CNAME": "f82c8966-899f-4259-85a8-b72048544c18.cfargotunnel.com"
+  }
+}
