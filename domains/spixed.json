@@ -4,6 +4,9 @@
     "email": "Space369X@163.com"
   },
   "records": {
-    "CNAME": "spixed.github.io"
+    "URL": "https://blog.spixed.icu"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }
