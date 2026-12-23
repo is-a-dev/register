@@ -1,0 +1,10 @@
+{
+  "description": "Personal GitHub Page",
+  "owner": {
+    "username": "neta79",
+    "email": "neta@logn.info"
+  },
+  "records": {
+    "CNAME": "neta79.github.io"
+  }
+}
