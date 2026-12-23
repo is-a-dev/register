@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "minhhi3n",
+    "email": "minhhi3n@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DKIM1; k=rsa; h=sha256; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwyZUgaeYMbqIpqII2BkmkTozFrX30Ny9NqVTMccBwyynNGMgoh1cgu8V16/3t4Wrk1dP3qgD1UzDsv8Hd+CDTZmvOxfv2/0KeOBkewNzhH1Nv490uobZee0Ny1DTPcrdEX/B2z4S+9D6eu7WUX9MyI/WCdzVgkAAQTJCuFauunt7vpF1hGIfvD0HdeNC2RoMp6Qz8t6GUokD3LyiXVDeT9tm7yr0//hic0hG/sSWOEKh76Z2DEvht4o+Wszu/3FM/XTaiyEh2LnYXDHo92k2Ugz1wF370NdblweqEFSpK4TqzAAIFbpQRfI/OAT7C3teTXVBbvXA3rS8/3Tz4eB7gQIDAQAB"
+    ]
+  }
+}
