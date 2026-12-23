@@ -1,9 +1,10 @@
 {
   "owner": {
-    "username": "zhouke2233"
+    "username": "zhouke2233",
+    "email": "238993179+zhouke2233@users.noreply.github.com"
   },
   "description": "Personal website of zhouke2233",
-  "record": {
+  "records": {
     "CNAME": "zhouke2233.github.io"
   }
 }
