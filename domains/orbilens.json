@@ -6,6 +6,8 @@
     "email": "sofainerobot@gmail.com"
   },
   "record": {
-    "CNAME": "orbilens.netlify.app"
+    "A": [
+      "75.2.60.5"
+    ]
   }
 }
