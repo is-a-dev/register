@@ -1,9 +1,9 @@
 {
   "owner": {
-    "username": "raigenlabs",
-    "email": "raigenlabs@gmail.com"
+    "username": "raigenlabs"
   },
   "records": {
-    "CNAME": "raigenlabs.vercel.app"
+    "A": ["216.198.79.1"]
   }
 }
+
