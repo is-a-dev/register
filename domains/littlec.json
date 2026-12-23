@@ -1,9 +1,9 @@
 {
-  "owner": {
-    "username": "chenlianxiang",
-    "email": ""
-  },
-  "records": {
-    "CNAME": "chenlianxiang.github.io"
-  }
+    "owner": {
+        "username": "chenlianxiang",
+        "email": ""
+    },
+    "records": {
+        "URL": "https://github.com/chenlianxiang"
+    }
 }
