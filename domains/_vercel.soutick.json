@@ -1,6 +1,8 @@
-"owner": {
-  "username": "SoutickOP"
-},
+{
+  "owner": {
+    "username": "SoutickOP"
+  },
   "records": {
     "TXT": "vc-domain-verify=soutick.is-a.dev,2057f8e47f47cf5136d7"
   }
+}
