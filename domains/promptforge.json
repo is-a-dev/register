@@ -1,0 +1,26 @@
+{
+  "owner": {
+    "username": "wangf271-cloud"
+  },
+  "description": "PromptForge - a prompt engineering workspace to build, test, version and share better AI prompts. Website hosted on GitHub Pages, contact email via ImprovMX.",
+  "repo": "https://github.com/wangf271-cloud/promptforge",
+  "record": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "AAAA": [
+      "2606:50c0:8000::153",
+      "2606:50c0:8001::153",
+      "2606:50c0:8002::153",
+      "2606:50c0:8003::153"
+    ],
+    "MX": [
+      "mx1.improvmx.com 10",
+      "mx2.improvmx.com 20"
+    ],
+    "TXT": "v=spf1 include:spf.improvmx.com ~all"
+  }
+}
