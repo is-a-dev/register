@@ -5,7 +5,9 @@
   },
   "records": {
     "TXT": [
-      "vc-domain-verify=garv.is-a.dev,577bdd944d173c307721"
+      "vc-domain-verify=garv.is-a.dev,577bdd944d173c307721",
+      "vc-domain-verify=tesseract.garv.is-a.dev,c0e5a1cbd43b2e213224",
+      "vc-domain-verify=udyamsarathi.garv.is-a.dev,780d590026b18426194e"
     ]
   }
 }
