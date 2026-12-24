@@ -1,0 +1,13 @@
+{
+  "description": "MPanda digital store",
+  "owner": {
+    "username": "pratama3234",
+    "email": "singsumsingdempratama@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "ella.ns.cloudflare.com",
+      "igor.ns.cloudflare.com"
+    ]
+  }
+}
