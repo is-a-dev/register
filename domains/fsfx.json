@@ -1,11 +1,9 @@
 {
-  "description": "Personal page of FsFx",
-  "repo": "https://github.com/farzadsfx/register",
   "owner": {
     "username": "farzadsfx",
     "email": "farzadsfx@gmail.com"
   },
-  "record": {
+  "records": {
     "CNAME": "fsfx.pages.dev"
   }
 }
