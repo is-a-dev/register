@@ -4,6 +4,8 @@
     "email": "anujlakhekar4@jdcoem.ac.in"
   },
   "records": {
-    "TXT": "vc-domain-verify=anujlakhekar.is-a.dev,ecf1a37472213f2fe7d5"
+    "TXT": ["vc-domain-verify=anujlakhekar.is-a.dev,ecf1a37472213f2fe7d5",
+    "vc-domain-verify=shapes.anujlakhekar.is-a.dev,4b2c1d729a0cb386b118"
+    ]
   }
 }
