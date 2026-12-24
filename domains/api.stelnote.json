@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "panda-lror7l",
+    "email": "contact@yongji.is-a.dev"
+  },
+  "records": {
+    "URL": "https://stelnote-api.stelnote.workers.dev"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
