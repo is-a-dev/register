@@ -1,0 +1,11 @@
+{
+  "description": "DKIM key for Mailjet",
+  "owner": {
+    "username": "aslamsheik877-lang",
+    "email": "aslamsheik877@gmail.com"
+  },
+  "proxied": false,
+  "records": {
+    "TXT": "k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs7p6xo/czlyQlc8CkFPI44dJYFGcDR9+d5DXriIk7l91YxnTGgbdAfc8wDDSiLtnlZowJC9jSe8/ClvDNweICtZ1hy/GYlYwqtxaXwMXHPBklqMwMGsiHF/0kfagPMmaSsZAaXBGPlO9PYoDo3lnQDDVvqpfQ3QGVXqFaWLf1mcsIRA6CD3s5xUeQfV1HXjyGWXvtK1xYaU/6anq78bU0O90paPm4bMcrBpi10XbPScgckS7V8rNNXESf8FJtjNDNrzvSUy9wh1SsqrRf18hNarOg3FXFYHcmntRR528G6WLzAlIY/8qxAVw3ta0LYqr4Zp8SoSjrpvZhphBdYi/VwIDAQAB"
+  }
+}
