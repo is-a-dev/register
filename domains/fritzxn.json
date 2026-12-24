@@ -1,7 +1,8 @@
-"owner": {
-  "username": "fritzxn",
-  "twitter": "fritzxn_rs"
-},
+{
+  "owner": {
+    "username": "fritzxn",
+    "twitter": "fritzxn_rs"
+  },
   "records": {
     "CNAME": "fritzxn.github.io"
   }
