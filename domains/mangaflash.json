@@ -1,8 +1,9 @@
 {
-  "owner": {
-    "username": "touba-quran-app"
-  },
-  "records": {
-    "CNAME": "kiraorganization.github.io"
-  }
+    "owner": {
+        "username": "touba-quran-app",
+        "email": "touba-quran-app@users.noreply.github.com"
+    },
+    "records": {
+        "CNAME": "kiraorganization.github.io"
+    }
 }
