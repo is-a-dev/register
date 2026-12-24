@@ -1,0 +1,11 @@
+{
+  "description": "DMARC policy for aslam-studio.is-a.dev",
+  "owner": {
+    "username": "aslamsheik877-lang",
+    "email": "aslamsheik877@gmail.com"
+  },
+  "proxied": false,
+  "records": {
+    "TXT": "v=DMARC1; p=none; rua=mailto:aslamsheik877@gmail.com"
+  }
+}
