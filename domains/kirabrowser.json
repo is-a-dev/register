@@ -1,8 +1,9 @@
 {
-  "owner": {
-    "username": "touba-quran-app"
-  },
-  "records": {
-    "CNAME": "cname.vercel-dns.com"
-  }
+    "owner": {
+        "username": "touba-quran-app",
+        "email": "touba-quran-app@users.noreply.github.com"
+    },
+    "records": {
+        "CNAME": "cname.vercel-dns.com"
+    }
 }
