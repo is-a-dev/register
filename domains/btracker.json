@@ -1,0 +1,19 @@
+{
+  "owner": {
+    "username": "YOUR_GITHUB_USERNAME",
+    "email": "YOUR_GITHUB_EMAIL"
+  },
+  "records": {
+    "A": ["76.76.21.21"],
+    "TXT": {
+      "_vercel": "vc-domain-verify=btracker.is-a.dev,PASTE_YOUR_VERCEL_CODE",
+      "_dmarc": "v=DMARC1; p=none;"
+    },
+    "CNAME": {
+      "clerk": "frontend-api.clerk.services",
+      "clkmail": "mail.PASTE_YOUR_CLERK_ID.clerk.services",
+      "clk._domainkey": "dkim1.PASTE_YOUR_CLERK_ID.clerk.services",
+      "clk2._domainkey": "dkim2.PASTE_YOUR_CLERK_ID.clerk.services"
+    }
+  }
+}
