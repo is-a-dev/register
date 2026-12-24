@@ -1,0 +1,10 @@
+{
+  "description": "Fangcun - my personal developer dashboard for projects, tasks and services, with a public landing page and guestbook. Non-commercial.",
+  "owner": {
+    "username": "SeeingTheMountain",
+    "email": "itowidek@gmail.com"
+  },
+  "records": {
+    "CNAME": "panda-web.go.altare.global"
+  }
+}
