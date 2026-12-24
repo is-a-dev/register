@@ -1,0 +1,11 @@
+{
+  "description": "Mailjet domain ownership verification",
+  "owner": {
+    "username": "aslamsheik877-lang",
+    "email": "aslamsheik877@gmail.com"
+  },
+  "proxied": false,
+  "records": {
+    "TXT": "44a6c19b73f89052005ead1e01c48144"
+  }
+}
