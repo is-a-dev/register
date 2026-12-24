@@ -1,8 +1,9 @@
 {
   "owner": {
-    "username": "wangf271-cloud"
+    "username": "wangf271-cloud",
+    "email": "wangf271@gmail.com"
   },
-  "description": "PromptForge - a prompt engineering workspace to build, test, version and share better AI prompts. Website hosted on GitHub Pages, contact email via ImprovMX.",
+  "description": "PromptForge - a free, open-source, non-commercial prompt builder for developers. Website hosted on GitHub Pages, contact email via ImprovMX.",
   "repo": "https://github.com/wangf271-cloud/promptforge",
   "record": {
     "A": [
