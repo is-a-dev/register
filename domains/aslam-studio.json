@@ -1,0 +1,12 @@
+{
+  "description": "ASLAM Software Studio website and email domain",
+  "owner": {
+    "username": "aslamsheik877-lang",
+    "email": "aslamsheik877@gmail.com"
+  },
+  "proxied": true,
+  "records": {
+    "URL": "https://aslam-software-studio-production.up.railway.app/",
+    "TXT": "v=spf1 include:spf.mailjet.com ?all"
+  }
+}
