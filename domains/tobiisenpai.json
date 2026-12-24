@@ -1,1 +1,33 @@
-{"owner": {"username": "Mellowbabyy", "email": "fardenrahman2003@gmail.com"}, "records": {"A": ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"], "MX": [{"target": "mx.zoho.com", "priority": 10}, {"target": "mx2.zoho.com", "priority": 20}, {"target": "mx3.zoho.com", "priority": 50}], "TXT": ["v=spf1 include:zohomail.com ~all", "zoho-verification=zb37462395.zmverify.zoho.com"]}}
+{
+  "owner": {
+    "username": "Mellowbabyy",
+    "email": "fardenrahman2003@gmail.com"
+  },
+  "records": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "MX": [
+      {
+        "target": "mx.zoho.com",
+        "priority": 10
+      },
+      {
+        "target": "mx2.zoho.com",
+        "priority": 20
+      },
+      {
+        "target": "mx3.zoho.com",
+        "priority": 50
+      }
+    ],
+    "TXT": [
+      "v=spf1 include:zohomail.com ~all",
+      "zoho-verification=zb37462395.zmverify.zoho.com",
+      "zoho._domainkey v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs0Rp9cmozDWZD5hwyU4T8JjtooZFkbMhFNMtjiDZ3Bs+SJS2qq6ZhhI9W8snmxtoc+YXFjuL6n6RdnnmxKTguTmINiNJwP1dBVAxPtbzS9BcTZUKgDw+oINFalPgWRjrOT796bwrojVSDi7PcVEjzaKzXjseSh05FTn255AmZCW5Z9T/tr/6MnDb0ht1XnbWAgphNhwU0aV4JYuNQBUTNrXKlcurcRzS4DM8zN5S7NuzrQF5ELMehVR+jiv/l3D+i0ZS+N8aINKmaUny1NhWE4G+ZkbadB+CJXfpoCL2Ob0KK2UbonDHeXjrJxgnzzVIOQKtFx0Hi/uOOvkW4LcCZQIDAQAB"
+    ]
+  }
+}
