@@ -1,0 +1,10 @@
+{
+  "description": "personal portfolio website",
+  "owner": {
+    "username": "sidzzdesigns",
+    "email": "sidzzdesigns@gmail.com"
+  },
+  "records": {
+    "CNAME": "sidzzdesigns.netlify.app"
+  }
+}
