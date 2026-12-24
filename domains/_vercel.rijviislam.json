@@ -1,8 +1,12 @@
+
 {
   "owner": {
     "username": "rijviislam"
   },
   "records": {
-    "TXT": "vc-domain-verify=rijviislam.is-a.dev,587afa8bb0893e57614c"
+    "TXT": [
+      "vc-domain-verify=rijviislam.is-a.dev,587afa8bb0893e57614c",
+      "vc-domain-verify=www.rijviislam.is-a.dev,5c56aac2e2ca17655e24"
+    ]
   }
 }
