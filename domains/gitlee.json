@@ -1,9 +1,9 @@
 {
   "owner": {
-    "username": "AmitKun07 "
+    "username": "AmitKun07",
+    "email": "amitkun07@gmail.com"
   },
   "records": {
     "CNAME": "gitlee-esfm.vercel.app"
-  },
-  "proxied": false
+  }
 }
