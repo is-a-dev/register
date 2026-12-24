@@ -4,7 +4,9 @@
     "email": "contact.sahilraza@gmail.com"
   },
   "records": {
-    "A": ["76.76.21.21"]
+    "NS": [
+      "eoin.ns.cloudflare.com",
+      "faye.ns.cloudflare.com"
+    ]
   }
 }
- 
