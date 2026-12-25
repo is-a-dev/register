@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "prathamesh-patil-5090",
+    "email": "prathampatil7798@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC66Xiyu/jtnt9rrPS2dXqg3Ui3g10IXDQMizVMRX2FQqITNgUjDnwHMb+blZDBTKHywjKcUYrOE3J994Qjj6TFAvP1RT0uR8eMHZmJVp5ZCGzhpGQbE0k4RHbC2/cyjNDh9s9RFR6mHFSCTFEpNFoj2utgjcVq1/bOzCJBxfBxNQIDAQAB"
+  }
+}
