@@ -1,0 +1,11 @@
+{
+  "description": "Dudu Ebooks - loja de e-books",
+  "repo": "https://github.com/duduebooks/duduebooks",
+  "owner": {
+    "username": "duduebooks",
+    "email": "duduebooks@outlook.com"
+  },
+  "record": {
+    "CNAME": "duduebooks.github.io"
+  }
+}
