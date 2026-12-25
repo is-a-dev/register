@@ -1,12 +1,9 @@
 {
   "owner": {
     "username": "SahilCodeLab",
-    "email": "contact.sahilraza@gmail.com"
+    "email": "fair29565@gmail.com"
   },
   "records": {
-    "NS": [
-      "eoin.ns.cloudflare.com",
-      "faye.ns.cloudflare.com"
-    ]
+    "CNAME": "sahilcodelab.github.io"
   }
 }
