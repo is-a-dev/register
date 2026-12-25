@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "Apoorv404"
-    },
-    "record": {
-        "CNAME": "apoorv404.github.io"
-    }
+  "owner": {
+    "username": "Apoorv404"
+  },
+  "records": {
+    "CNAME": "apoorv404.github.io"
+  }
 }
