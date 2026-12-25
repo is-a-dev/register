@@ -1,0 +1,10 @@
+{
+  "description": "SignupSleuth - know which post brought each signup. One link per post, no UTM mess.",
+  "repo": "https://github.com/richterbrothers01/signupsleuth",
+  "owner": {
+    "username": "richterbrothers01"
+  },
+  "record": {
+    "CNAME": "signupsleuth.richterbrothers01.workers.dev"
+  }
+}
