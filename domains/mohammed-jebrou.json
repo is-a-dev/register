@@ -4,6 +4,5 @@
   },
   "records": {
     "CNAME": "edge.go.altare.global"
-  },
-  "proxied": true
+  }
 }
