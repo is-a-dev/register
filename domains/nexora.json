@@ -1,0 +1,15 @@
+{
+  "owner": {
+    "username": "lab-py"
+  },
+  "records": {
+    "A": ["216.198.79.1"],
+    "MX": [
+      {
+        "target": "mail.catchall.mx",
+        "priority": 10
+      }
+    ],
+    "TXT": "catchall-forward=elliott.couet@icloud.com"
+  }
+}
