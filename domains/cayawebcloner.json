@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "bapakopdes1-cmd",
+    "email": "bapakopdes1@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "eva.ns.cloudflare.com",
+      "rocky.ns.cloudflare.com"
+    ]
+  }
+}
