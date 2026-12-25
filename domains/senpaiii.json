@@ -11,13 +11,16 @@
       "185.199.111.153"
     ],
     "MX": [
-      { "priority": 10, "target": "mx.zoho.com" },
-      { "priority": 20, "target": "mx2.zoho.com" },
-      { "priority": 50, "target": "mx3.zoho.com" }
+      {
+        "target": "smtp.foundermail.mx",
+        "priority": 10
+      }
     ],
     "TXT": [
-      "v=spf1 include:zohomail.com ~all",
-      "zoho-verification=zb85567396.zmverify.zoho.com"
+      "v=spf1 include:zohomail.com include:foundermail.mx ~all",
+      "zoho-verification=zb85567396.zmverify.zoho.com",
+      "_foundermail foundermail-verify=4ec09e780084a05af1e1c078307220d0",
+      "_dmarc v=DMARC1; p=none; rua=mailto:dmarc@senpaiii.is-a.dev"
     ]
   }
 }
