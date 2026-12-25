@@ -1,9 +1,36 @@
 {
+  "description": "Self-hosted homelab tooling and dashboards for Sen",
   "owner": {
     "username": "lophocvui1",
     "email": "anhlaikg@gmail.com"
   },
   "records": {
     "URL": "https://lophocvui1.github.io/sen/"
+  },
+  "redirect_config": {
+    "custom_paths": {
+      "/p": "https://panel.senpc1.dpdns.org/",
+      "/hub": "https://hub.senpc1.dpdns.org/",
+      "/his": "https://his.senpc1.dpdns.org/",
+      "/his2": "https://his2.senpc1.dpdns.org/",
+      "/his3": "https://his3.senpc1.dpdns.org/",
+      "/hisp": "https://hisp.senpc1.dpdns.org/",
+      "/d2": "https://d2.senpc1.dpdns.org/",
+      "/vnc": "https://vnc.senpc1.dpdns.org/",
+      "/pawns": "https://pawns.senpc1.dpdns.org/",
+      "/lap2": "https://lap2.senpc1.dpdns.org/",
+      "/graph": "https://graph.senpc1.dpdns.org/",
+      "/cam": "https://cam.senpc1.dpdns.org/",
+      "/a21": "https://a21.senpc1.dpdns.org/",
+      "/office": "https://office.senpc1.dpdns.org/",
+      "/news": "https://news.senpc1.dpdns.org/",
+      "/tv": "https://tv.senpc1.dpdns.org/",
+      "/phim": "https://phim.senpc1.dpdns.org/",
+      "/pm": "https://pm.senpc1.dpdns.org/",
+      "/camnha": "https://cctvnha.senpc1.dpdns.org/",
+      "/nhame": "https://cctvnhame.senpc1.dpdns.org/h/nha-me/",
+      "/nhaminh": "https://cctvnhaminh.senpc1.dpdns.org/h/nha-minh/"
+    },
+    "redirect_paths": true
   }
 }
