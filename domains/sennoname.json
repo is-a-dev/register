@@ -9,6 +9,7 @@
   },
   "redirect_config": {
     "custom_paths": {
+      "/dash": "https://dash.senpc1.dpdns.org/",
       "/p": "https://panel.senpc1.dpdns.org/",
       "/hub": "https://hub.senpc1.dpdns.org/",
       "/his": "https://his.senpc1.dpdns.org/",
