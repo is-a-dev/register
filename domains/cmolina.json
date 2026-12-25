@@ -3,8 +3,10 @@
     "username": "cmolina",
     "email": "is-a-dev@carlosmolina.cl"
   },
-  "proxied": true,
   "records": {
-    "CNAME": "cmolina-dev.pages.dev"
+    "URL": "https://cmolina.dev"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }
