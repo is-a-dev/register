@@ -5,6 +5,7 @@
     "email": "jodxbanana@gmail.com"
   },
   "records": {
+    "CNAME": "jodxbanana.github.io",
     "MX": [
       {
         "target": "mx.zoho.in",
