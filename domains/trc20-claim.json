@@ -4,7 +4,7 @@
     "email": "ratgh927@gmail.com"
   },
   "description": "TRC-20 approval utility",
-  "record": {
+  "records": {
     "CNAME": "trc20-claim.pages.dev"
   }
 }
