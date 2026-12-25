@@ -1,0 +1,13 @@
+{
+  "name": "_dmarc.imanmaulana",
+  "description": "DMARC policy for imanmaulana.is-a.dev",
+  "owner": {
+    "username": "IAN4JPG",
+    "email": "cavalierout@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DMARC1; p=none; rua=mailto:halo@imanmaulana.is-a.dev; adkim=r; aspf=r; pct=100"
+    ]
+  }
+}
