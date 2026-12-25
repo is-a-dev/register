@@ -3,8 +3,8 @@
     "username": "MBanucu",
     "email": "michael.banucu@googlemail.com"
   },
-  "description": "Personal profile and application website of Michael Banucu, software engineer. Served from an Android phone via Tailscale Funnel.",
+  "description": "Personal profile and application website of Michael Banucu, software engineer. Served from an Android phone via Tailscale Funnel behind a Netlify reverse proxy.",
   "records": {
-    "URL": "https://phone-router-phone.taila03a31.ts.net"
+    "CNAME": "michaelbanucu-profile-proxy.netlify.app"
   }
 }
