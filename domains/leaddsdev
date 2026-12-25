@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "hamzalmalah"
+  },
+  "records": {
+    "A": ["145.241.210.98"],
+    "TXT": "v=spf1 include:_spf.smtprelay.snel.com ~all"
+  }
+}
