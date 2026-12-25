@@ -1,9 +1,10 @@
 {
   "owner": {
-    "username": "ha8083938-create",
-    "email": "ha8083938@gmail.com"
+    "username": "ha8083938-create"
   },
-  "record": {
-    "CNAME": "ha8083938-create.github.io"
+  "description": "Majd for Arabization - Arabic game localization library website",
+  "repo": "https://github.com/ha8083938-create/majd",
+  "records": {
+    "CNAME": "majd-arabization.pages.dev"
   }
 }
