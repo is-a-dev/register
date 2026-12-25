@@ -1,27 +1,14 @@
 {
-  "owner": {
-    "username": "wangf271-cloud",
-    "email": "wangf271@gmail.com"
-  },
-  "description": "PromptForge - a free, open-source, non-commercial prompt builder for developers. Website hosted on GitHub Pages, contact email via ImprovMX.",
-  "repo": "https://github.com/wangf271-cloud/promptforge",
-  "records": {
-    "A": [
-      "185.199.108.153",
-      "185.199.109.153",
-      "185.199.110.153",
-      "185.199.111.153"
-    ],
-    "AAAA": [
-      "2606:50c0:8000::153",
-      "2606:50c0:8001::153",
-      "2606:50c0:8002::153",
-      "2606:50c0:8003::153"
-    ],
-    "MX": [
-      "mx1.improvmx.com 10",
-      "mx2.improvmx.com 20"
-    ],
-    "TXT": "v=spf1 include:spf.improvmx.com ~all"
-  }
+    "description": "PromptForge - a free, open-source, non-commercial prompt builder for developers. Website hosted on GitHub Pages, contact email via ImprovMX.",
+    "owner": {
+        "email": "wangf271@gmail.com",
+        "username": "wangf271-cloud"
+    },
+    "records": {
+        "A": ["185.199.108.153","185.199.109.153","185.199.110.153","185.199.111.153"],
+        "AAAA": ["2606:50c0:8000::153","2606:50c0:8001::153","2606:50c0:8002::153","2606:50c0:8003::153"],
+        "MX": [{"priority": 10,"target": "mx1.improvmx.com"},{"priority": 20,"target": "mx2.improvmx.com"}],
+        "TXT": "v=spf1 include:spf.improvmx.com ~all"
+    },
+    "repo": "https://github.com/wangf271-cloud/promptforge"
 }
