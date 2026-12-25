@@ -1,6 +1,7 @@
 {
     "owner": {
-        "username": "barry03"
+        "username": "barry03",
+        "email": "TON_ADRESSE_EMAIL"
     },
     "records": {
         "CNAME": "barrydjoulde.gitlab.io"
