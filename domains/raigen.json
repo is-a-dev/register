@@ -4,6 +4,6 @@
     "email": "raigenlabs@gmail.com"
   },
   "records": {
-    "CNAME": "raigenlabs.vercel.app"
+    "A": ["216.198.79.1"]
   }
 }
