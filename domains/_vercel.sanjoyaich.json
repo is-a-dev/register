@@ -4,8 +4,6 @@
     "email": "sanjoyaich002@gmail.com"
   },
   "records": {
-    "TXT": [
-      "vc-domain-verify=sanjoyaich.is-a.dev,2c8786c60eb5f2540981"
-    ]
+    "TXT": "vc-domain-verify=www.sanjoyaich.is-a.dev,c1125ccaa9192ab01f2b"
   }
 }
