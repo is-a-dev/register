@@ -4,9 +4,6 @@
     "email": "srm.raghulsri@gmail.com"
   },
   "records": {
-    "NS": [
-      "ns1.desec.io",
-      "ns2.desec.org"
-    ]
+    "CNAME": "ragdev.dpdns.org"
   }
 }
