@@ -1,0 +1,14 @@
+{
+    "description": "personal developer site and email",
+    "owner": {
+        "username": "Hua52-wq",
+        "email": "cloudandtea@163.com"
+    },
+    "records": {
+        "MX": [
+            "route1.mx.cloudflare.net",
+            "route2.mx.cloudflare.net",
+            "route3.mx.cloudflare.net"
+        ]
+    }
+}
