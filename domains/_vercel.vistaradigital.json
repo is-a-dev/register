@@ -1,0 +1,12 @@
+{
+  "description": "Vercel domain verification for vistaradigital.is-a.dev",
+  "owner": {
+    "username": "arpit8372"
+  },
+  "record": {
+    "TXT": [
+      "vc-domain-verify=vistaradigital.is-a.dev,c99718f9e5261c6bb030",
+      "vc-domain-verify=www.vistaradigital.is-a.dev,838daef2077c01c23fc9"
+    ]
+  }
+}
