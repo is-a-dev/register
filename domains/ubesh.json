@@ -1,9 +1,8 @@
 {
-  "owner": {
-    "username": "UbeshKhan",
-    "email": "ubeshkhan1024@gmail.com"
-  },
-  "records": {
-    "CNAME": "ubeshkhan.github.io"
-  }
+    "owner": {
+        "username": "UbeshKhan"
+    },
+    "records": {
+        "CNAME": "ubeshkhan.github.io"
+    }
 }
