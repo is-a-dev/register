@@ -1,0 +1,17 @@
+{
+  "owner": {
+    "username": "Padawan986",
+    "email": "padawan985@gmail.com"
+  },
+  "records": {
+    "SRV": [
+      {
+        "priority": 0,
+        "weight": 5,
+        "port": 61906,
+        "target": "mc.padawan985.is-a.dev"
+      }
+    ]
+  },
+  "proxied": false
+}
