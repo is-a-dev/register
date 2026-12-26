@@ -4,11 +4,7 @@
     "email": "nicholas.tritsaris13@bk.ru"
   },
   "records": {
-    "CNAME": "nicholas-tritsaris.github.io",
-    "MX": [
-      "mx1.improvmx.com",
-      "mx2.improvmx.com"
-    ]
+    "CNAME": "nicholas-tritsaris.github.io"
   },
   "proxied": true
 }
