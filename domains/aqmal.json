@@ -4,6 +4,6 @@
     "email": "aqmalfaraz@gmail.com"
   },
   "records": {
-    "CNAME": "ox11v94p.up.railway.app"
+    "A": ["217.216.79.92"]
   }
 }
