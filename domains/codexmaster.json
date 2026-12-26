@@ -1,9 +1,10 @@
 {
     "owner": {
-        "username": "Rollyboy88",
-        "email": "97771609+Rollyboy88@users.noreply.github.com"
+        "username": "Rollyboy88"
     },
     "records": {
-        "CNAME": "rollyboy88.github.io"
+        "A": [
+            "16.171.235.51"
+        ]
     }
 }
