@@ -1,10 +1,8 @@
 {
-    "description": "MoneyMap - a free personal finance web app for tracking accounts, expenses and monthly budgets",
-    "repo": "https://github.com/hosamelzomor/moneymap",
     "owner": {
         "username": "hosamelzomor"
     },
-    "record": {
+    "records": {
         "CNAME": "hosamelzomor.github.io"
     }
 }
