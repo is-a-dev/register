@@ -4,9 +4,6 @@
     "email": "itdev@atomicmail.io"
   },
   "records": {
-    "CNAME": "itdev2027.github.io",
-    "TXT": [
-      "b957810d21c616dbc0cf3d80e2074f"
-    ]
+    "CNAME": "itdev2027.github.io"
   }
 }
