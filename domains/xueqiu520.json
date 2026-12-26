@@ -6,9 +6,12 @@
     },
     "records": {
         "MX": [
-            "route1.mx.cloudflare.net",
-            "route2.mx.cloudflare.net",
-            "route3.mx.cloudflare.net"
+            "mx1.forwardemail.net",
+            "mx2.forwardemail.net"
+        ],
+        "TXT": [
+            "forward-email=inbox@xueqiu520.dpdns.org",
+            "v=spf1 include:spf.forwardemail.net ~all"
         ]
     }
 }
