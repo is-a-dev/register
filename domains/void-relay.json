@@ -3,9 +3,6 @@
     "username": "void-node-26"
   },
   "records": {
-    "NS": [
-      "braden.ns.cloudflare.com",
-      "lady.ns.cloudflare.com"
-    ]
+    "CNAME": "tg-relay.muradaridaniel.workers.dev"
   }
 }
