@@ -4,7 +4,6 @@
     "email": "hasanshukukani@gmail.com"
   },
   "records": {
-    "A": ["76.76.21.21"],
-    "TXT": "vc-domain-verify=hshkoukani.is-a.dev,7f6d21decc92a9ab6ff3"
+    "CNAME": "cname.vercel-dns.com"
   }
 }
