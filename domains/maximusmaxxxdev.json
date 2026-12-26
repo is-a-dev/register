@@ -4,19 +4,9 @@
     "username": "MaximusMaxxx"
   },
   "records": {
-    "MX": [
-      {
-        "priority": 10,
-        "target": "mx1.mailcast.io"
-      },
-      {
-        "priority": 20,
-        "target": "mx2.mailcast.io"
-      }
-    ],
-    "TXT": [
-      "v=spf1 include:spf.mailcast.io include:spf.ahasend.com ~all"
-    ],
-    "URL": "https://maximusmaxxxdev.github.io/"
+    "NS": [
+      "augustus.ns.cloudflare.com",
+      "sunny.ns.cloudflare.com"
+    ]
   }
 }
