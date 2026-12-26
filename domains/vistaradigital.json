@@ -1,0 +1,10 @@
+{
+  "description": "Vistara Digital Agency Portal - CRM for clients, leads, tasks, payments and content",
+  "repo": "https://github.com/arpit8372/vistaradigital-agency-portal",
+  "owner": {
+    "username": "arpit8372"
+  },
+  "record": {
+    "CNAME": "vistaradigital-agency-portal.vercel.app"
+  }
+}
