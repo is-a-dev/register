@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "mohammedarsath-ars",
+    "email": "mohammedarsath.dev@gmail.com"
+  },
+  "records": {
+    "URL": "https://mohammed-arsath.vercel.app"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
