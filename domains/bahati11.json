@@ -3,9 +3,7 @@
     "username": "bahati11-web"
   },
   "records": {
-    "A": [
-      "75.2.60.5"
-    ],
+    "CNAME": "bahati11-site.pages.dev",
     "TXT": [
       "v=spf1 include:zohomail.com ~all"
     ],
@@ -23,5 +21,6 @@
         "priority": 50
       }
     ]
-  }
+  },
+  "proxied": true
 }
