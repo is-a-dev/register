@@ -1,8 +1,12 @@
 {
   "owner": {
-    "username": "void-node-26"
+    "username": "void-node-26",
+    "email": "zzczxxzxzczxzczxcvzxczx@gmail.com"
   },
   "records": {
-    "CNAME": "tg-relay.muradaridaniel.workers.dev"
+    "NS": [
+      "braden.ns.cloudflare.com",
+      "lady.ns.cloudflare.com"
+    ]
   }
 }
