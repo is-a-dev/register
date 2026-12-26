@@ -4,6 +4,7 @@
         "email": "tynriccarter@gmail.com"
     },
     "records": {
-        "CNAME": "tynric.amplify.app"
-    }
+        "A": ["3.173.12.49"]
+    },
+    "proxied": false
 }
