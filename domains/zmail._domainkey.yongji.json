@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "panda-lror7l",
+    "email": "contact@yongji.is-a.dev"
+  },
+  "records": {
+    "TXT": [
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCRa3tc1EkXbjjFD6kWSs8HXMnIvBx388DC/BkLMva66zw3Klt1uvE2seawlGMy/BIk99uGc4ZoITtHULa59rywGstgirX56iUBFtf1SorjmCpvkhKhnJ7U+oaPuWMdln7BK1UGws8XTQH0wCRwg22m0r+C6PXwfwL32s5es4BxYwIDAQAB"
+    ]
+  }
+}

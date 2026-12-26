@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "linuslz",
+    "discord": "linxs010"
+  },
+  "records": {
+    "TXT": [
+      "v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s"
+    ]
+  }
+}
