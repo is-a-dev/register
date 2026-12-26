@@ -6,3 +6,11 @@
         "CNAME": "Sputed.github.io"
     }
 }
+{
+    "owner": {
+        "username": "Sputed"
+    },
+    "records": {
+        "TXT": "github-verification-string"
+    }
+}
