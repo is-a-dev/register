@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "panda-lror7l",
+    "email": "contact@yongji.is-a.dev"
+  },
+  "records": {
+    "TXT": [
+      "v=DMARC1; p=quarantine; rua=mailto:contact@yongji.is-a.dev"
+    ]
+  }
+}
