@@ -3,6 +3,6 @@
     "username": "Tuhin-SnapD"
   },
   "records": {
-    "CNAME": "tuhinc.netlify.app"
+    "A": ["75.2.60.5"]
   }
 }
