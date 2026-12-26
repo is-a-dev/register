@@ -25,13 +25,25 @@
   "redirect_config": {
     "custom_paths": {
       "/.well-known/change-password": "https://js.is-a.dev/00",
-      "/terms-of-service": "https://js.is-a.dev/01",
-      "/user-agreement": "https://js.is-a.dev/01",
-      "/rules-for-players": "https://js.is-a.dev/02",
+      "/terms": "https://js.is-a.dev/01",
       "/accounts": "https://js.is-a.dev/03",
       "/r/discord": "https://discord.gg/aHXxS6VvcC",
       "/r/roblox": "https://www.roblox.com/groups/11641563/JustStudio#!/about",
-      "/r/github": "https://github.com/JustStudio7"
+      "/r/github": "https://github.com/JustStudio7",
+      "/account": "https://js.is-a.dev/03",
+      "/trust": "https://js.is-a.dev/04",
+      "/rules": "https://js.is-a.dev/02",
+      "/privacy": "https://js.is-a.dev/05",
+      "/form/mod": "https://js.is-a.dev/06",
+      "/form/dev": "https://js.is-a.dev/07",
+      "/justc": "https://unpkg.com/justc",
+      "/justc.js": "https://unpkg.com/justc",
+      "/justc.wasm": "https://unpkg.com/justc/justc.wasm",
+      "/banner.png": "https://img.juststudio.is-a.dev/banner.png",
+      "/banner2.png": "https://img.juststudio.is-a.dev/banner2.png",
+      "/banner3.png": "https://img.juststudio.is-a.dev/banner3.png",
+      "/wide.png": "https://img.juststudio.is-a.dev/wide.png",
+      "/blur.png": "https://img.juststudio.is-a.dev/1714249580.4342542-A8C85CBE-F8DD-4E12-969C-557DA6269F69.png"
     }
   },
   "proxied": true

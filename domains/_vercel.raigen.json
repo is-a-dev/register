@@ -4,6 +4,9 @@
     "email": "raigenlabs@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=www.raigen.is-a.dev,6eb6bbf1a6853de23283"
+    "TXT": [
+      "vc-domain-verify=raigen.is-a.dev,f46b5af0b8cc48cb3b86",
+      "vc-domain-verify=www.raigen.is-a.dev,3c875158532eb07beed1"
+    ]
   }
 }
