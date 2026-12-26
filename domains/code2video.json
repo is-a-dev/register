@@ -1,0 +1,10 @@
+{
+    "description": "Code2Video download site",
+    "repo": "https://github.com/xexel-dev/code2video",
+    "owner": {
+        "username": "xexel-dev"
+    },
+    "records": {
+        "CNAME": "code2video-e7r.pages.dev"
+    }
+}
