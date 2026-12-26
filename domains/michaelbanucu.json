@@ -5,6 +5,6 @@
   },
   "description": "Personal profile and application website of Michael Banucu, software engineer. Served from an Android phone via Tailscale Funnel.",
   "records": {
-    "CNAME": "profile-proxy.pages.dev"
+    "CNAME": "michaelbanucu.pages.dev"
   }
 }
