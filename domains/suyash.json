@@ -3,6 +3,6 @@
     "username": "suyash9137"
   },
   "records": {
-    "CNAME": "suyash-portfolio.uniflow-app.workers.dev"
-  }
+        "A": ["216.198.79.1"]
+    }
 }
