@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "MaleficentChat",
+    "email": "maleficentthemagician@gmail.com"
+  },
+  "domain": "is-a.dev",
+  "subdomain": "malchat",
+  "records": {
+    "CNAME": "malchat.dpdns.org"
+  }
+}
