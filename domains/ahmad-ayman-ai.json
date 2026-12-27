@@ -22,5 +22,12 @@
         "priority": 50
       }
     ]
+  },
+  "subdomain": {
+    "openai-business-profile": {
+      "TXT": [
+        "openai-business-profile=DSeBRLrZK3PdylH9Mra89egOcRNOhnI12uBIF-bhrN0"
+      ]
+    }
   }
 }
