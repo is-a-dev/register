@@ -3,11 +3,11 @@
     "username": "bilalmirza74",
     "discord": "mirza74"
   },
+  "nameservers": [
+    "marty.ns.cloudflare.com",
+    "pearl.ns.cloudflare.com"
+  ],
   "records": {
-    "A": [
-      "18.208.88.157",
-      "98.84.224.111"
-    ],
     "TXT": [
       "google-site-verification=cHnWhGpO-5HlTixnDO05wqdQaleg-UVOANXhXZNEf5Q"
     ]
