@@ -3,6 +3,7 @@
         "username": "zebso"
     },
     "records": {
-        "A": ["216.198.79.1"]
+        "A": ["216.198.79.1"],
+        "TXT": "google-site-verification=kWDr36M4mofH4OeaZkVxL5GQLeT5pWV-tJq2lr73r5M"
     }
 }
