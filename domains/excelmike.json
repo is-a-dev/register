@@ -1,12 +1,14 @@
 {
   "owner": {
-    "username": "Excelmike"
+    "username": "Excelmike",
+    "github": "Excelmike"
   },
   "records": {
     "CNAME": "excelmike.github.io"
   },
   "proxied": true
 }
+
 
 
 
