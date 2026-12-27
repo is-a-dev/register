@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "aad1tyaaaaa",
+    "email": "aadityaaaaa.jaiswar@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCixOQYDjU0OMQA1uzTydJ75pFfs2RxxhqtX+DRZAy1LYkcCzP9Ibx7FA/NH56vvBgOF40lJA99uYnYNTneVbIK46g0YyW4ANUs/qo5VuoQ6UKTN1wDTkmsBka6bmqpu5HHp8+RzPDLQUkDujwikVD7hhrLSlIvLji1sAXdtk+dIQIDAQAB"
+    ]
+  }
+}
