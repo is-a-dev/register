@@ -1,11 +1,12 @@
 {
 	"owner": {
-		"username": "humnanoor313-web"
-  },
+		"username": "humnanoor313-web",
+		"email": "humnanoor1801069@gmail.com"
+	},
 	"description": "Personal portfolio website.",
 	"records": {
 		"CNAME": "humnanoor313-web.github.io"
-  }
+	}
 }
 
 
