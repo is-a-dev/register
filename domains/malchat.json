@@ -3,7 +3,6 @@
     "username": "MaleficentChat",
     "email": "maleficentthemagician@gmail.com"
   },
-  "subdomain": "malchat",
   "records": {
     "CNAME": "malchat.dpdns.org"
   }
