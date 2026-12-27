@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "aad1tyaaaaa",
+    "email": "aadityaaaaa.jaiswar@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DMARC1; p=none; rua=mailto:hello@aadityaaaaa.is-a.dev; sp=none; adkim=r; aspf=r; pct=100"
+    ]
+  }
+}
