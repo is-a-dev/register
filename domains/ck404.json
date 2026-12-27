@@ -4,7 +4,6 @@
     "email": "dev.chandankumar404@gmail.com"
   },
   "records": {
-    "A": ["216.198.79.1"],
-    "TXT": "vc-domain-verify=ck404.is-a.dev,8060bd28675009de936a"
+    "A": ["216.198.79.1"]
   }
 }
