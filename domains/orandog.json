@@ -1,0 +1,10 @@
+{
+    "description": "Personal website of Orangaigai",
+    "owner": {
+        "username": "Orangaigai",
+        "email": "chengorangaigai@gmail.com"
+    },
+    "records": {
+        "CNAME": "orangaigai.github.io"
+    }
+}
