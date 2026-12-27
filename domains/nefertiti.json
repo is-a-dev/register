@@ -3,6 +3,7 @@
     "username": "vhcjhyy-ctrl"
   },
   "records": {
-    "CNAME": "nefertitibayt.pythonanywhere.com"
-  }
+    "CNAME": "nefertiti-dpm.pages.dev"
+  },
+  "proxied": true
 }
