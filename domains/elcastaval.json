@@ -1,1 +1,9 @@
-{"owner":{"username":"RobertSandov4l"},"records":{"CNAME":"robertsandov4l.github.io"}}
+{
+    "owner": {
+        "username": "RobertSandov4l",
+        "email": "pr@juegohispano.com"
+    },
+    "records": {
+        "CNAME": "robertsandov4l.github.io"
+    }
+}
