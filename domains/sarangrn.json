@@ -4,6 +4,8 @@
     "email": "rnsarang@gmail.com"
   },
   "records": {
-    "URL": "https://portlinks.vercel.app/"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }
