@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "moapatoa"
-    },
-    "records": {
-        "CNAME": "rmassol.pages.dev"
-    }
+  "owner": {
+    "username": "moapatoa"
+  },
+  "records": {
+    "CNAME": "rmassol.pages.dev"
+  }
 }

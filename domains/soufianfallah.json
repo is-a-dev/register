@@ -4,6 +4,6 @@
     "email": "soufianfll39@gmail.com"
   },
   "records": {
-    "CNAME": "soufiane-fall-portfolio.netlify.app"
+    "A": ["75.2.60.5"]
   }
 }

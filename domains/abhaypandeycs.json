@@ -3,6 +3,6 @@
     "username": "Abhay-pandey-cs"
   },
   "records": {
-    "CNAME": "abhay-pandey-cs.vercel.app"
+  "A": ["216.198.79.1"]
   }
 }
