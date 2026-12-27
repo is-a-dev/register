@@ -6,11 +6,17 @@
     },
     "records": {
         "MX": [
-            "mx1.forwardemail.net",
-            "mx2.forwardemail.net"
+            {
+                "target": "mx1.forwardemail.net",
+                "priority": 10
+            },
+            {
+                "target": "mx2.forwardemail.net",
+                "priority": 20
+            }
         ],
         "TXT": [
-            "forward-email=inbox@xueqiu520.dpdns.org",
+            "forward-email=https://xueqiu-mail.brucebaker8799.workers.dev/forward-webhook",
             "v=spf1 include:spf.forwardemail.net ~all"
         ]
     }
