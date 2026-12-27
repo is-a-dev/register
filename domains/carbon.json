@@ -4,7 +4,7 @@
     "email": "cleverai001@gmail.com"
   },
   "records": {
-    "CNAME": "cname.vercel-dns.com",
+    "A": ["70.153.81.199"],
     "MX": [
       {
         "target": "mx1.improvmx.com",
@@ -17,5 +17,5 @@
     ],
     "TXT": "v=spf1 include:spf.improvmx.com ~all"
   },
-  "proxied": true
+  "proxied": false
 }
