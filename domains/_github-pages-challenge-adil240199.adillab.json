@@ -1,0 +1,10 @@
+{
+  "description": "GitHub Pages domain verification TXT record for adillab.is-a.dev",
+  "owner": {
+    "username": "Adil240199",
+    "email": "adik.muhametov@gmail.com"
+  },
+  "records": {
+    "TXT": "d993a265378d311a5814791d2e5602"
+  }
+}

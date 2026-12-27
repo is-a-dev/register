@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "DaveOrdonio-0405",
+    "email": "daveordonio92@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DKIM1;k=rsa;t=s;s=email;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtNHWOAMDHH02dIQpflu8AnQub+fAiAwIPN8naPlunOXJn+fItpm9Yiym1l0aHXxnH2SmFdUEqPXv4mzD1cVEB8Z5InWGavj01n5dmNWbp2CuX8GHv8XaciOh3X5DSCVrfO9DTOL8hORosX6wliJMXKuBeV1XknM5CLsLjBfHq1rHlSyGnZ+g4K5H4XSGAqCJpBS4I/3EwtJfqYiDI9v3e10szTTyCLBXV72cxg3nHqQWKEnlBqa35/d+OteMBoL4eBwF0rj6UQnnFRe4pCyOwkMab/vqBtrLnDQNWk9JZUPz90IpT+fyHRQWYBOmasWVDTd5skf+8pLaWNOMFAOLbwIDAQAB"
+  }
+}
