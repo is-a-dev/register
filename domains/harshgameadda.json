@@ -1,8 +1,9 @@
 {
-  "description": "Harsh Game Adda - free online games",
+  "description": "Personal project showcasing browser games I developed",
   "repo": "https://github.com/harsh-game-adda/harsh-game-adda.github.io",
   "owner": {
-    "username": "harsh-game-adda"
+    "username": "harsh-game-adda",
+    "email": "harshdevsharma44@gmail.com"
   },
   "record": {
     "CNAME": "harsh-game-adda.github.io"
