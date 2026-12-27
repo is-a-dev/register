@@ -1,0 +1,11 @@
+{
+  "description": "Northflank domain verification for duelz.is-a.dev",
+  "repo": "https://github.com/mindoblivion/Duelz",
+  "owner": {
+    "username": "mindoblivion",
+    "email": "mindoblivion101@gmail.com"
+  },
+  "record": {
+    "TXT": "8bfbe104860eeef53c52506370412994c85111084c2c2be827654f461b5fc0e0"
+  }
+}

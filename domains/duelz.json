@@ -1,0 +1,12 @@
+{
+  "description": "Duelz - free play-money OSRS-themed dueling game (hobby project)",
+  "repo": "https://github.com/mindoblivion/Duelz",
+  "owner": {
+    "username": "mindoblivion",
+    "email": "mindoblivion101@gmail.com"
+  },
+  "record": {
+    "CNAME": "p01--duelz--7kypml6g26rm.code.run"
+  },
+  "proxied": false
+}
