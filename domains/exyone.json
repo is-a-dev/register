@@ -1,10 +1,15 @@
 {
   "owner": {
-    "username": "eiraud-fishball",
+    "username": "exyonefs",
     "email": "exyone.dev@icloud.com"
   },
   "records": {
-    "CNAME": "apex-loadbalancer.netlify.com"
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ]
   },
-  "proxied": true
+  "proxied": false
 }

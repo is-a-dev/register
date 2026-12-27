@@ -1,0 +1,37 @@
+{
+  "description": "Personal portfolio and links for Tacco",
+  "repo": "https://github.com/Toca-Toca/Toca-Toca.github.io",
+  "owner": {
+    "username": "Toca-Toca",
+    "email": "fitrakholib@gmail.com"
+  },
+  "proxied": true,
+  "records": {
+    "CNAME": "toca-toca.github.io",
+    "MX": [
+      {
+        "target": "mx.zoho.com",
+        "priority": 10
+      },
+      {
+        "target": "mx2.zoho.com",
+        "priority": 20
+      },
+      {
+        "target": "mx3.zoho.com",
+        "priority": 50
+      }
+    ],
+    "TXT": [
+      "zoho-verification=zb40368142.zmverify.zoho.com",
+      "v=spf1 include:zoho.com ~all"
+    ]
+  },
+  "redirect_config": {
+    "custom_paths": {
+      "/github": "https://github.com/Toca-Toca",
+      "/ithkuil": "https://github.com/Toca-Toca/ithkuil-translator",
+      "/radial": "https://github.com/Toca-Toca/radial-qr"
+    }
+  }
+}
