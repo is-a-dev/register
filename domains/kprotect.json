@@ -1,6 +1,7 @@
 {
     "owner": {
-        "username": "KProtectFamily"
+        "username": "KProtectFamily",
+        "email": "kprotect.app@gmail.com"
     },
     "records": {
         "CNAME": "kprotectfamily.github.io"
