@@ -4,6 +4,6 @@
     "email": "denmarkbarbarona13@gmail.com"
   },
   "records": {
-    "CNAME": "makisenzu.github.io"
+    "A": ["216.198.79.1"]
   }
 }
