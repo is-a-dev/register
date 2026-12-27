@@ -4,7 +4,9 @@
     "email": "codewithhanzlah@gmail.com"
   },
   "records": {
-    "CNAME": "codewithhanzlah.github.io",
+    "A": [
+      "132.226.205.16"
+    ],
     "MX": [
       {
         "target": "mx1.improvmx.com",
@@ -20,5 +22,5 @@
       "google-site-verification=pwMQ2tz_dQmBm-tsE-C5ESbsIGoEB2mCJvB-I3JsgxM"
     ]
   },
-  "proxied": true
+  "proxied": false
 }

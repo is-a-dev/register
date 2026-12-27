@@ -4,6 +4,11 @@
     "email": "m.bilal.shamma@gmail.com"
   },
   "records": {
-    "CNAME": "bilal-sh.vercel.app"
+    "A": [
+      "216.198.79.1"
+    ],
+    "TXT": [
+      "google-site-verification=S0uQ7z3GFasT9kxEPHjYm6KlgQCseuhXXAmjCxKo5Lw"
+    ]
   }
 }
