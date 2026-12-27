@@ -1,8 +1,9 @@
 {
-    "owner": {
-        "username": "HishitMoolya"
-    },
-    "records": {
-        "A": ["216.198.79.1"]
-    }
+  "owner": {
+    "username": "HishitMoolya"
+  },
+  "records": {
+    "A": ["216.198.79.1"],
+    "TXT": "google-site-verification=Dx9NXqKFsQ79VeaoBUXIfJEy9qzH6USYU0vlLhy5xbM"
+  }
 }
