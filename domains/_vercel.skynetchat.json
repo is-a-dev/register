@@ -1,8 +1,12 @@
 {
     "owner": {
-        "username": "mlk010173"
+        "username": "mlk010173",
+        "email": "papaecodelta9@gmail.com"
     },
     "records": {
-        "TXT": ["vc-domain-verify=skynetchat.is-a.dev,2438a727f857890b680f", "vc-domain-verify=www.skynetchat.is-a.dev,195bab2cc616bbd6b8db"]
+        "TXT": [
+            "vc-domain-verify=skynetchat.is-a.dev,2438a727f857890b680f",
+            "vc-domain-verify=www.skynetchat.is-a.dev,195bab2cc616bbd6b8db"
+        ]
     }
 }
