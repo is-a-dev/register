@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "IlyaIvanchikov",
-        "telegram": "IlyaIvanchikov"
-    },
-    "records": {
-        "CNAME": "ivanchikovitclub.netlify.app"
-    }
+  "owner": {
+    "username": "IlyaIvanchikov",
+    "telegram": "IlyaIvanchikov"
+  },
+  "records": {
+    "CNAME": "ivanchikovitclub.netlify.app"
+  }
 }
