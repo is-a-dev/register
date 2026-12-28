@@ -1,7 +1,9 @@
-"owner": {
-  "username": "whatthekartinko",
-  "email": "karthik12piriyar@gmail.com"
+{
+  "owner": {
+    "username": "whatthekartinko",
+    "email": "karthik12piriyar@gmail.com"
   },
   "records": {
     "A": ["75.2.60.5"]
   }
+}
