@@ -1,0 +1,15 @@
+{
+  "name": "codec",
+  "description": "Potato PC for fun ",
+  "repo": "https://github.com/filia-carissa/register",
+  "owner": {
+    "username": "filia-carissa",
+    "email": "anomaly.4rc@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "aspen.ns.cloudflare.com",
+      "zeus.ns.cloudflare.com"
+    ]
+  }
+}
