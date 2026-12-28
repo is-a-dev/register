@@ -4,6 +4,9 @@
     "email": "sairam278.suresh@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=blog.sairamsuresh.is-a.dev,6d31f8a20a7c5e8151c1"
+    "TXT": [
+      "vc-domain-verify=card.sairamsuresh.is-a.dev,ca678fd95d22e8499e69",
+      "vc-domain-verify=sairamsuresh.is-a.dev,f07198f66e491aee43dc"
+    ]
   }
 }
