@@ -4,10 +4,9 @@
     "discord": "mirza74"
   },
   "records": {
-    "CNAME": "webdev-freelancer-portfolio.webdevfreelancer.workers.dev",
+    "URL": "https://webdev-freelancer-portfolio.webdevfreelancer.workers.dev/",
     "TXT": [
       "google-site-verification=cHnWhGpO-5HlTixnDO05wqdQaleg-UVOANXhXZNEf5Q"
     ]
-  },
-  "proxied": true
+  }
 }
