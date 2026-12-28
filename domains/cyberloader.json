@@ -1,8 +1,10 @@
-1. {
-"owner": {
-"username": "Cyber-hubYT"
-},
-"records": {
-"CNAME": "cyber-loader.cyberhubyt.workers.dev"
-}
+{
+  "owner": {
+    "username": "Cyber-hubYT",
+    "email": "tanishqshetty668@gmail.com"
+  },
+  "records": {
+    "CNAME": "cyber-loader.cyberhubyt.workers.dev"
+  },
+  "proxied": true
 }
