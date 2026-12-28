@@ -1,0 +1,6 @@
+{
+  "name": "_vercel.toolbox-one",
+  "description": "Vercel TXT ownership verification",
+  "owner": { "username": "yfyui885-blip", "email": "yfyui885@gmail.com" },
+  "records": { "TXT": ["vc-domain-verify=toolbox-one.is-a.dev,22cd14a1e5434f1fa13c"] }
+}
