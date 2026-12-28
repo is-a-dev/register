@@ -1,9 +1,11 @@
 {
   "owner": {
     "username": "smallprojectscom",
-    "email": "a7061380994@gmail.com"
+    "email": ""
   },
   "records": {
-    "CNAME": "wasim-portfolio-xdmh.onrender.com"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }
