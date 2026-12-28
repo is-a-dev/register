@@ -6,6 +6,6 @@
     "email": "1321680665guge@gmail.com"
   },
   "record": {
-    "NS": ["kimora.ns.cloudflare.com", "vicky.ns.cloudflare.com"]
+    "CNAME": "preserve-significance-behaviour-reel.trycloudflare.com"
   }
 }
