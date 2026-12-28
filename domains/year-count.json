@@ -1,11 +1,8 @@
 {
-  "description": "New Year countdown web application",
-  "repo": "https://github.com/mi3nd/year_countdown",
   "owner": {
-    "username": "mi3nd",
-    "email": "takashizhisong33@gmail.com"
+    "username": "mi3nd"
   },
   "records": {
-    "CNAME": "mi3nd.github.io"
+    "CNAME": "year-count.pages.dev"
   }
 }
