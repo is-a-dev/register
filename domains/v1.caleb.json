@@ -4,9 +4,6 @@
     "email": "calebephrem@proton.me"
   },
   "records": {
-    "URL": "https://caleb.is-a.dev"
-  },
-  "redirect_config": {
-    "redirect_paths": true
+    "CNAME": "calev1.pages.dev"
   }
 }
