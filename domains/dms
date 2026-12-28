@@ -4,6 +4,6 @@
     "email": "johnreyiglesia308@gmail.com"
   },
   "record": {
-    "CNAME": "https://jolly-snickerdoodle-788c28.netlify.app/"
+    "A": ["75.2.60.5"]
   }
 }
