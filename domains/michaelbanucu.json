@@ -5,6 +5,6 @@
   },
   "description": "Personal profile and application website of Michael Banucu, software engineer. Served from an Android phone via Tailscale Funnel.",
   "records": {
-    "URL": "https://phone-router-phone.taila03a31.ts.net"
+    "CNAME": "michaelbanucu.pages.dev"
   }
 }
