@@ -3,6 +3,8 @@
     "username": "sunnydandiga"
   },
   "records": {
-    "TXT": ["vc-domain-verify=sunnydandiga.is-a.dev,c5599fcd9d7a08778afa"]
+    "TXT": [
+      "vc-domain-verify=sunnydandiga.is-a.dev,c5599fcd9d7a08778afa"
+    ]
   }
 }
