@@ -4,7 +4,9 @@
     "email": "tanishqshetty668@gmail.com"
   },
   "records": {
-    "CNAME": "cyber-loader.cyberhubyt.workers.dev"
-  },
-  "proxied": true
+    "NS": [
+      "dina.ns.cloudflare.com",
+      "jeremy.ns.cloudflare.com"
+    ]
+  }
 }
