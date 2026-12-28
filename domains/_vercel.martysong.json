@@ -1,0 +1,11 @@
+{
+  "name": "_vercel.martysong",
+  "description": "Vercel domain verification for martysong.is-a.dev",
+  "owner": {
+    "username": "karenboveiri-lgtm",
+    "email": "miki.martysong@outlook.com"
+  },
+  "records": {
+    "TXT": ["vc-domain-verify=martysong.is-a.dev,774f85480049568564ac"]
+  }
+}
