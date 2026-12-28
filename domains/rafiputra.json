@@ -4,7 +4,6 @@
     "email": "rafirutra027@gmail.com"
   },
   "records": {
-    "AAAA": ["2001:470:36:8bb::129"]
-  },
-  "proxied": true
+    "A": ["143.20.199.50"]
+  }
 }

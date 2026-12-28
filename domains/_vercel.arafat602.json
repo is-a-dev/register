@@ -4,8 +4,8 @@
   },
   "records": {
     "TXT": [
-      "vc-domain-verify=arafat602.is-a.dev,9451c5b8b6291f71f3b6"
+      "vc-domain-verify=arafat602.is-a.dev,d6a6da0207f8820276ea",
+      "vc-domain-verify=www.arafat602.is-a.dev,5b48eb48bfab3f28123c"
     ]
-  },
-  "proxied": false
+  }
 }
