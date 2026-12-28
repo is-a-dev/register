@@ -1,0 +1,5 @@
+{
+  "description": "Brevo branded image host for nottra.is-a.dev",
+  "owner": { "username": "nottra-dev" },
+  "records": { "CNAME": "mail-nottra-is-a-dev.img.brand.brevosend.com" }
+}
