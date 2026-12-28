@@ -1,0 +1,13 @@
+
+{
+  "owner": {
+    "username": "immabhay007",
+    "email": "YOUR_GITHUB_EMAIL"
+  },
+  "record": {
+    "A": ["216.198.79.1"],
+    "TXT": [
+      "vc-domain-verify=abhay.is-a.dev,1171ef2b0c2af25170e1"
+    ]
+  }
+}
