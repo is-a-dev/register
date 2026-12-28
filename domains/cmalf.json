@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "cmalf"
-    },
-    "records": {
-        "CNAME": "cmalf.github.io"
-    }
+  "owner": {
+    "username": "cmalf"
+  },
+  "records": {
+    "CNAME": "cmalf.github.io"
+  }
 }
