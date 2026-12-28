@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "pepsiaaluchat-hash",
+    "email": "yatharthsiddhu@outlook.com"
+  },
+  "records": {
+    "TXT": "v=DMARC1; p=none; sp=none; adkim=r; aspf=r"
+  }
+}
