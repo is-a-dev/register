@@ -1,0 +1,9 @@
+{
+  "description": "Personal website of cataimd",
+  "owner": {
+    "username": "cataimd"
+  },
+  "records": {
+    "CNAME": "cataimd.github.io"
+  }
+}
