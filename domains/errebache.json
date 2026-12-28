@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "ERMohamed",
-        "email": "mohamed.errebache@gmail.com"
-    },
-    "records": {
-        "CNAME": "ermohamed.github.io"
-    }
+  "owner": {
+    "username": "ERMohamed",
+    "email": "mohamed.errebache@gmail.com"
+  },
+  "records": {
+    "CNAME": "ermohamed.github.io"
+  }
 }
