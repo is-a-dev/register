@@ -1,4 +1,9 @@
-
-owner → username	z-tejaswi
-records → CNAME	custom-domains.chatgpt.site
-proxied	false
+{
+  "owner": {
+    "username": "z-tejaswi"
+  },
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "proxied": false
+}
