@@ -1,0 +1,13 @@
+{
+  "description": "New Year countdown web application",
+  "owner": {
+    "username": "mi3nd",
+    "email": "takashizhisong33@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "veda.ns.cloudflare.com",
+      "yew.ns.cloudflare.com"
+    ]
+  }
+}
