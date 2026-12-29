@@ -1,0 +1,11 @@
+{
+  "description": "Official website for Zypora, an open-source Windows WYSIWYG Markdown editor.",
+  "repo": "https://github.com/ZhouTohnny/Zypora",
+  "owner": {
+    "username": "ZhouTohnny",
+    "email": "ytzhou@ruiyibo.com"
+  },
+  "records": {
+    "CNAME": "zypora.pages.dev"
+  }
+}
