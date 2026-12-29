@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "Omni-hub-api"
+  },
+  "records": {
+    "NS": [
+      "amber.ns.cloudflare.com",
+      "khalid.ns.cloudflare.com"
+    ]
+  }
+}
