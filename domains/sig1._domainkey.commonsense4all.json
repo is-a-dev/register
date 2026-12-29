@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "shmlan1000-cpu",
+    "contact": "https://github.com/shmlan1000-cpu/shmlan1000-cpu.github.io/issues"
+  },
+  "records": {
+    "CNAME": "sig1.dkim.commonsense4all.is-a.dev.at.icloudmailadmin.com"
+  },
+  "proxied": false
+}

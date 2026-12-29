@@ -1,9 +1,11 @@
 {
   "owner": {
-    "username": "Spixed",
-    "email": "Space369X@163.com"
+    "username": "Spixed"
   },
   "records": {
-    "CNAME": "spixed.github.io"
+    "URL": "https://blog.spixed.icu"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }

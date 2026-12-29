@@ -1,9 +1,11 @@
 {
-    "owner": {
-        "username": "TheVictimZ",
-        "email": "chelapi1@outlook.com"
-    },
-    "records": {
-        "CNAME": "thevictimz.env.pm"
-    }
+  "owner": {
+    "username": "TheVictimZ",
+    "email": "chelapi1@outlook.com"
+  },
+  "records": {
+    "A": [
+      "173.212.202.60"
+    ]
+  }
 }
