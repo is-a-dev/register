@@ -1,0 +1,13 @@
+{
+  "description": "Aurora Blog — personal software development notes, release logs, and project journal.",
+  "owner": {
+    "username": "david1a21",
+    "email": "david1a21@users.noreply.github.com"
+  },
+  "records": {
+    "NS": [
+      "jacob.ns.cloudflare.com",
+      "leanna.ns.cloudflare.com"
+    ]
+  }
+}
