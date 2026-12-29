@@ -1,0 +1,11 @@
+{
+    "description": "Maptronic - car ECU/TCU tuning website",
+    "repo": "https://github.com/Gnnx/maptronic_test",
+    "owner": {
+        "username": "Gnnx",
+        "email": "114534507+Gnnx@users.noreply.github.com"
+    },
+    "record": {
+        "CNAME": "gnnx.github.io"
+    }
+}
