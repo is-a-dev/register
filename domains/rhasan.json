@@ -1,9 +1,12 @@
 {
   "owner": {
-    "username": "Rhasan2026"
+    "username": "Rhasan2026",
+    "email": "rbkhan00009@gmail.com"
   },
   "records": {
-    "CNAME": "rhasanstudio.rakibul-kimi-batch.workers.dev"
-  },
-  "proxied": true
+    "NS": [
+      "leia.ns.cloudflare.com",
+      "lloyd.ns.cloudflare.com"
+    ]
+  }
 }
