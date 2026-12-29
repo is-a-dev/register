@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "luluilm",
-        "email": "helloluluilm@gmail.com"
-    },
-    "records": {
-        "CNAME": "luluilm.github.io"
-    }
+  "owner": {
+    "username": "luluilm",
+    "email": "helloluluilm@gmail.com"
+  },
+  "records": {
+    "CNAME": "luluilm.github.io"
+  }
 }
