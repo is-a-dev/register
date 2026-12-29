@@ -1,0 +1,14 @@
+{
+  "description": "Minecraft Java server endpoint for Survival Squad 2",
+  "repo": "https://lightppr2.github.io/Projetos",
+  "owner": {
+    "username": "LightPPR2",
+    "email": "victor.paitra8@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "galileo.aternos.org",
+      "columbus.aternos.org"
+    ]
+  }
+}
