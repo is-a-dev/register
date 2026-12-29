@@ -4,8 +4,9 @@
     "username": "KingDrakone",
     "email": "patrickmartinspecorari@gmail.com"
   },
-  "records": {
-    "A": ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"]
+    "records": {
+    "A": ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"],
+    "TXT": ["9b486a3273015adcb92016ed237b49ec2eace1dbb391af70f5175cbd8f44eceb"]
   },
   "proxied": false
 }
