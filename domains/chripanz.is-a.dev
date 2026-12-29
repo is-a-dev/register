@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "chripanz"
+  },
+  "records": {
+    "A": ["216.198.79.1"],
+    "TXT": [
+      {
+        "name": "_vercel",
+        "value": "vc-domain-verify=chripanz.is-a.dev,e16d971ca91e1f8ebe91"
+      }
+    ]
+  }
+}
