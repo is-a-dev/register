@@ -1,0 +1,11 @@
+{
+  "description": "SDI Insight Portal",
+  "repo": "https://github.com/sdi-yudi/sdi-insight",
+  "owner": {
+    "username": "sdi-yudi",
+    "email": "sdi.yudi@gmail.com"
+  },
+  "records": {
+    "CNAME": "sdi-yudi.github.io"
+  }
+}
