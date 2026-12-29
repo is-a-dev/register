@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "A2kio"
-    },
-    "records": {
-        "CNAME": "A2kio.github.io"
-    }
+  "owner": {
+    "username": "A2kio"
+  },
+  "records": {
+    "CNAME": "A2kio.github.io"
+  }
 }
