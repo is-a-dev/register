@@ -3,6 +3,9 @@
     "username": "toydevcrux"
   },
   "records": {
-    "CNAME": "toydevcrux.github.io"
+    "URL": "https://cje6od.my.id/"
+  },
+  "redirect_config": {
+    "redirect_paths": true
   }
 }
