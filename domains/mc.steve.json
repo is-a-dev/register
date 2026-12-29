@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "steve-the-great",
+    "email": "shadowplayzdev@gmail.com",
+    "discord": "shadowplayzdev"
+  },
+  "records": {
+    "CNAME": "steveisadev-internal.mcsh.gg"
+  },
+  "proxied": false
+}
