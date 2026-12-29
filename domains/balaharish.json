@@ -1,9 +1,11 @@
 {
-    "owner": {
-        "username": "balax-24",
-        "email": "balaharish0202@gmail.com"
-    },
-    "records": {
-        "A": ["75.2.60.5"]
-    }
+  "owner": {
+    "username": "balax-24",
+    "email": "balaharish0202@gmail.com"
+  },
+  "records": {
+    "A": [
+      "75.2.60.5"
+    ]
+  }
 }
