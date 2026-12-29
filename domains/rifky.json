@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "rifkyards"
-    },
-    "records": {
-        "CNAME": "rifkyards.github.io"
-    }
+  "owner": {
+    "username": "rifkyards"
+  },
+  "records": {
+    "CNAME": "rifkyards.github.io"
+  }
 }
