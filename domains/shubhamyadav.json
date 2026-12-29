@@ -1,1 +1,9 @@
-domains/shubhamyadav.json
+{
+  "owner": {
+    "username": "shubhu-esc",
+    "email": "aarushiimishra64@gmail.com"
+  },
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
