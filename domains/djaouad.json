@@ -10,7 +10,8 @@
       "mx2.improvmx.com"
     ],
     "TXT": [
-      "v=spf1 include:_spf.google.com -all"
+      "v=spf1 include:spf.mailjet.com include:_spf.google.com -all",
+      "brevo-code:1e3c6d9d8e0ab9f3169b068380d5ce0a"
     ]
   },
   "proxied": true
