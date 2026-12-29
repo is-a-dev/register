@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "MightyOm"
-    },
-    "records": {
-        "CNAME": "mightyom.github.io"
-    }
+  "owner": {
+    "username": "MightyOm"
+  },
+  "records": {
+    "CNAME": "mightyom.github.io"
+  }
 }
