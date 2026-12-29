@@ -1,7 +1,8 @@
 {
-  "owner": {
-    "username": "takiocy"
-  },
+ "owner": {
+  "username": "takiocy",
+  "email": "reddishroad@gmail.com"
+},
   "records": {
     "CNAME": "r3ddy.vercel.app"
   }
