@@ -12,8 +12,8 @@
     ],
     "MX": [
       {
-        "target": "smtp.foundermail.mx",
-        "priority": 10
+        "priority": 10,
+        "target": "smtp.foundermail.mx"
       }
     ],
     "TXT": [
