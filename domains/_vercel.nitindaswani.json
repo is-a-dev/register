@@ -1,10 +1,8 @@
 {
-  "owner":
-    {
-      "username":"nitindaswani"
-    },
-  "records":
-    {
-      "TXT":"vc-domain-verify=sheesho.nitindaswani.is-a.dev,a6986e8d467ecaaaba66"
-    }
+  "owner": {
+    "username": "nitindaswani"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=sheesho.nitindaswani.is-a.dev,a6986e8d467ecaaaba66"
+  }
 }
