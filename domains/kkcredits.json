@@ -4,15 +4,10 @@
     "email": "kkcreditscare@gmail.com"
   },
   "records": {
+    "URL": "https://kkgautam5801.github.io/kkcredits/",
     "TXT": [
       "v=spf1 include:_spf.firebasemail.com ~all",
       "firebase=kk-credits"
-    ],
-    "firebase1._domainkey": {
-      "CNAME": "mail-kkcredits-is--a-dev.dkim1._domainkey.firebasemail.com"
-    },
-    "firebase2._domainkey": {
-      "CNAME": "mail-kkcredits-is--a-dev.dkim2._domainkey.firebasemail.com"
-    }
+    ]
   }
 }
