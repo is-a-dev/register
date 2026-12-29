@@ -4,6 +4,9 @@
     "discord": "ashwin_nambiar"
   },
   "records": {
-    "TXT": "vc-domain-verify=ashwin-s-nambiar.is-a.dev,65ea4306a9524ff62ff2"
+    "TXT": [
+      "vc-domain-verify=ashwin-s-nambiar.is-a.dev,65ea4306a9524ff62ff2",
+      "vc-domain-verify=www.ashwin-s-nambiar.is-a.dev,a43597f73f226935e2b1"
+    ]
   }
 }

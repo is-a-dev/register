@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "minhhi3n",
+    "email": "minhhi3n@gmail.com"
+  },
+  "records": {
+    "A": [
+      "152.69.217.106"
+    ],
+    "TXT": [
+      "v=spf1 ip4:171.228.219.207 ~all"
+    ]
+  }
+}

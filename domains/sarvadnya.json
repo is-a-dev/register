@@ -1,10 +1,11 @@
-
 {
   "owner": {
     "username": "SVyeole08",
     "email": "sarvadnyayeole.contact@gmail.com"
   },
   "records": {
-    "A": ["216.24.57.1"]
+    "A": [
+      "216.24.57.1"
+    ]
   }
 }

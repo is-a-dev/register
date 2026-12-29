@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "adarsh0044321",
+    "email": "adarshkumarsingh004@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DMARC1; p=none;"
+    ]
+  }
+}

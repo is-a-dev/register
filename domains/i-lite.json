@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "PICBE"
+  },
+  "records": {
+    "URL": "https://github.com/PICBE"
+  },
+  "redirect_config": {
+    "custom_paths": {
+      "/mushola": "https://github.com/PICBE/Musholaku",
+      "/kas": "https://amanah-kas-web-pwa.vercel.app"
+    }
+  }
+}
