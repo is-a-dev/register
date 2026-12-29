@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "kkgautam5801",
+    "email": "kkcreditscare@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=spf1 include:_spf.firebasemail.com ~all",
+      "firebase=kk-credits"
+    ],
+    "CNAME": "mail-kkcredits-is--a-dev.dkim1._domainkey.firebasemail.com",
+    "proxied": true
+  }
+}
