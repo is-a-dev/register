@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "minhhi3n",
+    "email": "minhhi3n@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DKIM1; k=ed25519; h=sha256; p=OD2DJdErHTjY3kIkrn3IezX8AIp3E3RDw54ltgVJAGo="
+    ]
+  }
+}
