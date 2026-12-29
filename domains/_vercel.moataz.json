@@ -3,6 +3,9 @@
     "username": "moatazsmohamed"
   },
   "records": {
-    "TXT": "vc-domain-verify=moataz.is-a.dev,d1faa9e24e127b6ba371"
+    "TXT": [
+      "vc-domain-verify=moataz.is-a.dev,20c543e41474aaef27db",
+      "vc-domain-verify=nexo.moataz.is-a.dev,2d93fb9f808adbb5a13d"
+    ]
   }
 }
