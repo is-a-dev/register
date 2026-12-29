@@ -1,9 +1,11 @@
 {
-    "owner": {
-        "username": "nitindaswani",
-        "email": "nitindaswani771@gmail.com"
-    },
-    "records": {
-        "URL": "https://nitindaswani.pythonanywhere.com/"
-    }
+  "owner": {
+    "username": "nitindaswani",
+    "email": "nitindaswani771@gmail.com"
+  },
+  "records": {
+    "A": [
+      "216.24.57.1"
+    ]
+  }
 }
