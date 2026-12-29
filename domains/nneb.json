@@ -1,9 +1,10 @@
 {
   "owner": {
-    "username": "BenTimothyM",
-    "email": "bentimothy824@gmail.com"
+    "username": "BenTimothyM"
   },
   "records": {
-    "CNAME": "BenTimothyM.github.io"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }

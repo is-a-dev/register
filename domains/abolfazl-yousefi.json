@@ -4,5 +4,6 @@
   },
   "records": {
     "CNAME": "abolfazlyousefi5.github.io"
-  }
+  },
+  "proxied": true
 }

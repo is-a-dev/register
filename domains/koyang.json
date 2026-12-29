@@ -1,11 +1,24 @@
 {
   "description": "Official hub and project showcase for YouTuber Koyang (고얭이)",
-  "repo": "https://github.com/happyheeon/koyang",
+  "repo": "https://github.com",
   "owner": {
     "username": "happyheeon",
     "email": "heeonhappy@gmail.com"
   },
   "records": {
-    "CNAME": "koyang.pages.dev"
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "MX": [
+      "mx1.forwardemail.net",
+      "mx2.forwardemail.net"
+    ],
+    "TXT": [
+      "v=spf1 a mx include:spf.forwardemail.net -all",
+      "forward-email=QWo2bUU0S2VPVXRoVkVVckVrTDV5aHFSUGdqeGFTa2FoX0hSSWZnNmNmdl91Skpld1k0ZkpIU3RsUVNlZ0J6cA=="
+    ]
   }
 }
