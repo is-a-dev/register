@@ -1,0 +1,17 @@
+{
+  "owner": {
+    "username": "lixia414269422-byte",
+    "email": "lixia414269422@gmail.com"
+  },
+  "description": "Personal site and email for HuanyingKong",
+  "records": {
+    "MX": [
+      "mx1.forwardemail.net",
+      "mx2.forwardemail.net"
+    ],
+    "TXT": [
+      "forward-email=lixia414269422@gmail.com",
+      "v=spf1 a include:spf.forwardemail.net -all"
+    ]
+  }
+}
