@@ -4,12 +4,6 @@
     "email": "mouad.kennedy.2001@gmail.com"
   },
   "records": {
-    "CNAME": "5f40ef14259ba7f6.vercel-dns-017.com.",
-    "TXT": [
-      {
-        "subdomain": "_vercel",
-        "value": "vc-domain-verify=www.hush.is-a.dev,c8ec7a3f16af55d5c3ae"
-      }
-    ]
+    "CNAME": "5f40ef14259ba7f6.vercel-dns-017.com"
   }
 }
