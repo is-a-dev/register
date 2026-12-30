@@ -1,7 +1,8 @@
 {
-    "owner": {
-        "username": "wafiqnawaz"
-    },
+  "owner": {
+    "username": "wafiqnawaz",
+    "email": "wafiqnawaz@outlook.com"
+},
     "records": {
         "TXT": "vc-domain-verify=wafiq.is-a.dev,30630d1514c69f2d1e6f"
     }
