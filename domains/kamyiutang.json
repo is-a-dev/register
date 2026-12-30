@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "roylehype",
-        "email": "roylehype@gmail.com"
-    },
-    "records": {
-        "CNAME": "roylehype.github.io"
-    }
+  "owner": {
+    "username": "roylehype",
+    "email": "roylehype@gmail.com"
+  },
+  "records": {
+    "CNAME": "roylehype.github.io"
+  }
 }
