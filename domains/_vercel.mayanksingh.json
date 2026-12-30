@@ -4,6 +4,12 @@
     "email": "mayank.7554s@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=mayanksingh.is-a.dev,c855ffd69412a8285536"
+    "TXT": [
+      "vc-domain-verify=mayanksingh.is-a.dev,c855ffd69412a8285536",
+      "vc-domain-verify=hirematch.mayanksingh.is-a.dev,4d9cc8b825dbdc28863a",
+      "vc-domain-verify=foundex.mayanksingh.is-a.dev,6ded5b2fb68443e8a236",
+      "vc-domain-verify=sentiment.mayanksingh.is-a.dev,46a1fc6e2184bf8ba4a1",
+      "vc-domain-verify=circular.mayanksingh.is-a.dev,a781339156bb76ba0e59"
+    ]
   }
 }

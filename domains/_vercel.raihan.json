@@ -1,8 +1,11 @@
 {
   "owner": {
-    "username": "raihan-rifat07"
+    "username": "raihan-rifat07",
+    "email": "raihanrifat0xdev@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=raihan.is-a.dev,ba6883864ca611b32f95"
+    "TXT": [
+      "vc-domain-verify=raihan.is-a.dev,5361d2958de2c5045287"
+    ]
   }
 }

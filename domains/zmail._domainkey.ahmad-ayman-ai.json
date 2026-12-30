@@ -1,0 +1,13 @@
+{
+  "name": "zmail._domainkey.ahmad-ayman-ai",
+  "description": "Zoho DKIM for ahmad-ayman-ai",
+  "owner": {
+    "username": "Ahmadaymann",
+    "email": "ahmadaymanaiproduction@outlook.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC+qgtt86CnGQWt5K2m+Q/fuGqPeL2Yf0YWoLWQlAUBO7rCRCX7W2nlERiXj0/hv/Kf1QsUcFhTJ5qFqtTt6yGxWywT6Hsdam18PHxwlt05M2RdYrJjB7ajUwzsmwQ2ADkSoStKVmmt8K/PztdJx7HToXW6+oK3+OmG6eMNn+OfywIDAQAB"
+    ]
+  }
+}
