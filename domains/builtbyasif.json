@@ -1,8 +1,9 @@
 {
   "owner": {
-    "username": "asif-alisherani"
+    "username": "asif-alisherani",
+    "email": "sherani.asifali@gmail.com"
   },
   "records": {
-    "CNAME": "https://krikbuzz-live-theta-gray.vercel.app/"
+    "A": ["216.198.79.1"]
   }
 }
