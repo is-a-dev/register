@@ -4,6 +4,6 @@
     "email": "exocookie0@gmail.com"
   },
   "records": {
-    "CNAME": "us1w9951.up.railway.app"
+    "TXT": "railway-verify=75c3ffc88b24f1db5d8c669b9d820fa486ffeb09766b66acb7e0d0007c39d6a6"
   }
 }
