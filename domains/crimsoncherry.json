@@ -1,7 +1,9 @@
 {
-  "description": "CrimsonCherry Minecraft client",
+  "description": "CrimsonCherry software  project website",
   "owner": {
-    "username": "BloodCherryMC"
+    "username": "BloodCherryMC",
+    "username": "BloodCherryMC",
+"email": "bloodcherry.t7@gmail.com"
   },
   "records": {
     "CNAME": "bloodcherrymc.github.io",
