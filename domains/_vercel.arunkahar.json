@@ -3,6 +3,9 @@
     "username": "arunkahar09"
   },
   "records": {
-    "TXT": "vc-domain-verify=arunkahar.is-a.dev,c11026ea5559b4c83f6c"
+    "TXT": [
+      "vc-domain-verify=arunkahar.is-a.dev,084abf76f14b7383a7c3",
+      "vc-domain-verify=www.arunkahar.is-a.dev,3da978c166cf3bbe02c6"
+    ]
   }
 }
