@@ -1,6 +1,7 @@
 {
     "owner": {
-        "username": "gipsydna"
+        "username": "gipsydna",
+        "email": "gipsydna@gmail.com"
     },
     "records": {
         "CNAME": "dotdna.pages.dev"
