@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "mylikefree",
+    "email": "zdr9999@gmail.com"
+  },
+  "record": {
+    "NS": ["dolly.ns.cloudflare.com", "elliott.ns.cloudflare.com"]
+  }
+}
