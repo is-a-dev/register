@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "zaydearis",
+    "email": "bpt7rrj4sr@privaterelay.appleid.com"
+  },
+  "records": {
+    "TXT": ["v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCbxgDeD8iF5Dfgpa9FuLiie7Uuv2OVInmh67ja8gnF6Umfu/KQO2MlmD4FhaqbLdKL1OVq2uiPuED8FYScM6ZWtub8GkYmFr2WOCTPYlicTT4f6S8EnLrfEhNHA4y9r5XVMFMilWrHlJcMvYBJI33pAcr39FzTUsdyEy8TXugqrQIDAQAB"]
+  }
+}
