@@ -5,6 +5,11 @@
   "records": {
     "A": [
       "216.198.79.1"
+    ],
+    "TXT": [
+      "vc-domain-verify=www.its2pawan.is-a.dev,a3374dfdedac57f4cf3c",
+      "vc-domain-verify=its2pawan.is-a.dev,378874292eea5ae435ce",
+      "google-site-verification=qKu_kEFOTRLX3EWz4PxEd1Kg83ZZCZtAo3KqZHEOcE4"
     ]
   }
 }
