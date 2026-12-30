@@ -1,8 +1,7 @@
 {
   "description": "Aurora Blog \u2014 personal software development notes, release logs, and project journal.",
   "owner": {
-    "username": "david1a21",
-    "email": "david1a21@users.noreply.github.com"
+    "username": "david1a21"
   },
   "records": {
     "CNAME": "david1a21.github.io"
