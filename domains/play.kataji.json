@@ -1,0 +1,20 @@
+{
+  "owner": {
+    "username": "Kataji-Repo",
+    "email": "fiveguin@gmail.com"
+  },
+  "records": {
+    "CNAME": "substrate-mushroom.tun.ply.gg",
+    "SRV": [
+      {
+        "service": "_minecraft",
+        "protocol": "_tcp",
+        "priority": 0,
+        "weight": 5,
+        "port": 25565,
+        "target": "substrate-mushroom.tun.ply.gg"
+      }
+    ]
+  },
+  "proxied": false
+}
