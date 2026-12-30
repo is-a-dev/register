@@ -4,7 +4,6 @@
     "email": "fiveguin@gmail.com"
   },
   "records": {
-    "CNAME": "substrate-mushroom.tun.ply.gg",
     "SRV": [
       {
         "service": "_minecraft",
@@ -15,6 +14,5 @@
         "target": "substrate-mushroom.tun.ply.gg"
       }
     ]
-  },
-  "proxied": false
+  }
 }
