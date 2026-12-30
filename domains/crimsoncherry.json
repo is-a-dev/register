@@ -1,0 +1,10 @@
+{
+  "description": "CrimsonCherry Minecraft client",
+  "owner": {
+    "username": "BloodCherryMC"
+  },
+  "records": {
+    "CNAME": "bloodcherrymc.github.io",
+    "TXT": "MS=ms20813194"
+  }
+}
