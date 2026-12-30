@@ -1,0 +1,11 @@
+{
+  "description": "CivicTrack civic complaint platform",
+  "repo": "https://github.com/harshnikalje5/CivicTrack",
+  "owner": {
+    "username": "harshnikalje5",
+    "email": "harshnikalje3@gmail.com"
+  },
+  "records": {
+    "CNAME": "civictrack-jenb.onrender.com"
+  }
+}
