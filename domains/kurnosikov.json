@@ -1,9 +1,11 @@
 {
-    "owner": {
-        "username": "AbrakadabraK",
-        "telegram": "kirillkuki"
-    },
-    "records": {
-        "CNAME": "custom-domains.chatgpt.site"
-    }
+  "owner": {
+    "username": "AbrakadabraK",
+    "telegram": "kirillkuki"
+  },
+  "records": {
+    "A": [
+      "217.65.79.33"
+    ]
+  }
 }
