@@ -5,6 +5,7 @@
   },
   "description": "Personal site and email for HuanyingKong",
   "records": {
+    "URL": "https://huanyingkong.dpdns.org",
     "MX": [
       "mx1.forwardemail.net",
       "mx2.forwardemail.net"
