@@ -1,0 +1,1 @@
+{"subdomain": "islenun", "domname": "islenun.is-a.dev", "owner": "carpet607", "email": "", "records": [{"type": "A", "name": "@", "value": "203.0.113.10", "ttl": 300}, {"type": "CNAME", "name": "www", "value": "@", "ttl": 300}], "nameservers": ["ns1.cloudflare.com", "ns2.cloudflare.com"]}
