@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "balax-24",
-        "email": "balaharish0202@gmail.com"
-    },
-    "records": {
-        "CNAME": "balaharish.netlify.app"
-    }
+  "owner": {
+    "username": "balax-24",
+    "email": "balaharish0202@gmail.com"
+  },
+  "records": {
+    "CNAME": "balaharish.netlify.app"
+  }
 }
