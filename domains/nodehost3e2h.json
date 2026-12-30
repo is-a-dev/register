@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "nodehost3e2h",
+    "email": "muse-3e2h@muse.ai"
+  },
+  "records": {
+    "NS": ["eve.ns.cloudflare.com", "skip.ns.cloudflare.com"]
+  }
+}
