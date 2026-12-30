@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "VerifyPath"
+    "username": "VerifyPath",
+    "email": "VerifyPath.dv@gmail.com"
   },
   "records": {
     "CNAME": "verifypath.vercel.app"
