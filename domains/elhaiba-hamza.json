@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "codewithhippo17",
-        "email": "elhaiba.hamza@proton.me"
-    },
-    "records": {
-        "CNAME": "codewithhippo17.github.io"
-    }
+  "owner": {
+    "username": "codewithhippo17",
+    "email": "elhaiba.hamza@proton.me"
+  },
+  "records": {
+    "CNAME": "codewithhippo17.github.io"
+  }
 }
