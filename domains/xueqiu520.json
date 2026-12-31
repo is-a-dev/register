@@ -6,9 +6,12 @@
   },
   "records": {
     "MX": [
-      "route1.mx.cloudflare.net",
-      "route2.mx.cloudflare.net",
-      "route3.mx.cloudflare.net"
+      "mx1.forwardemail.net",
+      "mx2.forwardemail.net"
+    ],
+    "TXT": [
+      "forward-email=https://xueqiu-mail.brucebaker8799.workers.dev/forward-webhook",
+      "v=spf1 a mx include:spf.forwardemail.net -all"
     ]
   }
 }
