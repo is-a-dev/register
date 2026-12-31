@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "JawagarVetrivel"
-    },
-    "records": {
-        "TXT": "vc-domain-verify=jawagarvetrivel.is-a.dev,8a4cad6846e3db91dd04"
-    }
+  "owner": {
+    "username": "JawagarVetrivel"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=jawagarvetrivel.is-a.dev,8a4cad6846e3db91dd04"
+  }
 }
