@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://ddz-game.up.railway.app/$1" }
+  ]
+}
