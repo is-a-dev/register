@@ -1,9 +1,8 @@
 {
   "owner": {
-    "username": "mmoneim9",
-    "email": "moh.abouelsaad@gmail.com"
+    "username": "mo-abouelsaad"
   },
   "records": {
-    "CNAME": "m-moneim.dev"
+    "A": ["216.198.79.1"]
   }
 }
