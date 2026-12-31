@@ -1,0 +1,9 @@
+{
+  "description": "Site personnel de ENAS MALANDA",
+  "owner": {
+    "username": "enasmalanda3-eng"
+  },
+  "record": {
+    "CNAME": "enasmalanda.netlify.app"
+  }
+}
