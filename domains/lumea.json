@@ -1,0 +1,12 @@
+{
+    "description": "Lumea",
+    "repo": "https://github.com/arckhalis/lumea",
+    "owner": {
+          "username": "arckhalis",
+          "email": "contact@lumea.is-a.dev"
+    },
+    "record": {
+          "A": ["62.83.160.44"]
+    },
+    "proxy": false
+}
