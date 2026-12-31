@@ -1,9 +1,8 @@
 {
   "owner": {
-    "username": "S4IL21",
-    "email": "s4il.is.a.dev@gmail.com"
+    "username": "mo-abouelsaad"
   },
   "records": {
-    "CNAME": "s4il21.github.io"
+    "A": ["216.198.79.1"]
   }
 }
