@@ -4,9 +4,7 @@
     "email": "primariaimpresa@gmail.com"
   },
   "records": {
-    "NS": [
-      "amber.ns.cloudflare.com",
-      "yoxall.ns.cloudflare.com"
-    ]
-  }
+    "CNAME": "4f03fdf2-3bbc-4b33-b596-41df82ccda1d.cfargotunnel.com"
+  },
+  "proxied": false
 }
