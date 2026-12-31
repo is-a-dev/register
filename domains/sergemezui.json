@@ -4,6 +4,6 @@
     "email": "sergemezui.dev@gmail.com"
   },
   "records": {
-    "CNAME": "cname.vercel-dns.com"
+    "A": ["189.105.35.66"]
   }
 }
