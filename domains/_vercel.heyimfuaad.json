@@ -4,6 +4,9 @@
     "email": "ayahos.dev@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=heyimfuaad.is-a.dev,24e99d1fabb93b487613"
+    "TXT": [
+      "vc-domain-verify=heyimfuaad.is-a.dev,24e99d1fabb93b487613",
+      "vc-domain-verify=www.heyimfuaad.is-a.dev,18d7d01a5a8b28fbebb4"
+    ]
   }
 }
