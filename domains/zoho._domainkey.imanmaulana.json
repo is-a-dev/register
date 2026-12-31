@@ -1,0 +1,13 @@
+{
+  "name": "zoho._domainkey.imanmaulana",
+  "description": "Zoho DKIM for imanmaulana.is-a.dev",
+  "owner": {
+    "username": "IAN4JPG",
+    "email": "cavalierout@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDbNMkdfF1Ch8Te4nx5czkVD7+37vYvP0kVIUmGzIReISf74U7hHjp+YsXADEQkbI5R2mKGPROYBxwiJB9+Q/2NLTWw6aHG7oRjh35A2a53tQ+t7Woe9Ov3sSzlWtXKB+JDSuBoE9ytJ44msPIxujbaVzoZQ3QGtEpb6jaFeEwnXwIDAQAB"
+    ]
+  }
+}
