@@ -1,0 +1,14 @@
+{
+  "description": "Personal AI assistant and chatbot web service",
+  "repo": "https://github.com",
+  "owner": {
+    "username": "Forby2569",
+    "email": "forbyyt@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "etienne.ns.cloudflare.com",
+      "roxy.ns.cloudflare.com"
+    ]
+  }
+}
