@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "primariaimpresa-gif",
+    "email": "primariaimpresa@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "amber.ns.cloudflare.com",
+      "yoxall.ns.cloudflare.com"
+    ]
+  }
+}
