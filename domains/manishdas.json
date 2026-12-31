@@ -1,9 +1,11 @@
 {
   "owner": {
     "username": "Manish9163",
-    "email" : "manishdas40987@gmail.com"
+    "email": "manishdas40987@gmail.com"
   },
   "records": {
-    "A": ["216.198.79.1"]
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }
