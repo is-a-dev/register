@@ -1,0 +1,9 @@
+{
+    "description": "Local installation of iOS apps signed on the user's own device; this hostname resolves to loopback (127.0.0.1) for on-device use.",
+    "owner": {
+        "username": "apolossh"
+    },
+    "record": {
+        "A": ["127.0.0.1"]
+    }
+}
