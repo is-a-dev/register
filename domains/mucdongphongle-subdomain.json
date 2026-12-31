@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "gffgag39-eng",
+    "email": "gffgag39@gmail.com"
+  },
+  "records": {
+    "CNAME": "publish.readdy.site",
+    "TXT": {
+      "_acme-challenge": "siqwEdfuXWMMmIqU7lwop8Ah1UtC0QMCQ6tdHoMZpTA"
+    }
+  }
+}
