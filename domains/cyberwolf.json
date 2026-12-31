@@ -4,6 +4,14 @@
     "email": "cyberwolfstudios@proton.me"
   },
   "records": {
-    "CNAME": "cyberwolfstudios.github.io"
-  }
+    "CNAME": "cyberwolfstudios.github.io",
+    "MX": [
+      "https://improvmx.com",
+      "https://improvmx.com"
+    ],
+    "TXT": [
+      "v=spf1 include:https://improvmx.com ~all"
+    ]
+  },
+  "proxied": true
 }
