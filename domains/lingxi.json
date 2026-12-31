@@ -3,6 +3,8 @@
     "username": "ivylee06"
   },
   "records": {
-    "CNAME": "lingxi-nexus.netlify.app"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }
