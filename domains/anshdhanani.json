@@ -4,7 +4,7 @@
     "email": "ansh61658@gmail.com"
   },
   "records": {
-    "CNAME": "anshdhanani.vercel.app"
+    "A": ["3.173.22.204"]
   },
-  "proxied": true
+  "proxied": false
 }
