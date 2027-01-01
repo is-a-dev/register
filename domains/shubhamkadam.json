@@ -1,8 +1,11 @@
+
 {
-    "owner": {
-        "username": "itsshubhamk01"
-    },
-    "records": {
-        "CNAME": "itsshubhamk01.github.io"
-    }
+  "owner": {
+    "username": "itsshubhamk01",
+    "email": "itsshubhamk01@gmail.com"
+  },
+  "records": {
+    "CNAME": "itsshubhamk01.github.io"
+  }
 }
+  
