@@ -1,0 +1,19 @@
+{
+  "owner": {
+    "username": "alrxf-dev",
+    "email": "alrect@users.noreply.github.com"
+  },
+  "records": {
+    "SRV": [
+      {
+        "priority": 0,
+        "weight": 5,
+        "port": 3702,
+        "target": "node-olinerine.jkt48node.id"
+      }
+    ],
+    "TXT": [
+      "ALRVECTSYNC public Minecraft server (Paper 1.21.4, GrimAC + Sonar)"
+    ]
+  }
+}
