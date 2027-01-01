@@ -5,6 +5,7 @@
   },
   "description": "Domain verification for pub.dev publisher",
   "records": {
+    "URL": "https://romaan-portfolio.vercel.app",
     "TXT": "google-site-verification=jynF1pAyCcSD8ZQqjFEPxMzliqhsWRViZCo4CfYO8Lo"
   }
 }
