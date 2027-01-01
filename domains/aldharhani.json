@@ -1,8 +1,8 @@
 {
     "owner": {
-        "abdulrhmanpromax": "github-username"
+       "username": "abdulrhmanpromax"
     },
     "records": {
-        "abdulrhmanpromax.github.io": "github-username.github.io"
+      "CNAME": "abdulrhmanpromax.github.io"
     }
 }
