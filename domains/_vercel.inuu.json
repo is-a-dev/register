@@ -3,6 +3,9 @@
     "username": "inuworkspace01-ai"
   },
   "records": {
-    "TXT": "vc-domain-verify=inuu.is-a.dev,848e268e96b10b28ae25"
+    "TXT": [
+      "vc-domain-verify=inuu.is-a.dev,848e268e96b10b28ae25",
+      "vc-domain-verify=broadcastsomagede.inuu.is-a.dev,08542eae87d6798e6d40"
+    ]
   }
 }
