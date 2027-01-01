@@ -2,7 +2,8 @@
   "description": "Adicool Launchpad - GIWA Sepolia testnet launchpad built with Ammora SDK",
   "repo": "https://github.com/Adicool020/adicool-launchpad",
   "owner": {
-    "username": "Adicool020"
+    "username": "Adicool020",
+    "twitter": "ujangresing0x"
   },
   "records": {
     "CNAME": "adicool020.github.io"
