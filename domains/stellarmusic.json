@@ -1,0 +1,11 @@
+{
+  "description": "Stellar Music — open-source (GPL-3.0) music player project showcase and downloads",
+  "repo": "https://github.com/sandeep-datta-research/stellar-web",
+  "owner": {
+    "username": "sandeep-datta-research",
+    "email": "sandeepdatta866@gmail.com"
+  },
+  "records": {
+    "CNAME": "get-stellar-music.netlify.app"
+  }
+}
