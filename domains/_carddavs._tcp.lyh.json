@@ -1,0 +1,16 @@
+{
+  "owner": {
+    "username": "minhhi3n",
+    "email": "minhhi3n@gmail.com"
+  },
+  "records": {
+    "SRV": [
+      {
+        "priority": 0,
+        "weight": 1,
+        "port": 443,
+        "target": "mail.lyh.is-a.dev"
+      }
+    ]
+  }
+}

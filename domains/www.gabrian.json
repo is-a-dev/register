@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "ctrlaltspace"
-    },
-    "records": {
-        "CNAME": "gabrian.netlify.app"
-    }
+  "owner": {
+    "username": "ctrlaltspace"
+  },
+  "records": {
+    "CNAME": "gabrian.netlify.app"
+  }
 }

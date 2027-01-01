@@ -4,11 +4,6 @@
     "email": "shivamtiwarymca@gmail.com"
   },
   "records": {
-    "A": [
-      "216.239.32.21",
-      "216.239.34.21",
-      "216.239.36.21",
-      "216.239.38.21"
-    ]
+    "CNAME": "developer-shivam-tiwary.github.io"
   }
 }

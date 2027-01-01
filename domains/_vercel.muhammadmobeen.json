@@ -1,0 +1,13 @@
+{
+  "name": "_vercel.muhammadmobeen",
+  "description": "Vercel TXT ownership verification",
+  "owner": {
+    "username": "muhammadmobeenbsse-2025a-arch",
+    "email": ""
+  },
+  "records": {
+    "TXT": [
+      "vc-domain-verify=muhammadmobeen.is-a.dev,484ab840967aabb8caee"
+    ]
+  }
+}
