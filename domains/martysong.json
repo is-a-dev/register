@@ -1,0 +1,22 @@
+{
+  "description": "Marty Song — independent software development project from Iran: Hooshka (MCP server and API), Kadia search engine, Open sign-in platform, Naghashak drawing API. Free software for everyone.",
+  "owner": {
+    "username": "karenboveiri-lgtm",
+    "email": "miki.martysong@outlook.com"
+  },
+  "records": {
+    "CNAME": "cname.vercel-dns.com",
+    "MX": [
+      {
+        "target": "mx1.improvmx.com",
+        "priority": 10
+      },
+      {
+        "target": "mx2.improvmx.com",
+        "priority": 20
+      }
+    ],
+    "TXT": "v=spf1 include:spf.improvmx.com ~all"
+  },
+  "proxied": true
+}
