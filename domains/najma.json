@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "yahya487"
+  },
+  "records": {
+    "A": ["216.198.79.1"],
+    "TXT": {
+      "_vercel": "vc-domain-verify=najma.is-a.dev,84ea34515785b6579dfc"
+    }
+  }
+}
