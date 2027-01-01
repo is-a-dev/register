@@ -3,6 +3,6 @@
         "username": "Cheethan"
     },
     "records": {
-        "CNAME": "868ac0c448cb8841.vercel-dns-017.com."
+        "A": ["216.198.79.1"]
     }
 }
