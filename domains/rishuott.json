@@ -1,0 +1,13 @@
+{
+  "description": "Redirect to my OTT Market store hosted on Render",
+  "owner": {
+    "username": "rrroyrrroy123-create",
+    "email": "Rrroyrrroy123@gmail.com"
+  },
+  "records": {
+    "URL": "https://ott-market-store.onrender.com"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
+}
