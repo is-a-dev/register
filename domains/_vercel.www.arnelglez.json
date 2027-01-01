@@ -1,0 +1,11 @@
+{
+  "name": "_vercel.www.arnelglez",
+  "description": "Vercel TXT ownership verification (www)",
+  "owner": {
+    "username": "arnelglez",
+    "email": "arnel.glez@gmail.com"
+  },
+  "records": {
+    "TXT": ["vc-domain-verify=www.arnelglez.is-a.dev,5c37f47d5c4c682b16b9"]
+  }
+}
