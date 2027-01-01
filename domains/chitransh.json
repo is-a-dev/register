@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "your-github-username"
-    },
-    "records": {
-        "CNAME": "ChitranshSingh-ind.github.io"
-    }
+  "owner": {
+    "username": "ChitranshSingh-ind"
+  },
+  "records": {
+    "CNAME": "ChitranshSingh-ind.github.io"
+  }
 }
