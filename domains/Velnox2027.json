@@ -1,1 +1,10 @@
-
+{
+  "owner": {
+    "username": "waseemwahid0327",
+    "email": "waseemwahid0327@gmail.com"
+  },
+  "description": "Personal bot hosting panel project (Velnox 2027 Bot Hosting). Live site: https://velnox-production.up.railway.app",
+  "records": {
+    "CNAME": "hx4xmosf.up.railway.app"
+  }
+}
