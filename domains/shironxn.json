@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "shironxn"
-    },
-    "records": {
-        "CNAME": "shironxn.pages.dev"
-    },
+  "owner": {
+    "username": "shironxn"
+  },
+  "records": {
+    "CNAME": "shironxn.pages.dev"
+  },
   "proxied": true
 }
