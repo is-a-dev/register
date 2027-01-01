@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "evano64"
+  },
+  "records": {
+    "MX": [
+      { "target": "smtp.grabmail.io", "priority": 10 }
+    ]
+  }
+}
