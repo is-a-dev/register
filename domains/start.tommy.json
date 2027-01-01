@@ -1,20 +1,10 @@
 {
-    "description": "Lead intake for Tomiwa Ola",
-    "owner": {
-        "username": "Tomoraplatform",
-        "email": "tommyconcept4@gmail.com"
-    },
-    "records": {
-        "CNAME": "8c63b41be15ea0a8.vercel-dns-017.com"
-    }
+  "description": "Lead intake for Tomiwa Ola",
+  "owner": {
+    "username": "Tomoraplatform",
+    "email": "tommyconcept4@gmail.com"
+  },
+  "records": {
+    "CNAME": "8c63b41be15ea0a8.vercel-dns-017.com"
+  }
 }
-
-
-
-
-
-
-
-
-
-
