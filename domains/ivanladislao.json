@@ -1,4 +1,4 @@
 {
-  "owner": { "username": "IvanLadislao" },
+  "owner": { "username": "IvanLadislao" , "email": "ivan@ingeservicios.com"},
   "records": { "CNAME": "ivanladislao.github.io" }
 }
