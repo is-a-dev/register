@@ -5,14 +5,17 @@
   "records": {
     "MX": [
       {
-        "target": "mx1.improvmx.com",
-        "priority": 10
+        "target": "mx1.forwardemail.net",
+        "priority": 0
       },
       {
-        "target": "mx2.improvmx.com",
-        "priority": 20
+        "target": "mx2.forwardemail.net",
+        "priority": 0
       }
     ],
-    "TXT": "v=spf1 include:spf.improvmx.com ~all"
+    "TXT": [
+      "forward-email=hello@ilduusnal.resend.app",
+      "v=spf1 a include:spf.forwardemail.net -all"
+    ]
   }
 }
