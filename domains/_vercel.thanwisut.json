@@ -4,6 +4,9 @@
     "email": "thanwisut2551@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=thanwisut.is-a.dev,a7028643b9f581706574"
+    "TXT": [
+      "vc-domain-verify=thanwisut.is-a.dev,a7028643b9f581706574",
+      "vc-domain-verify=www.thanwisut.is-a.dev,d9441778d5fa64c32612"
+    ]
   }
 }

@@ -1,12 +1,10 @@
 {
-  "name": "_vercel.chiragshetty",
-  "description": "Vercel TXT ownership verification",
   "owner": {
-    "username": "R2K-VENOM"
+    "username": "chiragshetty6"
   },
   "records": {
     "TXT": [
-      "vc-domain-verify=chiragshetty.is-a.dev,eb3a31554970fb446fa5"
+      "vc-domain-verify=chiragshetty.is-a.dev,37d1ee6e29e3355b3af6"
     ]
   }
 }

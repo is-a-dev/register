@@ -2,12 +2,12 @@
   "owner": {
     "username": "tao96"
   },
+  "proxied": true,
   "records": {
-    "A": [
-      "185.199.108.153",
-      "185.199.109.153",
-      "185.199.110.153",
-      "185.199.111.153"
-    ]
+    "CNAME": "isadev.taoliu.cc.cd",
+    "MX": [
+      "mail.taoliu.cc.cd"
+    ],
+    "TXT": "v=spf1 include:taoliu.cc.cd ~all"
   }
 }
