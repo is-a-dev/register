@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "MuseWorkFlow",
+    "email": "simonformuse@muse.ai"
+  },
+  "records": {
+    "CNAME": "museworkflow.pages.dev"
+  },
+  "proxied": true
+}

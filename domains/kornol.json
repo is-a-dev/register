@@ -1,0 +1,13 @@
+{
+  "description": "Personal developer project: personal email and homepage for Kornol tools",
+  "owner": {
+    "username": "Talya1412",
+    "email": "kornol1412@proton.me"
+  },
+  "records": {
+    "NS": [
+      "clayton.ns.cloudflare.com",
+      "demi.ns.cloudflare.com"
+    ]
+  }
+}
