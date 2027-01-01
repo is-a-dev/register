@@ -1,0 +1,12 @@
+{
+    "description": "RiftVega AutoDock - AI product storefront and auto-earn engine",
+    "domain": "is-a.dev",
+    "subdomain": "autodock",
+    "owner": {
+        "repo": "https://github.com/Gabmwiha",
+        "email": "gabrielchege5@gmail.com"
+    },
+    "record": {
+        "CNAME": "cname.vercel-dns.com"
+    }
+}
