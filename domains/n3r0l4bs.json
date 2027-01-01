@@ -1,11 +1,9 @@
 {
-  "description": "Nero Labs landing page",
-  "repo": "https://github.com/noblelegionin-png/noblelegionin-png.github.io",
   "owner": {
     "username": "noblelegionin-png",
     "email": ""
   },
-  "record": {
+  "records": {
     "CNAME": "noblelegionin-png.github.io"
   }
 }
