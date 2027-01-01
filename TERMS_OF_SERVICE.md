@@ -12,7 +12,7 @@ The following definitions apply within these Terms of Service:
 - **"Subdomain"** refers to any subdomain registered under the `is-a.dev` domain.
 - **"Root subdomain"** refers to the primary registered subdomain itself, excluding any nested subdomains. For example, `example.is-a.dev` is a root subdomain, while `blog.example.is-a.dev` is a **"nested subdomain"**.
 - **"Content"** refers to any website, files, media, software, text, or other material hosted or served using an is-a.dev subdomain.
-- **"Development"** refers to Software Development, Hardware Development, Game Development, or any other form of development in relation to Computers.
+- **"Development"** refers to Software Development, Hardware Development, Game Development, or any other form of development in relation to computers.
 
 ## 1. Acceptance of Terms
 By accessing or using is-a.dev, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree, you may not use the is-a.dev service.
@@ -49,7 +49,7 @@ You agree not to use, attempt to use, or permit others to use the is-a.dev servi
 9. Sending unsolicited communications
 10. Cryptocurrency and blockchain mining
 11. Abusive automation (including but not limited to: "bots", "scrapers", or automated scripts that place excessive load on the service)
-12. Proxy, Bouncers (e.g. Headscale) or VPN services
+12. Proxy, Bouncers (e.g. Headscale), or VPN services
 13. Blogs that are not primarily related to development in the root subdomain
 14. Conversational AI websites or apps that are similar in functionality to websites or apps such as Claude, Gemini, ChatGPT, etc.
 15. Any website that is orientated to courses
@@ -67,7 +67,7 @@ is-a.dev subdomains are provided free of charge and may not be bought, sold, tra
 
 ## 6. Use of AI (Artificial Intelligence)
 
-The use of AI for creating, designing, or modifying websites is acceptable as long as the website is complete and complies with the prohibited activities guidelines, as well as the website not being hosted on platforms that generate websites for the user, like ChatGPT, Lovable, Base44 and so on. We completely prohibit the usage of AI (such as Claude Code, Codex, OpenClaw, etc) for creating and assisting pull requests, and may close the pull request alongside blocking or limiting the author's ability to interact with our repositories and resources, if used.
+The use of AI for creating, designing, or modifying websites is acceptable as long as the website is complete and complies with the prohibited activity guidelines, and is not being hosted on platforms that generate websites for the user, such as ChatGPT, Lovable, Base44, etc. We completely prohibit the usage of AI (such as Claude Code, Codex, OpenClaw, etc.) for creating and assisting with creating pull requests, and may close the pull request as well as block or limit the author's ability to interact with our repositories and resources, if used.
 
 ## 7. Ownership and Intellectual Property
 is-a.dev retains all rights, title, and interest in the "is-a.dev" domain and associated systems.
