@@ -1,8 +1,25 @@
 {
   "owner": {
-    "username": "smilos71"
+    "username": "smilos71",
+    "email": "hugoczytbb71@seznam.cz"
   },
   "records": {
-    "CNAME": "smilos71.github.io"
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "MX": [
+      {
+        "target": "3b4ffafea37c11e1.mx2.emailprofi.seznam.cz",
+        "priority": 10
+      },
+      {
+        "target": "3b4ffafea37c11e1.mx1.emailprofi.seznam.cz",
+        "priority": 20
+      }
+    ],
+    "TXT": "v=spf1 include:spf.seznam.cz ~all"
   }
 }
