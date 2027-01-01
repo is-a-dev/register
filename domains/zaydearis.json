@@ -1,0 +1,10 @@
+{
+    "owner": {
+        "username": "zaydearis",
+        "email": "bpt7rrj4sr@privaterelay.appleid.com"
+    },
+    "records": {
+        "A": ["216.198.79.1"],
+        "TXT": ["zoho-verification=zb40325241.zmverify.zoho.eu"]
+    }
+}
