@@ -3,7 +3,7 @@ Welcome to **is-a.dev** ("our", "us", "we"), a free subdomain service provided t
 
 For questions or concerns about these Terms, please contact us at admin@is-a.dev.
 
-**Last Updated**: 31st August, 2026
+**Last Updated**: 1st January, 2027
 
 ## Definitions
 The following definitions apply within these Terms of Service:
@@ -12,6 +12,7 @@ The following definitions apply within these Terms of Service:
 - **"Subdomain"** refers to any subdomain registered under the `is-a.dev` domain.
 - **"Root subdomain"** refers to the primary registered subdomain itself, excluding any nested subdomains. For example, `example.is-a.dev` is a root subdomain, while `blog.example.is-a.dev` is a **"nested subdomain"**.
 - **"Content"** refers to any website, files, media, software, text, or other material hosted or served using an is-a.dev subdomain.
+- **"Development"** refers to Software Development, Hardware Development, Game Development, or any other form of development in relation to Computers.
 
 ## 1. Acceptance of Terms
 By accessing or using is-a.dev, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree, you may not use the is-a.dev service.
@@ -20,7 +21,7 @@ By accessing or using is-a.dev, you acknowledge that you have read, understood, 
 To use is-a.dev, you must:
 
 1. Be at least 13 years old;
-2. Be an individual person, not an organisation, acting either on your own behalf or as a representative of a group or non-commercial project;
+2. Be an individual person, not an organisation, acting either on your own behalf or as a representative of a group;
 3. Use the service for lawful purposes only;
 4. Provide accurate and truthful information when registering.
 
@@ -31,8 +32,7 @@ By using is-a.dev, you represent and warrant that you meet these requirements. C
 ## 3. Service Description
 is-a.dev allows users to register a subdomain under the "is-a.dev" domain. This service is offered "as-is" without guarantees of uptime, support, or permanence.
 
-Subdomains are intended solely for individuals, software developer groups and non-commercial projects that are related to software development, as long as the project does not engage in activities or serve content that is prohibited by these Terms of Service.
-
+Subdomains are intended solely for individuals and groups that are related to Development. Projects are not allowed to use the domain.
 We reserve the right to deny any subdomain registration request for any reason.
 
 ## 4. Prohibited Activities
@@ -49,12 +49,11 @@ You agree not to use, attempt to use, or permit others to use the is-a.dev servi
 9. Sending unsolicited communications
 10. Cryptocurrency and blockchain mining
 11. Abusive automation (including but not limited to: "bots", "scrapers", or automated scripts that place excessive load on the service)
-12. Proxy or VPN services
-13. Hosting websites on root subdomains that are behind a login page (with the exception of login pages for management reasons)
-14. Blogs that are not primarily related to software development
-15. Conversational AI websites or apps that are similar in functionality to websites or apps such as Claude, Gemini, ChatGPT, etc.
-16. Any website that is orientated to courses
-17. Video game cheats, hacks, exploits, or unauthorised modifications, including any websites, communities, software, downloads, documentation, or services primarily intended to facilitate unfair gameplay or circumvent game restrictions
+12. Proxy, Bouncers (e.g. Headscale) or VPN services
+13. Blogs that are not primarily related to development in the root subdomain
+14. Conversational AI websites or apps that are similar in functionality to websites or apps such as Claude, Gemini, ChatGPT, etc.
+15. Any website that is orientated to courses
+16. Video game cheats, hacks, exploits, or unauthorised modifications, including any websites, communities, software, downloads, documentation, or services primarily intended to facilitate unfair gameplay or circumvent game restrictions
 
 *Note: This list is not exhaustive and may be updated or expanded at any time at our discretion.*
 
@@ -68,7 +67,7 @@ is-a.dev subdomains are provided free of charge and may not be bought, sold, tra
 
 ## 6. Use of AI (Artificial Intelligence)
 
-The use of AI for creating, designing, or modifying websites is acceptable as long as the website is complete and complies with the prohibited activities guidelines. We are strongly against the usage of AI (such as Claude Code, Codex, OpenClaw, etc) for creating pull requests, and may close the pull request alongside blocking or limiting the author's ability to interact with our repositories and resources, if used.
+The use of AI for creating, designing, or modifying websites is acceptable as long as the website is complete and complies with the prohibited activities guidelines, as well as the website not being hosted on platforms that generate websites for the user, like ChatGPT, Lovable, Base44 and so on. We completely prohibit the usage of AI (such as Claude Code, Codex, OpenClaw, etc) for creating and assisting pull requests, and may close the pull request alongside blocking or limiting the author's ability to interact with our repositories and resources, if used.
 
 ## 7. Ownership and Intellectual Property
 is-a.dev retains all rights, title, and interest in the "is-a.dev" domain and associated systems.
