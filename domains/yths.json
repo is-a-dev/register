@@ -1,0 +1,28 @@
+{
+  "owner": {
+    "username": "pepsiaaluchat-hash",
+    "email": "yatharthsiddhu@outlook.com"
+  },
+  "records": {
+    "CNAME": "yths-portfolio.pages.dev",
+    "MX": [
+      {
+        "target": "mx.zoho.in",
+        "priority": 10
+      },
+      {
+        "target": "mx2.zoho.in",
+        "priority": 20
+      },
+      {
+        "target": "mx3.zoho.in",
+        "priority": 50
+      }
+    ],
+    "TXT": [
+      "zoho-verification=zb09851665.zmverify.zoho.in",
+      "v=spf1 include:zoho.in -all"
+    ]
+  },
+  "proxied": true
+}

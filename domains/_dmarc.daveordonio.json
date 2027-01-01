@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "DaveOrdonio-0405",
+    "email": "daveordonio92@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DMARC1; p=quarantine; rua=mailto:daveordonio92@gmail.com; adkim=s; aspf=s"
+  }
+}

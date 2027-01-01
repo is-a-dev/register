@@ -1,0 +1,20 @@
+{
+  "owner": {
+    "username": "minhhi3n",
+    "email": "minhhi3n@gmail.com"
+  },
+  "records": {
+    "A": [
+      "152.69.217.106"
+    ],
+    "MX": [
+      {
+        "target": "mail.lyh.is-a.dev",
+        "priority": 10
+      }
+    ],
+    "TXT": [
+      "v=spf1 mx ip4:171.228.219.207 -all"
+    ]
+  }
+}
