@@ -1,3 +1,6 @@
 {
-  "CNAME": "cname.vercel-dns.com"
+  "CNAME": "cname.vercel-dns.com",
+  "owner": {
+    "email": "dusenge.enzo87@gmail.com"
+  }
 }   
