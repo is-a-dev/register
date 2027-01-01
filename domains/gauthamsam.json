@@ -4,6 +4,6 @@
     "email": "gauthammsam57@gmail.com"
   },
   "records": {
-    "CNAME": "gauthammsam57.github.io"
+    "A": ["216.198.79.1"]
   }
 }
