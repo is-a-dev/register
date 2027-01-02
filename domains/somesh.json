@@ -1,11 +1,10 @@
 {
-  "description": "Personal Website",
-  "repo": "https://github.com/someshportfoliohome/someshportfoliohome.github.io",
   "owner": {
-    "username": "someshportfoliohome",
-    "email": "yeahitspace@gmail.com"
+    "username": "Someshwar-S-oss"
   },
-  "record": {
-    "CNAME": "someshportfoliohome.github.io"
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }

@@ -1,10 +1,11 @@
 {
-  "description": "Sky's personal website",
   "owner": {
-    "username": "skyleite",
-    "email": "sky@leite.dev"
+    "username": "akashsabale01",
+    "email": "akashsabale100@gmail.com"
   },
-  "record": {
-    "CNAME": "leite.dev"
+  "records": {
+    "A": [
+      "75.2.60.5"
+    ]
   }
 }

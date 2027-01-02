@@ -3,7 +3,7 @@
     "username": "mdesignscode",
     "email": "marlonbaatjes62@gmail.com"
   },
-  "record": {
-    "CNAME": "marlonbaatjes.vercel.app"
+  "records": {
+    "CNAME": "marlonbaatjes-freelance.vercel.app"
   }
 }

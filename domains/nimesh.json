@@ -1,9 +1,11 @@
 {
   "owner": {
-    "username": "N-Nilashan",
-    "email": "informal.nimesh@gmail.com"
+    "username": "NimeshXTV",
+    "email": "nimeshsharma760@gmail.com"
   },
-  "record": {
-    "CNAME": "n-nilashan.github.io"
+  "records": {
+    "A": [
+      "216.24.57.1"
+    ]
   }
 }

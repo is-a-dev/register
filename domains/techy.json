@@ -1,11 +1,8 @@
 {
-  "description": "Techy's blog",
-  "repo": "https://github.com/Techy/techy.github.io",
   "owner": {
-    "username": "techy",
-    "twitter": "tech_dude1"
+    "username": "techy"
   },
-  "record": {
-    "CNAME": "techy.github.io"
+  "records": {
+    "URL": "https://github.com/techy"
   }
 }

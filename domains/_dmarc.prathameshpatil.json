@@ -1,0 +1,12 @@
+{
+  "description": "Personal website and software engineering portfolio for Prathamesh Patil",
+  "owner": {
+    "username": "prathamesh-patil-5090",
+    "email": "prathampatil7798@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "v=DMARC1; p=none; rua=mailto:prathamesh@prathameshpatil.is-a.dev"
+    ]
+  }
+}

@@ -1,9 +1,11 @@
 {
   "owner": {
-    "username": "mayur1377",
-    "email": "mayuresh1377@gmail.com"
+    "username": "mayureshsawant3557",
+    "email": "mayureshsawant2020@gmail.com"
   },
-  "record": {
-    "CNAME": "iammayur.vercel.app"
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }

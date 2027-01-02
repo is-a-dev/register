@@ -1,0 +1,11 @@
+{
+  "description": "FSharp WasmGC - Compile F# to WebAssembly GC",
+  "repo": "https://github.com/fsharp-wasm/fsharp-wasm",
+  "owner": {
+    "username": "aiqs4",
+    "email": "sascha.dewald@gmail.com"
+  },
+  "records": {
+    "CNAME": "fsharp-wasm.github.io"
+  }
+}

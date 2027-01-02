@@ -1,9 +1,9 @@
 {
   "owner": {
-    "username": "MaheshTheDeveloper",
-    "email": "dhingra3673@gmail.com"
+    "username": "Mahesh050903",
+    "email": "maheshbatukbhai170@gmail.com"
   },
-  "record": {
-    "CNAME": "maheshthedeveloper.github.io"
+  "records": {
+    "A": ["216.198.79.1"]
   }
 }

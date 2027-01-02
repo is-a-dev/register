@@ -1,10 +1,8 @@
 {
   "owner": {
-    "username": "mrugeshtank",
-    "email": "mrugeshtank@gmail.com",
-    "twitter": "mrugeshtank"
+    "username": "mrugeshtank"
   },
-  "record": {
-    "URL": "https://mrugesh.tk"
+  "records": {
+    "CNAME": "mrugeshtank.pages.dev"
   }
 }

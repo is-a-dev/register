@@ -1,0 +1,16 @@
+{
+  "owner": {
+    "username": "aaditya-dakhore"
+  },
+  "records": {
+    "TXT": [
+      "vc-domain-verify=rookieaadi.is-a.dev,c65ca6fc37f07aca6174",
+      "vc-domain-verify=api.rookieaadi.is-a.dev,94aa260d4d579cb5765c",
+      "vc-domain-verify=docs.rookieaadi.is-a.dev,f281fc8db3f579f6dc2b",
+      "vc-domain-verify=labs.rookieaadi.is-a.dev,e37873c21f3f666bd7d2",
+      "vc-domain-verify=blogs.rookieaadi.is-a.dev,327dd970b30d77969398",
+      "vc-domain-verify=resume.rookieaadi.is-a.dev,d2626afccf8ade1f7a77",
+      "vc-domain-verify=status.rookieaadi.is-a.dev,2eaec96d406daaed4a11"
+    ]
+  }
+}

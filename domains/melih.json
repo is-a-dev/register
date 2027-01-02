@@ -1,9 +1,9 @@
 {
   "owner": {
-    "username": "mdegis",
-    "email": "melihdegis@gmail.com"
+    "username": "melihemik",
+    "email": "melihemik@noirlang.tr"
   },
-  "record": {
-    "CNAME": "mdegis.com"
+  "records": {
+    "CNAME": "new-melihemik-com-tr.vercel.app"
   }
 }

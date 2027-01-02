@@ -1,0 +1,26 @@
+{
+  "owner": {
+    "username": "Mellowbabyy",
+    "email": "fardenrahman2003@gmail.com"
+  },
+  "records": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "target": "smtp.foundermail.mx"
+      }
+    ],
+    "TXT": [
+      "v=spf1 include:zohomail.com include:foundermail.mx ~all",
+      "zoho-verification=zb85567396.zmverify.zoho.com",
+      "_foundermail foundermail-verify=4ec09e780084a05af1e1c078307220d0",
+      "_dmarc v=DMARC1; p=none; rua=mailto:dmarc@senpaiii.is-a.dev"
+    ]
+  }
+}

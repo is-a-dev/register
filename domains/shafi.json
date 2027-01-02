@@ -1,9 +1,8 @@
 {
   "owner": {
-    "username": "Xshafi",
-    "email": "AkramSanghar10@gmail.com"
+    "username": "shafisma"
   },
-  "record": {
-    "CNAME": "xshafi.github.io"
+  "records": {
+    "A": ["216.198.79.1"]
   }
 }

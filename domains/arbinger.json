@@ -1,0 +1,20 @@
+{
+  "owner": {
+    "username": "alphaleadership",
+    "email": "alphaleadershipyt@protonmail.com"
+  },
+  "records": {
+    "MX": [
+      "inbound-smtp.eu-west-1.amazonaws.com",
+      {
+        "target": "receive-euw1.forge.rmta.net",
+        "priority": 10
+      }
+    ],
+    "TXT": [
+      "v=spf1 include:amazonses.com ~all"
+    ],
+    "CNAME": "thomas-iniguez-visioli.github.io"
+  },
+  "proxied": true
+}
