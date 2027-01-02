@@ -5,7 +5,7 @@
     "discord": "1113284520737771621"
   },
   "records": {
-    "CNAME": "hazel.legiti.dev"
+    "A": ["45.8.201.106"]
   },
   "proxied": false
 }
