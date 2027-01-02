@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "kapil2618",
+    "email": "kapilpaudel2618@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCABvdl+/4xfV9zl2qG4KeYORkItHyU0vTCK5p+A/i7HUM20BGk+JzdgcVRKjIwPdpFapOE2NIfgOANtV9ZwbmFDsfxkd/VESxpZv3H1Vxx/9J0H1CO8vmoiB5Gpag04fU49Mc1RtodbFysJfb2kNiPXWBbDZs3u/nj4RHOiq6yBQIDAQAB"
+  }
+}
