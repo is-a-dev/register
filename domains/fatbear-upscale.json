@@ -1,0 +1,34 @@
+{
+  "description": "FatBear Upscale - open-source local image upscaling tool",
+  "owner": {
+    "email": "ptatophtrzn@gmail.com",
+    "username": "fatbear-create"
+  },
+  "records": {
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "target": "mx.zoho.com"
+      },
+      {
+        "priority": 20,
+        "target": "mx2.zoho.com"
+      },
+      {
+        "priority": 50,
+        "target": "mx3.zoho.com"
+      }
+    ],
+    "TXT": [
+      "zoho-verification=zb96654909.zmverify.zoho.com",
+      "v=spf1 include:zoho.com ~all"
+    ]
+  },
+  "repo": "https://github.com/fatbear-create/fatbear-upscale"
+}
