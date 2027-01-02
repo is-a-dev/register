@@ -4,6 +4,6 @@
     "email": "tharuntripuragiri@gmail.com"
   },
   "records": {
-    "CNAME": "ecad6cab77323bb9.vercel-dns-017.com."
+    "A": ["216.198.79.1"]
   }
 }
