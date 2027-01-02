@@ -1,0 +1,10 @@
+{
+  "description": "Personal API project by Mian Amir",
+  "repo": "https://github.com/kajulpalak-beep",
+  "owner": {
+    "username": "kajulpalak-beep"
+  },
+  "record": {
+    "CNAME": "amir-api-production.up.railway.app"
+  }
+}
