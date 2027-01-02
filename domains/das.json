@@ -1,9 +1,10 @@
-
 {
-    "owner": {
-        "username": "soumadip-engage"
-    },
-    "records": {
-        "A": ["216.198.79.1"]
-    }
+  "owner": {
+    "username": "soumadip-engage"
+  },
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ]
+  }
 }

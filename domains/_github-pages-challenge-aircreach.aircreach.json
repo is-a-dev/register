@@ -1,0 +1,9 @@
+{
+  "description": "GitHub Pages domain verification for aircreach.is-a.dev",
+  "owner": {
+    "username": "Aircreach"
+  },
+  "records": {
+    "TXT": "02028d6fc41654817b08efd08fe423"
+  }
+}
