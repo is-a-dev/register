@@ -3,6 +3,6 @@
     "username": "matrixdurden"
   },
   "records": {
-    "CNAME": "matrixdurden.pages.dev"
+    "A": ["37.221.76.221"]
   }
 }
