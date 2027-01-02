@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "atheer-site",
+    "email": "aiacu270+atheer@gmail.com"
+  },
+  "records": {
+    "CNAME": {
+      "value": "atheer-site.github.io"
+    }
+  }
+}
