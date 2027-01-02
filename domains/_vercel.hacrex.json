@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "hacrex"
+  },
+  "records": {
+    "TXT": [
+      "vc-domain-verify=hacrex.is-a.dev,034a142296e8bf10fce1",
+      "vc-domain-verify=www.hacrex.is-a.dev,9ef2a02d6d142f535fbb"
+    ]
+  }
+}
