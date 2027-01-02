@@ -1,15 +1,12 @@
 {
-  "description": "Personal developer portfolio of Belstest",
-  "repo": "https://github.com/Belstest/Belstest.github.io",
-  "owner": {
-    "username": "Belstest",
-    "email": "belskiraizo@gmail.com"
-  },
-  "records": {
-    "CNAME": "belstest.github.io",
-    "TXT": [
-      "v=spf1 include:mailgun.org ~all"
-    ]
-  },
-  "proxied": true
+"description": "Personal developer portfolio of Belstest",
+"repo": "https://github.com/Belstest/Belstest.github.io",
+"owner": {
+"username": "Belstest",
+"email": "belskiraizo@gmail.com"
+},
+"records": {
+"CNAME": "belstest.github.io"
+},
+"proxied": true
 }
