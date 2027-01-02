@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "kartikkparik",
+    "email": "kartikpare0@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtVd5/hH5xgKbsP5IqaTaCVsnC6JwHdVXgJ3hQ3r2DzA6kvEKLsOn5joLnbTprEISVu0KoHwp6jLiF2v61ym2KKj4tLpxeb5AojX94gm7qN6WCUSSioPPZnR3F/Ih6InorfjfJVN5fXPOYyc5bb5dfpYkYdLCP3Q/d8IqSamB8kD8GdxFpgLUAkR4U3/IGBePNWthkAvCoG/R08JDw9zf3U3n9LZWaY63xGamM4tS5L6zdSN41KJ52Y8ysvSvUTRqKAE+C329MEmE5p0iPYIrcdjXNTMqlAZGc8kq2crYjFwGJFTuJkn4yQfXxs86ahKV7zeZ3T9RkP9T0Yq6AZPjEwIDAQAB"
+  }
+}

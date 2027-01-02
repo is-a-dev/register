@@ -4,6 +4,8 @@
     "email": "judextine28@gmail.com"
   },
   "records": {
-    "CNAME": "cname.vercel-dns.com"
+    "A": [
+      "45.140.202.42"
+    ]
   }
 }
