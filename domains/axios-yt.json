@@ -1,8 +1,9 @@
 {
   "owner": {
-    "username": "axios-yt"
+    "username": "axios-yt",
+    "email": "axiostn@gmail.com"
   },
   "records": {
-    "CNAME": "axios-yt.axiosyt.workers.dev"
+    "CNAME": "axios-yt.pages.dev"
   }
 }
