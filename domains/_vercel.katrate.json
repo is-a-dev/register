@@ -6,7 +6,8 @@
   "records": {
     "TXT": [
       "vc-domain-verify=katrate.is-a.dev,3069dd7243a389286f1e",
-      "vc-domain-verify=www.katrate.is-a.dev,aae83e1ebd26a2fc2f80"
+      "vc-domain-verify=www.katrate.is-a.dev,aae83e1ebd26a2fc2f80",
+      "vc-domain-verify=notie.katrate.is-a.dev,da209f28356e50313055"
     ]
   }
 }
