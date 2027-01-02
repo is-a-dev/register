@@ -1,8 +1,12 @@
 {
   "owner": {
-    "username": "aleksandrelepsaia"
+    "username": "aleksandrelepsaia",
+    "email": "aleksandre.lepsaia113@ens.tsu.edu.ge"
   },
-  "records": {
-    "CNAME": "5c0034a4-2d78-4148-8aa7-1dbb7b24df0a.cfargotunnel.com"
-  }
+  "record": {
+    "A": [
+      "92.54.247.103"
+    ]
+  },
+  "proxied": false
 }
