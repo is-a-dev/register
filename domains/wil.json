@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "nadliw45",
-        "email": "halo@ibuku.web.id"
-    },
-    "records": {
-        "CNAME": "wil-dev.pages.dev"
-    }
+  "owner": {
+    "username": "nadliw45",
+    "email": "halo@ibuku.web.id"
+  },
+  "records": {
+    "CNAME": "wil-dev.pages.dev"
+  }
 }

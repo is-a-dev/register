@@ -1,4 +1,8 @@
 {
-  "owner": { "username": "StarHZ-XYZ" },
-  "records": { "CNAME": "star-log.pages.dev" }
+  "owner": {
+    "username": "StarHZ-XYZ"
+  },
+  "records": {
+    "CNAME": "star-log.pages.dev"
+  }
 }
