@@ -4,7 +4,6 @@
     "email": "henri@huotari.ai"
   },
   "records": {
-    "CNAME": "huotari.solutions"
-  },
-  "proxied": true
+    "URL": "https://henrihuotari.com"
+  }
 }
