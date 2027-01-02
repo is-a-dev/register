@@ -1,0 +1,13 @@
+{
+  "name": "_vercel.ibrahim-noureldeen",
+  "description": "Vercel TXT ownership verification",
+  "owner": {
+    "username": "IbrahimNourEldeen",
+    "email": "ibrahimnoureldeen11@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "vc-domain-verify=ibrahim-noureldeen.is-a.dev,278edfc1e21fdde3e765"
+    ]
+  }
+}
