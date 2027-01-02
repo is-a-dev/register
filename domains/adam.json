@@ -5,6 +5,16 @@
     "email": "rexosheesh@gmail.com"
   },
   "records": {
-    "CNAME": "adamrexo.vercel.app"
+    "A": ["216.198.79.1"],
+    "MX": [
+      {
+        "target": "a41c69d74c5df6df.mx1.emailprofi.seznam.cz",
+        "priority": 20
+      },
+      {
+        "target": "a41c69d74c5df6df.mx2.emailprofi.seznam.cz",
+        "priority": 10
+      }
+    ]
   }
 }
