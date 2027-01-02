@@ -1,9 +1,7 @@
 {
-  "owner": {
-    "username": "waleedshamhan2050-sys",
-    "email": "waleed.shamhan2050@gmail.com"
-  },
-  "records": {
-    "CNAME": "waleedshamhan.pages.dev"
-  }
+    "owner": {
+        "username": "waleedshamhan2050-sys",        "email": "waleed.shamhan2050@gmail.com"
+    },
+    "records": {        "CNAME": "07973655ca1f750b.vercel-dns-017.com"
+               }
 }
