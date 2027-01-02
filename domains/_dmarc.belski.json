@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "Belstest",
+    "email": "belskiraizo@gmail.com"
+  },
+  "records": {
+    "TXT": "v=DMARC1; p=none; pct=100; rua=mailto:dmarc@omnisend.com; ruf=mailto:dmarc@omnisend.com; fo=1"
+  },
+  "proxied": false
+}
