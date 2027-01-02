@@ -1,8 +1,9 @@
 {
   "owner": {
-    "username": "VanquishVoid"
+    "username": "VanquishVoid",
+    "email": "juffandreiestremos@gmail.com"
   },
-  "records": {
+  "record": {
     "CNAME": "custom-domains.chatgpt.site"
   }
 }
