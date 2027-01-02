@@ -4,6 +4,7 @@
     "email": "techworldhqofficial@gmail.com"
   },
   "records": {
-    "A": ["82.112.229.159"]
+    "A": ["82.112.229.159"],
+    "TXT": ["1f44653dd1e5e161801c8cfb80519024"]
   }
 }
