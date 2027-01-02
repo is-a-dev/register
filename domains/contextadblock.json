@@ -1,0 +1,10 @@
+{
+    "description": "Context AdBlock",
+    "owner": {
+        "username": "contextadblock",
+        "email": "context.adblock@proton.me"
+    },
+    "record": {
+        "CNAME": "context-adblock.netlify.app"
+    }
+}
