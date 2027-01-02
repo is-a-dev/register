@@ -1,0 +1,11 @@
+{
+  "description": "LinkPage - halaman link-in-bio",
+  "repo": "https://github.com/temple-website/linkpage-backend",
+  "owner": {
+    "username": "temple-website",
+    "email": "gilangraevan744@gmail.com"
+  },
+  "record": {
+    "CNAME": "linkpage-4px.pages.dev"
+  }
+}
