@@ -4,6 +4,9 @@
     "email": "tommyconcept4@gmail.com"
   },
   "records": {
-    "TXT": "vc-domain-verify=tommy.is-a.dev,7362361e698e8d5d44f9"
+    "TXT": [
+      "vc-domain-verify=tommy.is-a.dev,7362361e698e8d5d44f9",
+      "vc-domain-verify=start.tommy.is-a.dev,28cf4cd905a7f76d4d24"
+    ]
   }
 }
