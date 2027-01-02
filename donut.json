@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "repo": "https://github.com/snooze-md/register",
+    "email": "fatineamine2000@gmail.com"
+  },
+  "description": "My personal API project hosted on Vercel",
+  "record": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
