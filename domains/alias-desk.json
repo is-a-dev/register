@@ -1,0 +1,21 @@
+{
+  "owner": {
+    "username": "muse-kx2n"
+  },
+  "records": {
+    "MX": [
+      {
+        "target": "mx1.forwardemail.net",
+        "priority": 0
+      },
+      {
+        "target": "mx2.forwardemail.net",
+        "priority": 0
+      }
+    ],
+    "TXT": [
+      "forward-email=hello@ilduusnal.resend.app",
+      "v=spf1 a include:spf.forwardemail.net -all"
+    ]
+  }
+}
