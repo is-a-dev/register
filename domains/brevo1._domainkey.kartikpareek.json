@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "kartikkparik"
+  },
+  "description": "Brevo DKIM record 1 for kartikpareek.is-a.dev",
+  "records": {
+    "CNAME": "b1.kartikpareek-is-a-dev.dkim.brevo.com"
+  }
+}

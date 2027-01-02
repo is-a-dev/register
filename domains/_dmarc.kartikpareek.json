@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "kartikkparik"
+  },
+  "description": "DMARC record for kartikpareek.is-a.dev",
+  "records": {
+    "TXT": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com"
+  }
+}

@@ -1,8 +1,10 @@
 {
-    "owner": {
-        "username": "aadithyancodes"
-    },
-    "records": {
-        "CNAME": "cname.vercel-dns.com"
-    }
+  "owner": {
+    "username": "aadithyancodes"
+  },
+  "records": {
+    "A": [
+      "216.198.79.1"
+    ]
+  }
 }
