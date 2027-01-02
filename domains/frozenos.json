@@ -1,0 +1,11 @@
+{
+  "description": "Official website for frozenOS NEXT Linux distribution",
+  "repo": "https://github.com/frozenoslinux/frozenoslinux.github.io",
+  "owner": {
+    "username": "frozenoslinux",
+    "email": "venchenko.mp@gmail.com"
+  },
+  "records": {
+    "CNAME": "frozenoslinux.github.io"
+  }
+}
