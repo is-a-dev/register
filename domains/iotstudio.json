@@ -1,0 +1,11 @@
+{
+  "description": "Web dashboard for IoTStudio Arduino and ESP device control",
+  "repo": "https://github.com/shoaib-git-123/IoTStudio-Arduino",
+  "owner": {
+    "username": "shoaib-git-123",
+    "email": "Mohammadshoaib9833@gmail.com"
+  },
+  "records": {
+    "CNAME": "iot-studio.netlify.app"
+  }
+}
