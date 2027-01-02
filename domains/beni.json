@@ -1,12 +1,9 @@
 {
-    "description": "Personal subdomain for HanasonoBeni",
+    "description": "Personal developer website/portfolio for HanasonoBeni",
     "owner": {
         "username": "HanasonoBeni"
     },
     "records": {
-        "NS": [
-            "clayton.ns.cloudflare.com",
-            "lina.ns.cloudflare.com"
-        ]
+        "CNAME": "hanasonobeni.github.io"
     }
 }
