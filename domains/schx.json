@@ -1,0 +1,25 @@
+{
+  "owner": {
+    "username": "svgmediabills",
+    "email": "vkadacc@gmail.com"
+  },
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx.zoho.com"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.zoho.com"
+      },
+      {
+        "priority": 50,
+        "value": "mx3.zoho.com"
+      }
+    ],
+    "TXT": [
+      "zoho-verification=PLACEHOLDER_PENDING_ZOHO"
+    ]
+  }
+}
