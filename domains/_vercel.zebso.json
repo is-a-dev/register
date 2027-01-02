@@ -3,6 +3,6 @@
         "username": "zebso"
     },
     "records": {
-        "TXT": "vc-domain-verify=zebso.is-a.dev,85c7f108229e031bff70"
+        "TXT": ["vc-domain-verify=zebso.is-a.dev,85c7f108229e031bff70", "vc-domain-verify=vefig.zebso.is-a.dev,10c39f06235106ba81ba"]
     }
 }
