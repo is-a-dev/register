@@ -1,0 +1,14 @@
+{
+  "description": "TECK AI Payout & Fee Audit tool",
+  "repo": "https://github.com/TECK83/teck-audit",
+  "owner": {
+    "username": "TECK83",
+    "email": "teckai.official@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "ethan.ns.cloudflare.com",
+      "liberty.ns.cloudflare.com"
+    ]
+  }
+}
