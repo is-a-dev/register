@@ -1,0 +1,8 @@
+{
+  "owner": {
+    "username": "pr4x9s"
+  },
+  "records": {
+    "TXT": "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDv0IZoHFcW1kcb3BAjdbYXu1p6tkiZeWEua1X63aESw4IdLZzf4cEYhSxMwEFaBhOWix6UkMndqjFtYMG/bg38pQ60ntrT6RljAsX8yUEUg3eoc0MIYe8AANdT70zkbtufDPBYychUQNZO0zFhx7TEuBfUBmydu61DyqOM0Ct7IwIDAQAB"
+  }
+}
