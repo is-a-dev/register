@@ -4,6 +4,35 @@
     "email": "amanjirshad5@gmail.com"
   },
   "records": {
-    "CNAME": "maffi-rn.github.io"
+    "A": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "AAAA": [
+      "2606:50c0:8000::153",
+      "2606:50c0:8001::153",
+      "2606:50c0:8002::153",
+      "2606:50c0:8003::153"
+    ],
+    "TXT": [
+      "zoho-verification=zb66344816.zmverify.zoho.in",
+      "v=spf1 include:zohomail.in ~all"
+    ],
+    "MX": [
+      {
+        "target": "mx.zoho.in",
+        "priority": 10
+      },
+      {
+        "target": "mx2.zoho.in",
+        "priority": 20
+      },
+      {
+        "target": "mx3.zoho.in",
+        "priority": 50
+      }
+    ]
   }
 }
