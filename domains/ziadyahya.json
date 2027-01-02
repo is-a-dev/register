@@ -1,8 +1,8 @@
 {
- "owner": {
- "username": "ziaddotdev"
- },
- "records": {
- "CNAME": "ziaddotdev.github.io"
- }
+  "owner": {
+    "username": "ziaddotdev"
+  },
+  "records": {
+    "CNAME": "ziaddotdev.github.io"
+  }
 }
