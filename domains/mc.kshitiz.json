@@ -1,0 +1,15 @@
+{
+  "owner": {
+    "username": "kzary"
+  },
+  "records": {
+    "SRV": [
+      {
+        "priority": 0,
+        "weight": 0,
+        "port": 25957,
+        "target": "boombutter.play.hosting"
+      }
+    ]
+  }
+}

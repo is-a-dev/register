@@ -126,10 +126,20 @@ for (var subdomain in domains) {
             records.push(TXT(subdomainName, data.records.TXT));
         }
     }
+
+    // Handle URL records
+    if (data.records.URL) {
+        records.push(A(subdomainName, IP("192.0.2.1"), CF_PROXY_ON));
+    }
 }
 
-// Zone last updated TXT record
-records.push(TXT("_zone-updated", Date.now().toString()));
+var reserved = require("./util/reserved.json");
+
+// Handle reserved domains
+for (var i = 0; i < reserved.length; i++) {
+    var subdomainName = reserved[i];
+    records.push(A(subdomainName, IP("192.0.2.1"), CF_PROXY_ON));
+}
 
 var ignored = [
     IGNORE("*._domainkey", "TXT"),
@@ -157,5 +167,8 @@ internal.forEach(function(subdomain) {
 
 // Wildcard record
 records.push(A("*", IP("192.0.2.1"), CF_PROXY_ON));
+
+// Zone last updated TXT record
+records.push(TXT("_zone-updated", Date.now().toString()));
 
 D(domainName, NewRegistrar("none"), DnsProvider(NewDnsProvider("cloudflare"), 0), records, ignored);
