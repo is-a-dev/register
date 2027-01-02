@@ -3,6 +3,9 @@
     "username": "nakulsh02"
   },
   "records": {
-    "TXT": "vc-domain-verify=nakul.is-a.dev,b4cadd40c74748580143"
+    "TXT": [
+      "vc-domain-verify=nakul.is-a.dev,59362025fba57ba852a",
+      "vc-domain-verify=www.nakul.is-a.dev,ffe717ca991071e6634c"
+    ]
   }
 }
