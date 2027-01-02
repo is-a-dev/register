@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "evano64",
+    "email": "evanlemore@gmail.com"
+  },
+  "records": {
+    "MX": [
+      { "target": "smtp.grabmail.io", "priority": 10 }
+    ]
+  }
+}
