@@ -1,0 +1,18 @@
+{
+  "owner": {
+    "username": "steve-the-great",
+    "email": "shadowplayzdev@gmail.com",
+    "discord": "shadowplayzdev"
+  },
+  "records": {
+    "SRV": [
+      {
+        "priority": 10,
+        "weight": 5,
+        "port": 32769,
+        "target": "steveisadev-internal.falix.dev"
+      }
+    ]
+  },
+  "proxied": false
+}
