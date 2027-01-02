@@ -1,9 +1,9 @@
 {
-  "description": "Self-hosted n8n instance",
+  "description": "FlowForge - visual client-side automation workflow builder, simulator, and code exporter",
   "owner": {
     "username": "vansharmaweb"
   },
   "records": {
-    "CNAME": "n8n-automation-i4nj.onrender.com"
+    "CNAME": "vansharmaweb.github.io"
   }
 }
