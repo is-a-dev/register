@@ -1,0 +1,11 @@
+{
+  "description": "Open-source web platform for Lao coffee origin traceability, CVA quality assessments, and Q Grader community",
+  "repo": "https://github.com/changdeveloper97-cmd/laos-coffee-origin",
+  "owner": {
+    "username": "changdeveloper97-cmd",
+    "email": "changdeveloper97@gmail.com"
+  },
+  "records": {
+    "CNAME": "laocoffee.changdeveloper97.workers.dev"
+  }
+}
