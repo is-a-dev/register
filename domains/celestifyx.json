@@ -1,10 +1,10 @@
 {
-    "owner": {
-        "username": "celestifyx",
-        "email": "celestifyx@gmail.com"
-    },
+  "owner": {
+    "username": "celestifyx",
+    "email": "celestifyx@gmail.com"
+  },
 
-    "records": {
-        "CNAME": "celestifyx.gitlab.io"
-    }
+  "records": {
+    "CNAME": "celestifyx.gitlab.io"
+  }
 }
