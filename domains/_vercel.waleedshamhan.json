@@ -1,18 +1,1 @@
-{
-  "owner": {
-    "username": "waleedshamhan2050-sys",
-    "email": "waleed.shamhan2050@gmail.com"
-  },
-  "records": {
-    "TXT": "vc-domain-verify=waleedshamhan.is-a.dev,7ac6612b78a59bae21e3"
-  }
-}
-
-
-
-
-
-
-
-
-
+{"owner": {"username": "waleedshamhan2050-sys","email": "waleed.shamhan2050@gmail.com"},"records": {"TXT": "vc-domain-verify=waleedshamhan.is-a.dev,7ac6612b78a59bae21e3"}}
