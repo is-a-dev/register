@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "email": "belskiraizo@gmail.com",
+    "username": "Belstest"
+  },
+  "proxied": false,
+  "records": {
+    "TXT": "k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDcH7plp5AycLnyBjxfsDBFb6LN8ZPZAPe76EzZTF3C5W9R+t7hreE/YZVBukY4aVaMKhDM3iJpHO0coO2EAsVFNJtRIEnP6D0HAZKcfoFfipeBvYNFZhN2mcvGJsAg57QnLBUswVFAzVcUCZamGJUsRr1g8KMvlgyoMbp5r+4K5wIDAQAB"
+  }
+}
