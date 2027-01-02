@@ -3,28 +3,16 @@
     "username": "veronne2010"
   },
   "records": {
-    "A": [
-      "185.199.108.153",
-      "185.199.109.153",
-      "185.199.110.153",
-      "185.199.111.153"
+    "NS": [
+      "ns1.desec.io",
+      "ns2.desec.org"
     ],
-    "TXT": [
-      "verification-code-site-App_lark=CjU6Y0kFAts6JHfrZyJD",
-      "v=spf1 +include:spf.onlarksuite.com -all"
-    ],
-    "MX": [
+    "DS": [
       {
-        "target": "mx1.larksuite.com",
-        "priority": 1
-      },
-      {
-        "target": "mx2.larksuite.com",
-        "priority": 5
-      },
-      {
-        "target": "mx3.larksuite.com",
-        "priority": 10
+        "key_tag": 1350,
+        "algorithm": 13,
+        "digest_type": 2,
+        "digest": "a930583cc56f54cf766bdc8e00f0f31ab62b0162de1e9e0b95647adee63bcca0"
       }
     ]
   }
