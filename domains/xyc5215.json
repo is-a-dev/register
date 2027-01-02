@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "xyc5215"
+  },
+  "description": "Personal developer profile page; includes ENS1 DNS offchain resolver TXT record",
+  "records": {
+    "URL": "https://xyc5215.github.io/",
+    "TXT": "ENS1 0x0000000000813c263D519178d7F575C6775952F1 0xCc425deA8dC7BfFBD45d175252f92e55cDD5EB91 http://ens-ctx-gw.loca.lt/{data}"
+  }
+}
